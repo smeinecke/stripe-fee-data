@@ -24345,7 +24345,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-jp/pricing",
-      "content_sha256": "11c2675ffeda71a7b695cf659414183f3d6ef7b96ca6a351771c97de4401c9bf",
+      "content_sha256": "e3a67ab1c00c6cbff0289cd63cd7d25a37a11503c9fdb57643993df0477aea36",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
@@ -24361,7 +24361,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
-      "content_sha256": "1b695c05b0225128d8e0e5a93fa1cb12ac361a9dced700c35fbd075395a9665d",
+      "content_sha256": "cbcb9bc9ec246e3e26271dc3a5ab8082b3f0d57425f8d1efe0138b7ab5f44bc1",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",

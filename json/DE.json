@@ -33672,7 +33672,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-de/pricing",
-      "content_sha256": "3a9ecb5ee97d5504b3fb9f0dd2cf552cd7f1cc250404fa73d82bb6066f6a54ca",
+      "content_sha256": "d81023d1704ccb866432c221bea0ccaaf01c8f773bf5b6259812be15d184683d",
       "detected_currency": "EUR",
       "detected_locale": "en-de",
       "detected_market": "DE",
@@ -33688,7 +33688,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-de/pricing/local-payment-methods",
-      "content_sha256": "76a74610039e85874ef684f0c5c8e79d6fd70ab283fb39aea5f264fa8e09a5c1",
+      "content_sha256": "ecb569eadcfeedb8be8175d08e5c35dee2d569702a6fc32d5602b92395e4af56",
       "detected_currency": "EUR",
       "detected_locale": "en-de",
       "detected_market": "DE",
