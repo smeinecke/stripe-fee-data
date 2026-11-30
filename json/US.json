@@ -43519,7 +43519,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/pricing",
-      "content_sha256": "e1a04f11c6810146ac765438fea5910c56ad60015a2e5ea69548c8a78faf36f5",
+      "content_sha256": "49de6f481bc087ac0c150be9bbfefcd3977b550f36559799e9d982a38bd74356",
       "detected_currency": "USD",
       "detected_locale": "en-us",
       "detected_market": "US",
@@ -43535,7 +43535,7 @@
     },
     {
       "canonical_url": "https://stripe.com/pricing/local-payment-methods",
-      "content_sha256": "b18f8df338889fd434e46185d43343c4ad283f212666fb3581a88d7a933159ec",
+      "content_sha256": "66fe1ec288ae01078f883f74f2bd94495099c436f78d815d20549753394a1e1f",
       "detected_currency": "USD",
       "detected_locale": "en-us",
       "detected_market": "US",

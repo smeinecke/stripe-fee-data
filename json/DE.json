@@ -30160,7 +30160,7 @@
       "source_order": 55
     },
     {
-      "body": "Manage your money by holding funds, sending money globally, spending on cards, and accessing financing or enhance your platform by embedding financial services.",
+      "body": "Manage your money by holding funds, sending money globally, spending on cards and accessing financing or enhance your platform by embedding financial services.",
       "heading": "Money management",
       "level": 1,
       "links": [],
@@ -33672,7 +33672,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-de/pricing",
-      "content_sha256": "d81023d1704ccb866432c221bea0ccaaf01c8f773bf5b6259812be15d184683d",
+      "content_sha256": "86f9594ba7313367f36cba03af86af5c6f46a056a6b4ce03eb94eb408963355c",
       "detected_currency": "EUR",
       "detected_locale": "en-de",
       "detected_market": "DE",
@@ -33688,7 +33688,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-de/pricing/local-payment-methods",
-      "content_sha256": "ecb569eadcfeedb8be8175d08e5c35dee2d569702a6fc32d5602b92395e4af56",
+      "content_sha256": "9e2803da5bc1cee05f2014a987d1f170f7440384b41fa27a84470efecf27f876",
       "detected_currency": "EUR",
       "detected_locale": "en-de",
       "detected_market": "DE",
