@@ -2035,12 +2035,12 @@
       ],
       "confidence": 0.7,
       "contributing_entry_ids": [
-        "9d252ba8a813c408"
+        "bce7cbd9f0954af6"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "9d252ba8a813c408",
+      "entry_id": "bce7cbd9f0954af6",
       "exactness": "included",
       "fee_components": [],
       "fee_evidence": {
@@ -2049,7 +2049,7 @@
           "Included"
         ],
         "source_entry_ids": [
-          "9d252ba8a813c408"
+          "bce7cbd9f0954af6"
         ],
         "type": "included"
       },
@@ -2114,12 +2114,12 @@
       ],
       "confidence": 0.7,
       "contributing_entry_ids": [
-        "ddf0b1bf661b0861"
+        "3fad9f71e615192a"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "ddf0b1bf661b0861",
+      "entry_id": "3fad9f71e615192a",
       "exactness": "included",
       "fee_components": [],
       "fee_evidence": {
@@ -2128,7 +2128,7 @@
           "Included at no additional charge for businesses on standard payments pricing"
         ],
         "source_entry_ids": [
-          "ddf0b1bf661b0861"
+          "3fad9f71e615192a"
         ],
         "type": "included"
       },
@@ -2213,12 +2213,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "3278ceffd282bae1"
+        "3707d735548d74d2"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "3278ceffd282bae1",
+      "entry_id": "3707d735548d74d2",
       "exactness": "exact",
       "fee_components": [
         {
@@ -2228,7 +2228,7 @@
           "minor_amount": null,
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "3278ceffd282bae1",
+          "source_entry_id": "3707d735548d74d2",
           "source_text": "0.2% per successful online card transaction for accounts with custom payments pricing",
           "type": "percentage",
           "value": "0.2"
@@ -2240,7 +2240,7 @@
           "0.2% per successful online card transaction for accounts with custom payments pricing"
         ],
         "source_entry_ids": [
-          "3278ceffd282bae1"
+          "3707d735548d74d2"
         ],
         "type": "explicit_fee_phrase"
       },
@@ -2262,7 +2262,7 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "3278ceffd282bae1",
+          "entry_id": "3707d735548d74d2",
           "text": "0.2% per successful online card transaction for accounts with custom payments pricing"
         }
       ],
@@ -4176,17 +4176,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "9d252ba8a813c408",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "bce7cbd9f0954af6",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": null,
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "with Payments\nIncluded at no additional charge for businesses on standard payments pricing\n0.2%\nper successful online card transaction for accounts with custom payments pricing",
       "source_order": 22,
@@ -4215,17 +4215,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "ddf0b1bf661b0861",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "3fad9f71e615192a",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": null,
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "0.2%\nper successful online card transaction for accounts with custom payments pricing",
       "source_order": 23,
@@ -4254,17 +4254,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "3278ceffd282bae1",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "3707d735548d74d2",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": "card",
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "",
       "source_order": 24,
@@ -5344,12 +5344,12 @@
     },
     {
       "body": "Increase acceptance rates and reduce card processing costs with AI-powered payment optimisations, inclusive of Adaptive Acceptance, card account updater and network tokens.\nIndividual pricing available for Adaptive Acceptance, card account updater and network tokens.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\n0.2%\nper successful online card transaction for accounts with custom payments pricing",
-      "heading": "Authorisation Boost",
+      "heading": "Authorization Boost",
       "level": 1,
       "links": [],
-      "section_id": "0a4288ee757cf88b",
+      "section_id": "d37931a08fa845a1",
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_order": 24
     },
@@ -6003,7 +6003,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "3e7654a04fb7127bda04e6e5cbeb803f314a8016dc67e4b481381abfdf52fe9d",
+      "content_sha256": "58547a6010532cde8b3b8060630e187658d392917005d84a773c8da0f5bdb61c",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -6019,7 +6019,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "8b1a55b3b7967b2ae0e3e678dd458930478722223ecf7f80682b27e2f5ac9861",
+      "content_sha256": "e9ebaaa7768825681e949c44fc1922516467e41b7ab52d1904960876faff008c",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",

@@ -2741,12 +2741,12 @@
       ],
       "confidence": 0.7,
       "contributing_entry_ids": [
-        "9d252ba8a813c408"
+        "bce7cbd9f0954af6"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "9d252ba8a813c408",
+      "entry_id": "bce7cbd9f0954af6",
       "exactness": "included",
       "fee_components": [],
       "fee_evidence": {
@@ -2755,7 +2755,7 @@
           "Included"
         ],
         "source_entry_ids": [
-          "9d252ba8a813c408"
+          "bce7cbd9f0954af6"
         ],
         "type": "included"
       },
@@ -2820,12 +2820,12 @@
       ],
       "confidence": 0.7,
       "contributing_entry_ids": [
-        "ddf0b1bf661b0861"
+        "3fad9f71e615192a"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "ddf0b1bf661b0861",
+      "entry_id": "3fad9f71e615192a",
       "exactness": "included",
       "fee_components": [],
       "fee_evidence": {
@@ -2834,7 +2834,7 @@
           "Included at no additional charge for businesses on standard payments pricing"
         ],
         "source_entry_ids": [
-          "ddf0b1bf661b0861"
+          "3fad9f71e615192a"
         ],
         "type": "included"
       },
@@ -2919,12 +2919,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "3278ceffd282bae1"
+        "3707d735548d74d2"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "3278ceffd282bae1",
+      "entry_id": "3707d735548d74d2",
       "exactness": "exact",
       "fee_components": [
         {
@@ -2934,7 +2934,7 @@
           "minor_amount": null,
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "3278ceffd282bae1",
+          "source_entry_id": "3707d735548d74d2",
           "source_text": "0.2% per successful online card transaction for accounts with custom payments pricing",
           "type": "percentage",
           "value": "0.2"
@@ -2946,7 +2946,7 @@
           "0.2% per successful online card transaction for accounts with custom payments pricing"
         ],
         "source_entry_ids": [
-          "3278ceffd282bae1"
+          "3707d735548d74d2"
         ],
         "type": "explicit_fee_phrase"
       },
@@ -2968,7 +2968,7 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "3278ceffd282bae1",
+          "entry_id": "3707d735548d74d2",
           "text": "0.2% per successful online card transaction for accounts with custom payments pricing"
         }
       ],
@@ -17219,17 +17219,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "9d252ba8a813c408",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "bce7cbd9f0954af6",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": null,
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "with Payments\nIncluded at no additional charge for businesses on standard payments pricing\n0.2%\nper successful online card transaction for accounts with custom payments pricing",
       "source_order": 26,
@@ -17258,17 +17258,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "ddf0b1bf661b0861",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "3fad9f71e615192a",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": null,
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "0.2%\nper successful online card transaction for accounts with custom payments pricing",
       "source_order": 27,
@@ -17297,17 +17297,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "3278ceffd282bae1",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "3707d735548d74d2",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": "card",
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "",
       "source_order": 28,
@@ -26982,7 +26982,7 @@
       "source_order": 24
     },
     {
-      "body": "Verify a customer's identity using 3D Secure, an authentication method, before an online card purchase.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\nA$0.04\nper 3D Secure attempt for accounts with custom pricing.\nStandalone 3DS\nA$0.15\nper\nstandalone 3DS attempt\nUse the standalone 3DS API to run EMV 3D Secure (3DS) authentication and authorise the payment with any payment service provider (PSP).",
+      "body": "Verify a customer's identity using 3D Secure, an authentication method, before an online card purchase.\nCustom pricing available for standalone 3DS.\nto learn more.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\nA$0.04\nper 3D Secure attempt for accounts with custom pricing.\nStandalone 3DS\nA$0.15\nper\nstandalone 3DS attempt\nUse the standalone 3DS API to run EMV 3D Secure (3DS) authentication and authorise the payment with any payment service provider (PSP).",
       "heading": "3D Secure authentication",
       "level": 1,
       "links": [],
@@ -26994,12 +26994,12 @@
     },
     {
       "body": "Increase acceptance rates and reduce card processing costs with AI-powered payment optimisations, inclusive of Adaptive Acceptance, card account updater and network tokens.\nIndividual pricing available for Adaptive Acceptance, card account updater and network tokens.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\n0.2%\nper successful online card transaction for accounts with custom payments pricing",
-      "heading": "Authorisation Boost",
+      "heading": "Authorization Boost",
       "level": 1,
       "links": [],
-      "section_id": "0a4288ee757cf88b",
+      "section_id": "d37931a08fa845a1",
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_order": 26
     },
@@ -30491,7 +30491,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/au/pricing",
-      "content_sha256": "e280cce70cdc0c3932070b847afe1199e1610280d3c7e809774afdfce236bc16",
+      "content_sha256": "0d35d9a3cffee3486ab285e9e3c64b766518ab2922ec52ed5b74d8dd2bf2131a",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",
@@ -30507,7 +30507,7 @@
     },
     {
       "canonical_url": "https://stripe.com/au/pricing/local-payment-methods",
-      "content_sha256": "14ba6acee11372f8ae7af50b19c84a97c352efe2dbb6504d1f67b6a8b38cfc69",
+      "content_sha256": "bb6e6ec5e0e0db49add91225beef1f5833c29523515bb1817dc6dc52f3d4e1ce",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",

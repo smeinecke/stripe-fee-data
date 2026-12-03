@@ -2855,12 +2855,12 @@
       ],
       "confidence": 0.7,
       "contributing_entry_ids": [
-        "9d252ba8a813c408"
+        "bce7cbd9f0954af6"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "9d252ba8a813c408",
+      "entry_id": "bce7cbd9f0954af6",
       "exactness": "included",
       "fee_components": [],
       "fee_evidence": {
@@ -2869,7 +2869,7 @@
           "Included"
         ],
         "source_entry_ids": [
-          "9d252ba8a813c408"
+          "bce7cbd9f0954af6"
         ],
         "type": "included"
       },
@@ -2934,12 +2934,12 @@
       ],
       "confidence": 0.7,
       "contributing_entry_ids": [
-        "ddf0b1bf661b0861"
+        "3fad9f71e615192a"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "ddf0b1bf661b0861",
+      "entry_id": "3fad9f71e615192a",
       "exactness": "included",
       "fee_components": [],
       "fee_evidence": {
@@ -2948,7 +2948,7 @@
           "Included at no additional charge for businesses on standard payments pricing"
         ],
         "source_entry_ids": [
-          "ddf0b1bf661b0861"
+          "3fad9f71e615192a"
         ],
         "type": "included"
       },
@@ -3033,12 +3033,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "3278ceffd282bae1"
+        "3707d735548d74d2"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "3278ceffd282bae1",
+      "entry_id": "3707d735548d74d2",
       "exactness": "exact",
       "fee_components": [
         {
@@ -3048,7 +3048,7 @@
           "minor_amount": null,
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "3278ceffd282bae1",
+          "source_entry_id": "3707d735548d74d2",
           "source_text": "0.2% per successful online card transaction for accounts with custom payments pricing",
           "type": "percentage",
           "value": "0.2"
@@ -3060,7 +3060,7 @@
           "0.2% per successful online card transaction for accounts with custom payments pricing"
         ],
         "source_entry_ids": [
-          "3278ceffd282bae1"
+          "3707d735548d74d2"
         ],
         "type": "explicit_fee_phrase"
       },
@@ -3082,7 +3082,7 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "3278ceffd282bae1",
+          "entry_id": "3707d735548d74d2",
           "text": "0.2% per successful online card transaction for accounts with custom payments pricing"
         }
       ],
@@ -3500,7 +3500,7 @@
         "27b344a78d2f4cec",
         "4e10280a061b2262",
         "1183036e931c0d34",
-        "eb2169f8cc3badd0",
+        "1d9c24bbb2499add",
         "ab05da9d88e11063",
         "e9a7db9cf3093fbc",
         "b80d310a2f2d5125",
@@ -3521,7 +3521,7 @@
           "€0.10 per successful API call",
           "€0.015 per additional step",
           "Get over $50K in discounts and perks.",
-          "Buy carbon removal tons from 3% of order value",
+          "Buy carbon removal tonnes from 3% of order value",
           "€1.25 per verification",
           "€1.25 per successful API call",
           "€0.40 per lookup",
@@ -3534,7 +3534,7 @@
           "27b344a78d2f4cec",
           "4e10280a061b2262",
           "1183036e931c0d34",
-          "eb2169f8cc3badd0",
+          "1d9c24bbb2499add",
           "ab05da9d88e11063",
           "e9a7db9cf3093fbc",
           "b80d310a2f2d5125",
@@ -3584,8 +3584,8 @@
           "text": "Get over $50K in discounts and perks."
         },
         {
-          "entry_id": "eb2169f8cc3badd0",
-          "text": "Buy carbon removal tons from 3% of order value"
+          "entry_id": "1d9c24bbb2499add",
+          "text": "Buy carbon removal tonnes from 3% of order value"
         },
         {
           "entry_id": "ab05da9d88e11063",
@@ -3612,7 +3612,7 @@
         "€0.10 per successful API call",
         "€0.015 per additional step",
         "Get over $50K in discounts and perks.",
-        "Buy carbon removal tons from 3% of order value",
+        "Buy carbon removal tonnes from 3% of order value",
         "€1.25 per verification",
         "€1.25 per successful API call",
         "€0.40 per lookup",
@@ -18721,17 +18721,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "9d252ba8a813c408",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "bce7cbd9f0954af6",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": null,
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "with Payments\nIncluded at no additional charge for businesses on standard payments pricing\n0.2%\nper successful online card transaction for accounts with custom payments pricing",
       "source_order": 26,
@@ -18760,17 +18760,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "ddf0b1bf661b0861",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "3fad9f71e615192a",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": null,
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "0.2%\nper successful online card transaction for accounts with custom payments pricing",
       "source_order": 27,
@@ -18799,17 +18799,17 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "3278ceffd282bae1",
-      "fee_category": "Authorisation Boost",
+      "entry_id": "3707d735548d74d2",
+      "fee_category": "Authorization Boost",
       "footnotes": [],
       "links": [],
       "payment_method": "card",
       "payment_method_family": null,
-      "product": "Authorisation Boost",
+      "product": "Authorization Boost",
       "product_category": "pricing",
       "qualifiers": [],
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_evidence": "",
       "source_order": 28,
@@ -21273,7 +21273,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "eb2169f8cc3badd0",
+      "entry_id": "1d9c24bbb2499add",
       "fee_category": "Orders",
       "footnotes": [],
       "links": [],
@@ -21285,9 +21285,9 @@
       "section_path": [
         "Orders"
       ],
-      "source_evidence": "Buy carbon removal tons from\nFrontier’s portfolio through the Dashboard or API.\n3%\nof order value\nSee inventory details",
+      "source_evidence": "Buy carbon removal tonnes from\nFrontier’s portfolio through the Dashboard or API.\n3%\nof order value\nSee inventory details",
       "source_order": 90,
-      "source_text": "Buy carbon removal tons from 3% of order value",
+      "source_text": "Buy carbon removal tonnes from 3% of order value",
       "source_url": "https://stripe.com/en-de/pricing",
       "tokens": [
         {
@@ -29841,7 +29841,7 @@
       "source_order": 26
     },
     {
-      "body": "Verify a customer's identity using 3D Secure, an authentication method, before an online card purchase.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\n€0.03\nper 3D Secure attempt for accounts with custom pricing.\nStandalone 3DS\n€0.12\nper\nstandalone 3DS attempt",
+      "body": "Verify a customer's identity using 3D Secure, an authentication method, before an online card purchase.\nCustom pricing available for standalone 3DS.\nto learn more.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\n€0.03\nper 3D Secure attempt for accounts with custom pricing.\nStandalone 3DS\n€0.12\nper\nstandalone 3DS attempt",
       "heading": "3D Secure authentication",
       "level": 1,
       "links": [],
@@ -29853,12 +29853,12 @@
     },
     {
       "body": "Increase acceptance rates and reduce card processing costs with AI-powered payment optimisations, inclusive of Adaptive Acceptance, card account updater and network tokens.\nIndividual pricing available for Adaptive Acceptance, card account updater and network tokens.\nIncluded\nwith Payments\nIncluded at no additional charge for businesses on standard payments pricing\n0.2%\nper successful online card transaction for accounts with custom payments pricing",
-      "heading": "Authorisation Boost",
+      "heading": "Authorization Boost",
       "level": 1,
       "links": [],
-      "section_id": "0a4288ee757cf88b",
+      "section_id": "d37931a08fa845a1",
       "section_path": [
-        "Authorisation Boost"
+        "Authorization Boost"
       ],
       "source_order": 28
     },
@@ -30556,7 +30556,7 @@
       "source_order": 91
     },
     {
-      "body": "Buy carbon removal tons from\nFrontier’s portfolio through the Dashboard or API.\n3%\nof order value\nSee inventory details",
+      "body": "Buy carbon removal tonnes from\nFrontier’s portfolio through the Dashboard or API.\n3%\nof order value\nSee inventory details",
       "heading": "Orders",
       "level": 1,
       "links": [],
@@ -33672,7 +33672,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-de/pricing",
-      "content_sha256": "c71b0512b18a9330b7f90701bce73bf0f5870a704d72d5fe4f5e8480fac940b8",
+      "content_sha256": "7d5b50d7787fb70ff3b7efb455ed44898475a0efd6434169873193c7df8fc6da",
       "detected_currency": "EUR",
       "detected_locale": "en-de",
       "detected_market": "DE",
@@ -33688,7 +33688,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-de/pricing/local-payment-methods",
-      "content_sha256": "3b85394c1293f292d34685e6807dcaebe83d4656b9e5f945eb0d47d4b5172cca",
+      "content_sha256": "7f06571647ade281ad1d2b859a2387e0f0bed8e1ee09e7f0eb55615cdc61551f",
       "detected_currency": "EUR",
       "detected_locale": "en-de",
       "detected_market": "DE",
