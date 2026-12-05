@@ -36285,7 +36285,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/gb/pricing",
-      "content_sha256": "f4474d94a830d28108efcbde82f63e23f932af253167d6f70966df723a9728a7",
+      "content_sha256": "cdcd649eb7a54b2399202d4ba695144d11621d43f9891f5de9bc7b7edcfe7403",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -36301,7 +36301,7 @@
     },
     {
       "canonical_url": "https://stripe.com/gb/pricing/local-payment-methods",
-      "content_sha256": "8c8d01026279a45fada2d07235931490628746de23e0d0313f38297625faa7e7",
+      "content_sha256": "ac33f88700d6cb8329bc047b403e68b7bc58a1bde8a45a73ad071a5709bd84f6",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
