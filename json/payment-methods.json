@@ -330,12 +330,15 @@
       "display_name": "Bizum",
       "family": "bank_redirect",
       "fee_rule_refs": [
+        "03e00bb23ce4ea6a",
+        "178dd967f7ba1ebd",
         "193c4f9e796ce080",
         "2049f2154e87dec6",
         "37cf2c8d9243d10c",
         "38a1058f0fd47264",
         "4df3f62dd6407079",
         "554d8c62a7292512",
+        "7a75dafdfabb7121",
         "a97dad52be7cc1ab",
         "b216d94700a30b14",
         "b870e7197d95416e",
@@ -347,6 +350,7 @@
       "source_refs": [
         "https://stripe.com/au/pricing/local-payment-methods",
         "https://stripe.com/en-de/pricing/local-payment-methods",
+        "https://stripe.com/en-jp/pricing/local-payment-methods",
         "https://stripe.com/gb/pricing/local-payment-methods",
         "https://stripe.com/pricing/local-payment-methods"
       ],
@@ -354,6 +358,7 @@
         "AU",
         "DE",
         "GB",
+        "JP",
         "US"
       ]
     },

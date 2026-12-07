@@ -1465,12 +1465,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "4327603ff9be6014"
+        "44b59145d42f690b"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "4327603ff9be6014",
+      "entry_id": "44b59145d42f690b",
       "exactness": "exact",
       "fee_components": [
         {
@@ -1480,8 +1480,8 @@
           "minor_amount": "2500",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "4327603ff9be6014",
-          "source_text": "Dispute received fee A$25.00 for each dispute you receive.",
+          "source_entry_id": "44b59145d42f690b",
+          "source_text": "Dispute received fee A$25.00 for each dispute you receive",
           "type": "fixed_amount",
           "value": null
         }
@@ -1489,17 +1489,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute received fee A$25.00 for each dispute you receive."
+          "Dispute received fee A$25.00 for each dispute you receive"
         ],
         "source_entry_ids": [
-          "4327603ff9be6014"
+          "44b59145d42f690b"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "25.00",
       "fixed_amount_minor": "2500",
       "fixed_currency": "AUD",
-      "label": "Dispute received fee A$25.00 for each dispute you receive.",
+      "label": "Dispute received fee A$25.00 for each dispute you receive",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -1514,13 +1514,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "4327603ff9be6014",
-          "text": "Dispute received fee A$25.00 for each dispute you receive."
+          "entry_id": "44b59145d42f690b",
+          "text": "Dispute received fee A$25.00 for each dispute you receive"
         }
       ],
-      "source_text": "Dispute received fee A$25.00 for each dispute you receive.",
+      "source_text": "Dispute received fee A$25.00 for each dispute you receive",
       "source_texts": [
-        "Dispute received fee A$25.00 for each dispute you receive."
+        "Dispute received fee A$25.00 for each dispute you receive"
       ],
       "source_url": "https://stripe.com/au/pricing",
       "transaction_amount_max": null,
@@ -1575,12 +1575,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "fbb973e37cb0c77e"
+        "45ab55d19b33a43e"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "fbb973e37cb0c77e",
+      "entry_id": "45ab55d19b33a43e",
       "exactness": "exact",
       "fee_components": [
         {
@@ -1590,8 +1590,8 @@
           "minor_amount": "2500",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "fbb973e37cb0c77e",
-          "source_text": "Dispute countered fee A$25.00 for each dispute you respond to manually.",
+          "source_entry_id": "45ab55d19b33a43e",
+          "source_text": "Dispute countered fee A$25.00 for each dispute you respond to manually",
           "type": "fixed_amount",
           "value": null
         }
@@ -1599,17 +1599,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute countered fee A$25.00 for each dispute you respond to manually."
+          "Dispute countered fee A$25.00 for each dispute you respond to manually"
         ],
         "source_entry_ids": [
-          "fbb973e37cb0c77e"
+          "45ab55d19b33a43e"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "25.00",
       "fixed_amount_minor": "2500",
       "fixed_currency": "AUD",
-      "label": "Dispute countered fee A$25.00 for each dispute you respond to manually.",
+      "label": "Dispute countered fee A$25.00 for each dispute you respond to manually",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -1624,13 +1624,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "fbb973e37cb0c77e",
-          "text": "Dispute countered fee A$25.00 for each dispute you respond to manually."
+          "entry_id": "45ab55d19b33a43e",
+          "text": "Dispute countered fee A$25.00 for each dispute you respond to manually"
         }
       ],
-      "source_text": "Dispute countered fee A$25.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee A$25.00 for each dispute you respond to manually",
       "source_texts": [
-        "Dispute countered fee A$25.00 for each dispute you respond to manually."
+        "Dispute countered fee A$25.00 for each dispute you respond to manually"
       ],
       "source_url": "https://stripe.com/au/pricing",
       "transaction_amount_max": null,
@@ -16673,7 +16673,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "4327603ff9be6014",
+      "entry_id": "44b59145d42f690b",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -16685,9 +16685,9 @@
       "section_path": [
         "Disputes"
       ],
-      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\nA$25.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nA$25.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\nA$25.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nA$25.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 12,
-      "source_text": "Dispute received fee A$25.00 for each dispute you receive.",
+      "source_text": "Dispute received fee A$25.00 for each dispute you receive",
       "source_url": "https://stripe.com/au/pricing",
       "tokens": [
         {
@@ -16712,7 +16712,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "fbb973e37cb0c77e",
+      "entry_id": "45ab55d19b33a43e",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -16726,7 +16726,7 @@
       ],
       "source_evidence": "You get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nA$25.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 13,
-      "source_text": "Dispute countered fee A$25.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee A$25.00 for each dispute you respond to manually",
       "source_url": "https://stripe.com/au/pricing",
       "tokens": [
         {
@@ -26938,7 +26938,7 @@
       "source_order": 20
     },
     {
-      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\nA$25.00\nfor each dispute you receive.\nIn rare cases, network fees also apply.\nDispute countered fee\nA$25.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nA$25.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\nA$25.00\nfor each dispute you receive\nIn rare cases, network fees also apply.\nDispute countered fee\nA$25.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nA$25.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "heading": "Disputes",
       "level": 1,
       "links": [],
@@ -30491,7 +30491,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/au/pricing",
-      "content_sha256": "e630c3abd62f56cb843a76bc58ded42d314610c441518e57728420a80e478221",
+      "content_sha256": "d6dab5c5a6b6ef5252bd129d3dd2ab04cf0fc78d43ef00b7ed8bd889fd60545c",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",
@@ -30507,7 +30507,7 @@
     },
     {
       "canonical_url": "https://stripe.com/au/pricing/local-payment-methods",
-      "content_sha256": "3f1aac371fcfcb6462542dbcb60d676ffa37535b236c814c8e2dd13139d9a3f2",
+      "content_sha256": "4b2665962e6c8ffd3c9093d30ffb63eb15d015669fde71179022607cd98b5795",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",

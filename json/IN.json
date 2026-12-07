@@ -1108,12 +1108,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "05741b0361954379"
+        "9f8daaaaa0ec3488"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "05741b0361954379",
+      "entry_id": "9f8daaaaa0ec3488",
       "exactness": "exact",
       "fee_components": [
         {
@@ -1123,8 +1123,8 @@
           "minor_amount": "100000",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "05741b0361954379",
-          "source_text": "Dispute received fee ₹1,000.00 for each dispute you receive.",
+          "source_entry_id": "9f8daaaaa0ec3488",
+          "source_text": "Dispute received fee ₹1,000.00 for each dispute you receive",
           "type": "fixed_amount",
           "value": null
         }
@@ -1132,17 +1132,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute received fee ₹1,000.00 for each dispute you receive."
+          "Dispute received fee ₹1,000.00 for each dispute you receive"
         ],
         "source_entry_ids": [
-          "05741b0361954379"
+          "9f8daaaaa0ec3488"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "1000.00",
       "fixed_amount_minor": "100000",
       "fixed_currency": "INR",
-      "label": "Dispute received fee ₹1,000.00 for each dispute you receive.",
+      "label": "Dispute received fee ₹1,000.00 for each dispute you receive",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -1157,13 +1157,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "05741b0361954379",
-          "text": "Dispute received fee ₹1,000.00 for each dispute you receive."
+          "entry_id": "9f8daaaaa0ec3488",
+          "text": "Dispute received fee ₹1,000.00 for each dispute you receive"
         }
       ],
-      "source_text": "Dispute received fee ₹1,000.00 for each dispute you receive.",
+      "source_text": "Dispute received fee ₹1,000.00 for each dispute you receive",
       "source_texts": [
-        "Dispute received fee ₹1,000.00 for each dispute you receive."
+        "Dispute received fee ₹1,000.00 for each dispute you receive"
       ],
       "source_url": "https://stripe.com/in/pricing",
       "transaction_amount_max": null,
@@ -1218,12 +1218,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "6b2e11f0140bb6e0"
+        "cde479f3415c3d25"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "6b2e11f0140bb6e0",
+      "entry_id": "cde479f3415c3d25",
       "exactness": "exact",
       "fee_components": [
         {
@@ -1233,8 +1233,8 @@
           "minor_amount": "100000",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "6b2e11f0140bb6e0",
-          "source_text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually.",
+          "source_entry_id": "cde479f3415c3d25",
+          "source_text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually",
           "type": "fixed_amount",
           "value": null
         }
@@ -1242,17 +1242,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute countered fee ₹1,000.00 for each dispute you respond to manually."
+          "Dispute countered fee ₹1,000.00 for each dispute you respond to manually"
         ],
         "source_entry_ids": [
-          "6b2e11f0140bb6e0"
+          "cde479f3415c3d25"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "1000.00",
       "fixed_amount_minor": "100000",
       "fixed_currency": "INR",
-      "label": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually.",
+      "label": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -1267,13 +1267,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "6b2e11f0140bb6e0",
-          "text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually."
+          "entry_id": "cde479f3415c3d25",
+          "text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually"
         }
       ],
-      "source_text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually",
       "source_texts": [
-        "Dispute countered fee ₹1,000.00 for each dispute you respond to manually."
+        "Dispute countered fee ₹1,000.00 for each dispute you respond to manually"
       ],
       "source_url": "https://stripe.com/in/pricing",
       "transaction_amount_max": null,
@@ -3786,7 +3786,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "05741b0361954379",
+      "entry_id": "9f8daaaaa0ec3488",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -3798,9 +3798,9 @@
       "section_path": [
         "Disputes"
       ],
-      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\n₹1,000.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\n₹1,000.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\n₹1,000.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\n₹1,000.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 12,
-      "source_text": "Dispute received fee ₹1,000.00 for each dispute you receive.",
+      "source_text": "Dispute received fee ₹1,000.00 for each dispute you receive",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
         {
@@ -3825,7 +3825,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "6b2e11f0140bb6e0",
+      "entry_id": "cde479f3415c3d25",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -3839,7 +3839,7 @@
       ],
       "source_evidence": "You get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\n₹1,000.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 13,
-      "source_text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee ₹1,000.00 for each dispute you respond to manually",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
         {
@@ -5299,7 +5299,7 @@
       "source_order": 19
     },
     {
-      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\n₹1,000.00\nfor each dispute you receive.\nIn rare cases, network fees also apply.\nDispute countered fee\n₹1,000.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\n₹1,000.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\n₹1,000.00\nfor each dispute you receive\nIn rare cases, network fees also apply.\nDispute countered fee\n₹1,000.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\n₹1,000.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "heading": "Disputes",
       "level": 1,
       "links": [],
@@ -6003,7 +6003,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "f48cbc6059ac2be76d31b955f3d659c82d5807eaa51a5c2075340e3c4debb3ab",
+      "content_sha256": "b4e9bd57ba85ef64499d9e87bd4b6218b4dec2bf901065e96e18146e471c09b9",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -6019,7 +6019,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "304fcdb2f841f92a6f1f207e0ead3693126fe7c01338599bb2e2b04a3e9d710e",
+      "content_sha256": "073cba8f638ed974ef45ab15b4565bc3fcc9d13dd8f0f9108e1708f5e3701575",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",

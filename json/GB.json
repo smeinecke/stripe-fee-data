@@ -936,23 +936,23 @@
       ],
       "confidence": 0.0,
       "contributing_entry_ids": [
-        "548a841716551018"
+        "e66fb29cf3a355d6"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "548a841716551018",
+      "entry_id": "e66fb29cf3a355d6",
       "exactness": "exact",
       "fee_components": [
         {
-          "amount": "0.15",
+          "amount": "0.2",
           "basis_points": null,
           "currency": "GBP",
-          "minor_amount": "15",
+          "minor_amount": "20",
           "operator": "+",
           "schedule_id": null,
-          "source_entry_id": "548a841716551018",
-          "source_text": "0.2% + 15p per transaction after that",
+          "source_entry_id": "e66fb29cf3a355d6",
+          "source_text": "0.2% + 20p per transaction after that",
           "type": "fixed_amount",
           "value": null
         },
@@ -963,8 +963,8 @@
           "minor_amount": null,
           "operator": "+",
           "schedule_id": null,
-          "source_entry_id": "548a841716551018",
-          "source_text": "0.2% + 15p per transaction after that",
+          "source_entry_id": "e66fb29cf3a355d6",
+          "source_text": "0.2% + 20p per transaction after that",
           "type": "percentage",
           "value": "0.2"
         }
@@ -972,17 +972,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "0.2% + 15p per transaction after that"
+          "0.2% + 20p per transaction after that"
         ],
         "source_entry_ids": [
-          "548a841716551018"
+          "e66fb29cf3a355d6"
         ],
         "type": "explicit_fee_phrase"
       },
-      "fixed_amount": "0.15",
-      "fixed_amount_minor": "15",
+      "fixed_amount": "0.2",
+      "fixed_amount_minor": "20",
       "fixed_currency": "GBP",
-      "label": "0.2% + 15p per transaction after that",
+      "label": "0.2% + 20p per transaction after that",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "payments",
@@ -993,17 +993,17 @@
       "product_id": "payments",
       "provider": "stripe",
       "recurring": null,
-      "rule_id": "78a92071ef320755",
+      "rule_id": "ad07d16f09524cba",
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "548a841716551018",
-          "text": "0.2% + 15p per transaction after that"
+          "entry_id": "e66fb29cf3a355d6",
+          "text": "0.2% + 20p per transaction after that"
         }
       ],
-      "source_text": "0.2% + 15p per transaction after that",
+      "source_text": "0.2% + 20p per transaction after that",
       "source_texts": [
-        "0.2% + 15p per transaction after that"
+        "0.2% + 20p per transaction after that"
       ],
       "source_url": "https://stripe.com/gb/pricing",
       "transaction_amount_max": null,
@@ -22479,7 +22479,7 @@
       "section_path": [
         "Card transactions"
       ],
-      "source_evidence": "for the first £500,000 in card transactions\nStart today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.\n0.2% + 15p\nper transaction after that",
+      "source_evidence": "for the first £500,000 in card transactions\nStart today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.\n0.2% + 20p\nper transaction after that",
       "source_order": 76,
       "source_text": "Included",
       "source_url": "https://stripe.com/gb/pricing",
@@ -22518,7 +22518,7 @@
       "section_path": [
         "Card transactions"
       ],
-      "source_evidence": "Start today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.\n0.2% + 15p\nper transaction after that",
+      "source_evidence": "Start today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.\n0.2% + 20p\nper transaction after that",
       "source_order": 77,
       "source_text": "for the first £500,000 in card transactions",
       "source_url": "https://stripe.com/gb/pricing",
@@ -22557,7 +22557,7 @@
       "section_path": [
         "Card transactions"
       ],
-      "source_evidence": "0.2% + 15p\nper transaction after that",
+      "source_evidence": "0.2% + 20p\nper transaction after that",
       "source_order": 78,
       "source_text": "Start today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.",
       "source_url": "https://stripe.com/gb/pricing",
@@ -22584,7 +22584,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "548a841716551018",
+      "entry_id": "e66fb29cf3a355d6",
       "fee_category": "Card transactions",
       "footnotes": [],
       "links": [],
@@ -22598,11 +22598,11 @@
       ],
       "source_evidence": "",
       "source_order": 79,
-      "source_text": "0.2% + 15p per transaction after that",
+      "source_text": "0.2% + 20p per transaction after that",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
         {
-          "amount": "0.15",
+          "amount": "0.2",
           "basis_points": null,
           "currency": "GBP",
           "exactness": null,
@@ -22611,8 +22611,8 @@
           "note": null,
           "operator": "+",
           "percentage": null,
-          "raw": "15",
-          "token_id": "c0699d45d79561a0",
+          "raw": "20",
+          "token_id": "816cf6dd04476a57",
           "value": null
         },
         {
@@ -32753,7 +32753,7 @@
       "source_order": 70
     },
     {
-      "body": "Set custom controls for every transaction and update them at any time.\nIncluded\nfor the first £500,000 in card transactions\nStart today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.\n0.2% + 15p\nper transaction after that",
+      "body": "Set custom controls for every transaction and update them at any time.\nIncluded\nfor the first £500,000 in card transactions\nStart today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.\n0.2% + 20p\nper transaction after that",
       "heading": "Card transactions",
       "level": 1,
       "links": [],
@@ -36285,7 +36285,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/gb/pricing",
-      "content_sha256": "e34ecd19d1d7f8f6474057477537e08d69c513743e5f09e9fb7d06e245370d07",
+      "content_sha256": "d6242cd07c7512222ed422bb486e3af07a4ca51658d7dfdc041498e5c13340aa",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -36301,7 +36301,7 @@
     },
     {
       "canonical_url": "https://stripe.com/gb/pricing/local-payment-methods",
-      "content_sha256": "588458edb5c6eecbecd36aa4b35fec4fc3201b1bfbb05d2df949707fd091c869",
+      "content_sha256": "63f1d944c784aaa50d8d5a4fad6a208201023ecd8a429976016f79a5d14b6f23",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -37226,7 +37226,7 @@
       "section_path": [
         "Card transactions"
       ],
-      "source_evidence": "0.2% + 15p\nper transaction after that",
+      "source_evidence": "0.2% + 20p\nper transaction after that",
       "source_order": 78,
       "source_text": "Start today and we’ll waive card transaction fees for the first £500,000 in card transaction volume.",
       "source_url": "https://stripe.com/gb/pricing",

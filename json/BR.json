@@ -636,12 +636,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "010b14fe44014fa6"
+        "a596e22c0cdee78c"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "010b14fe44014fa6",
+      "entry_id": "a596e22c0cdee78c",
       "exactness": "exact",
       "fee_components": [
         {
@@ -651,8 +651,8 @@
           "minor_amount": "5500",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "010b14fe44014fa6",
-          "source_text": "Dispute received fee R$55.00 for each dispute you receive.",
+          "source_entry_id": "a596e22c0cdee78c",
+          "source_text": "Dispute received fee R$55.00 for each dispute you receive",
           "type": "fixed_amount",
           "value": null
         }
@@ -660,17 +660,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute received fee R$55.00 for each dispute you receive."
+          "Dispute received fee R$55.00 for each dispute you receive"
         ],
         "source_entry_ids": [
-          "010b14fe44014fa6"
+          "a596e22c0cdee78c"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "55.00",
       "fixed_amount_minor": "5500",
       "fixed_currency": "BRL",
-      "label": "Dispute received fee R$55.00 for each dispute you receive.",
+      "label": "Dispute received fee R$55.00 for each dispute you receive",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -685,13 +685,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "010b14fe44014fa6",
-          "text": "Dispute received fee R$55.00 for each dispute you receive."
+          "entry_id": "a596e22c0cdee78c",
+          "text": "Dispute received fee R$55.00 for each dispute you receive"
         }
       ],
-      "source_text": "Dispute received fee R$55.00 for each dispute you receive.",
+      "source_text": "Dispute received fee R$55.00 for each dispute you receive",
       "source_texts": [
-        "Dispute received fee R$55.00 for each dispute you receive."
+        "Dispute received fee R$55.00 for each dispute you receive"
       ],
       "source_url": "https://stripe.com/en-br/pricing",
       "transaction_amount_max": null,
@@ -746,12 +746,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "5fd190040c07f5ef"
+        "d44f8b59b0f9586e"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "5fd190040c07f5ef",
+      "entry_id": "d44f8b59b0f9586e",
       "exactness": "exact",
       "fee_components": [
         {
@@ -761,8 +761,8 @@
           "minor_amount": "5500",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "5fd190040c07f5ef",
-          "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually.",
+          "source_entry_id": "d44f8b59b0f9586e",
+          "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually",
           "type": "fixed_amount",
           "value": null
         }
@@ -770,17 +770,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute countered fee R$55.00 for each dispute you respond to manually."
+          "Dispute countered fee R$55.00 for each dispute you respond to manually"
         ],
         "source_entry_ids": [
-          "5fd190040c07f5ef"
+          "d44f8b59b0f9586e"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "55.00",
       "fixed_amount_minor": "5500",
       "fixed_currency": "BRL",
-      "label": "Dispute countered fee R$55.00 for each dispute you respond to manually.",
+      "label": "Dispute countered fee R$55.00 for each dispute you respond to manually",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -795,13 +795,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "5fd190040c07f5ef",
-          "text": "Dispute countered fee R$55.00 for each dispute you respond to manually."
+          "entry_id": "d44f8b59b0f9586e",
+          "text": "Dispute countered fee R$55.00 for each dispute you respond to manually"
         }
       ],
-      "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually",
       "source_texts": [
-        "Dispute countered fee R$55.00 for each dispute you respond to manually."
+        "Dispute countered fee R$55.00 for each dispute you respond to manually"
       ],
       "source_url": "https://stripe.com/en-br/pricing",
       "transaction_amount_max": null,
@@ -4540,7 +4540,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "010b14fe44014fa6",
+      "entry_id": "a596e22c0cdee78c",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -4552,9 +4552,9 @@
       "section_path": [
         "Disputes"
       ],
-      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\nR$55.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nR$55.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\nR$55.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nR$55.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 9,
-      "source_text": "Dispute received fee R$55.00 for each dispute you receive.",
+      "source_text": "Dispute received fee R$55.00 for each dispute you receive",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
         {
@@ -4579,7 +4579,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "5fd190040c07f5ef",
+      "entry_id": "d44f8b59b0f9586e",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -4593,7 +4593,7 @@
       ],
       "source_evidence": "You get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nR$55.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 10,
-      "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
         {
@@ -7320,7 +7320,7 @@
       "source_order": 19
     },
     {
-      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\nR$55.00\nfor each dispute you receive.\nIn rare cases, network fees also apply.\nDispute countered fee\nR$55.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nR$55.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\nR$55.00\nfor each dispute you receive\nIn rare cases, network fees also apply.\nDispute countered fee\nR$55.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nR$55.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "heading": "Disputes",
       "level": 1,
       "links": [],
@@ -8331,7 +8331,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-br/pricing",
-      "content_sha256": "1d501c79b3476a6ed8b5600c29c0b8e7d1e5f2a7089762d4c9d29af8ddc479b8",
+      "content_sha256": "40cc663ecf4d1614d194833e04fec18aae3abc1671cd0f3a1cc9329757f626eb",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -8347,7 +8347,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/pricing/local-payment-methods",
-      "content_sha256": "1e91861291e7593f089746e5f437aa65c14a83aa898d081d7424ecdcdbbdfe56",
+      "content_sha256": "d86da418c7f9ac841d11c46f01ea3e8ade855f80c5dd264d37290d078a999967",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",

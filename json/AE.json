@@ -641,12 +641,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "81b92f1902b55e38"
+        "3a8176aef3da3422"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "81b92f1902b55e38",
+      "entry_id": "3a8176aef3da3422",
       "exactness": "exact",
       "fee_components": [
         {
@@ -656,8 +656,8 @@
           "minor_amount": "6000",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "81b92f1902b55e38",
-          "source_text": "Dispute received fee AED60.00 for each dispute you receive.",
+          "source_entry_id": "3a8176aef3da3422",
+          "source_text": "Dispute received fee AED60.00 for each dispute you receive",
           "type": "fixed_amount",
           "value": null
         }
@@ -665,17 +665,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute received fee AED60.00 for each dispute you receive."
+          "Dispute received fee AED60.00 for each dispute you receive"
         ],
         "source_entry_ids": [
-          "81b92f1902b55e38"
+          "3a8176aef3da3422"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "60.00",
       "fixed_amount_minor": "6000",
       "fixed_currency": "AED",
-      "label": "Dispute received fee AED60.00 for each dispute you receive.",
+      "label": "Dispute received fee AED60.00 for each dispute you receive",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -690,13 +690,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "81b92f1902b55e38",
-          "text": "Dispute received fee AED60.00 for each dispute you receive."
+          "entry_id": "3a8176aef3da3422",
+          "text": "Dispute received fee AED60.00 for each dispute you receive"
         }
       ],
-      "source_text": "Dispute received fee AED60.00 for each dispute you receive.",
+      "source_text": "Dispute received fee AED60.00 for each dispute you receive",
       "source_texts": [
-        "Dispute received fee AED60.00 for each dispute you receive."
+        "Dispute received fee AED60.00 for each dispute you receive"
       ],
       "source_url": "https://stripe.com/ae/pricing",
       "transaction_amount_max": null,
@@ -751,12 +751,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "6b4575626f30c791"
+        "1422ffbbda5396e1"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "6b4575626f30c791",
+      "entry_id": "1422ffbbda5396e1",
       "exactness": "exact",
       "fee_components": [
         {
@@ -766,8 +766,8 @@
           "minor_amount": "6000",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "6b4575626f30c791",
-          "source_text": "Dispute countered fee AED60.00 for each dispute you respond to manually.",
+          "source_entry_id": "1422ffbbda5396e1",
+          "source_text": "Dispute countered fee AED60.00 for each dispute you respond to manually",
           "type": "fixed_amount",
           "value": null
         }
@@ -775,17 +775,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute countered fee AED60.00 for each dispute you respond to manually."
+          "Dispute countered fee AED60.00 for each dispute you respond to manually"
         ],
         "source_entry_ids": [
-          "6b4575626f30c791"
+          "1422ffbbda5396e1"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "60.00",
       "fixed_amount_minor": "6000",
       "fixed_currency": "AED",
-      "label": "Dispute countered fee AED60.00 for each dispute you respond to manually.",
+      "label": "Dispute countered fee AED60.00 for each dispute you respond to manually",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -800,13 +800,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "6b4575626f30c791",
-          "text": "Dispute countered fee AED60.00 for each dispute you respond to manually."
+          "entry_id": "1422ffbbda5396e1",
+          "text": "Dispute countered fee AED60.00 for each dispute you respond to manually"
         }
       ],
-      "source_text": "Dispute countered fee AED60.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee AED60.00 for each dispute you respond to manually",
       "source_texts": [
-        "Dispute countered fee AED60.00 for each dispute you respond to manually."
+        "Dispute countered fee AED60.00 for each dispute you respond to manually"
       ],
       "source_url": "https://stripe.com/ae/pricing",
       "transaction_amount_max": null,
@@ -4903,7 +4903,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "81b92f1902b55e38",
+      "entry_id": "3a8176aef3da3422",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -4915,9 +4915,9 @@
       "section_path": [
         "Disputes"
       ],
-      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\nAED60.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nAED60.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "source_evidence": "In rare cases, network fees also apply.\nDispute countered fee\nAED60.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nAED60.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 8,
-      "source_text": "Dispute received fee AED60.00 for each dispute you receive.",
+      "source_text": "Dispute received fee AED60.00 for each dispute you receive",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
         {
@@ -4942,7 +4942,7 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "6b4575626f30c791",
+      "entry_id": "1422ffbbda5396e1",
       "fee_category": "Disputes",
       "footnotes": [],
       "links": [],
@@ -4956,7 +4956,7 @@
       ],
       "source_evidence": "You get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nAED60.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "source_order": 9,
-      "source_text": "Dispute countered fee AED60.00 for each dispute you respond to manually.",
+      "source_text": "Dispute countered fee AED60.00 for each dispute you respond to manually",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
         {
@@ -7563,7 +7563,7 @@
       "source_order": 17
     },
     {
-      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\nAED60.00\nfor each dispute you receive.\nIn rare cases, network fees also apply.\nDispute countered fee\nAED60.00\nfor each dispute you respond to manually.\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nAED60.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
+      "body": "Respond to card payment disputes, also known as chargebacks.\nDispute received fee\nAED60.00\nfor each dispute you receive\nIn rare cases, network fees also apply.\nDispute countered fee\nAED60.00\nfor each dispute you respond to manually\nYou get this fee back for won disputes. You don't get this fee back for lost disputes.\nDispute appealed fee\nAED60.00\nfor each dispute you appeal.\nYou don't get this fee back, even if you win. Additional network fees apply.",
       "heading": "Disputes",
       "level": 1,
       "links": [],
@@ -8542,7 +8542,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/ae/pricing",
-      "content_sha256": "87c6e7330866f8b99e2f9a0b2ab174e5042f507a1b7f7b7c488c887974718a04",
+      "content_sha256": "fa40fa3fa3091c9832bb7e1832d639ac6973579c1501c514d64e9f527fc9add0",
       "detected_currency": "AED",
       "detected_locale": "en-ae",
       "detected_market": "AE",
@@ -8558,7 +8558,7 @@
     },
     {
       "canonical_url": "https://stripe.com/ae/pricing",
-      "content_sha256": "f649e5816960a0b7a5b03574df6f7eda35181be53e70da3a2eafa5eeaffc6de2",
+      "content_sha256": "ade8f3c1a3a122dd4a28d5886a6c47c02f3c436511e8ce85dbd7dbba764ee7ba",
       "detected_currency": "AED",
       "detected_locale": "en-ae",
       "detected_market": "AE",
