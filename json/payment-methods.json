@@ -17,7 +17,6 @@
         "5d23fd46098b8d2a",
         "61afba088ffb9662",
         "653c25f132f67de5",
-        "6dc8814ccf9c3b27",
         "7983f7efbbb0d3dd",
         "91a634ee0a6be318",
         "954f72c2d355221a",
@@ -25,9 +24,11 @@
         "a178cee3c723887a",
         "a349b89f197dc723",
         "adb6f0ede9172ca8",
+        "ae7916a2d3dba8e6",
         "aedbc1f12de9caba",
         "ba85610c42d0ecfe",
         "c267b1b7b70f8f48",
+        "cb3fd5db4965c708",
         "d829e1a5ee9fe93c",
         "e4dac04bf9c11d45",
         "e9bd83293de120a7",
@@ -41,6 +42,7 @@
         "https://stripe.com/en-de/pricing/local-payment-methods",
         "https://stripe.com/en-jp/pricing/local-payment-methods",
         "https://stripe.com/gb/pricing/local-payment-methods",
+        "https://stripe.com/payments/pricing",
         "https://stripe.com/pricing",
         "https://stripe.com/pricing/local-payment-methods"
       ],
@@ -56,13 +58,14 @@
       "display_name": "Affirm",
       "family": "other",
       "fee_rule_refs": [
-        "65dce4a66abf20a9",
-        "6b010a583870e57e",
-        "747bca31bd6892cd"
+        "1cfbba5e7c90731b",
+        "bd761fed1fa9cb10",
+        "ca647f08b84670c7"
       ],
       "localized_names": [],
       "method_id": "affirm",
       "source_refs": [
+        "https://stripe.com/pricing",
         "https://stripe.com/pricing/local-payment-methods"
       ],
       "supported_account_countries": [
@@ -73,14 +76,15 @@
       "display_name": "Afterpay",
       "family": "other",
       "fee_rule_refs": [
-        "3ec315d7bd35a822",
-        "6d4cac51516d8da5",
-        "b58ba75aeee069dd",
-        "e298d862daaa655d"
+        "3e8b29e69724a0dc",
+        "6c1a9bfc83b5ef7d",
+        "d8727b236804401c",
+        "f617204bafb366cf"
       ],
       "localized_names": [],
       "method_id": "afterpay",
       "source_refs": [
+        "https://stripe.com/au/pricing",
         "https://stripe.com/au/pricing/local-payment-methods"
       ],
       "supported_account_countries": [
@@ -93,10 +97,10 @@
       "fee_rule_refs": [
         "02ca54518ea696e3",
         "147b0e08f6a58458",
+        "18c7395539094689",
         "1b03ead325c4d8e5",
+        "3f70aaa59e98679c",
         "45e7cea9ef69141c",
-        "a35edaaa5e7af0d1",
-        "b4e356a2b7544d97",
         "cb618d33545d37c1",
         "cf77412812a3df27",
         "cfe04db748f7b899",
@@ -123,9 +127,9 @@
       "display_name": "Amazon Pay",
       "family": "wallet",
       "fee_rule_refs": [
-        "0f3422cf53b3ef97",
         "462fbc268970b346",
         "488d923b40e6a49a",
+        "68704d78038d6075",
         "87ac886e91b38e37",
         "c9cc5a93e46ab755",
         "d07f56ddcad0c62f",
@@ -151,8 +155,8 @@
         "75595f206b0ec1dd",
         "95dd4d4b390c2793",
         "ad76fd90f10827be",
-        "b139fd86a79e4c5b",
         "b670e107eee8c6cb",
+        "dbb35d9321582c4c",
         "f215d9f21dd9d849"
       ],
       "localized_names": [],
@@ -173,8 +177,8 @@
       "family": "bank_debit",
       "fee_rule_refs": [
         "111f4f04ee47d79e",
+        "1b2b59824f743c49",
         "26e0a1d327e4b629",
-        "29e63b1884825c5b",
         "32a07a7cb9a222ae",
         "371b3efad8aa9288",
         "3a1fe8a162fb3ed5",
@@ -195,6 +199,7 @@
         "9be9c0f674b0ca13",
         "a591e92895b8c2fd",
         "a5afa04c79e3a180",
+        "b31fa29ef4c380ea",
         "eaef0d0e433feeb4",
         "f69c9f461c3d3134",
         "fab23034723ac643"
@@ -223,16 +228,16 @@
         "0a12c43f1339eec2",
         "0fa007d19d67a6e3",
         "1db1c34e0d478010",
+        "1e5cc22ca68ba87c",
         "2a7d2fa262fe2e16",
         "3b383ed82af71bf5",
         "3b464be731a63e19",
         "3c47ebae6abf0557",
+        "951d14ffbcaf95b6",
         "a560101e5793425f",
         "a86f6e63f775415c",
         "ad169e2a449a897b",
         "bfe091900c736745",
-        "c4a4b99cc2482ec3",
-        "c7817c664287fd46",
         "edd2dfbebdceabdc"
       ],
       "localized_names": [],
@@ -257,7 +262,6 @@
       "family": "other",
       "fee_rule_refs": [
         "05e23f9c76046efb",
-        "0bf6301a79192ee8",
         "0c391d498b5db724",
         "1129bf0a7caef34e",
         "14bc07d38b9aafa6",
@@ -275,7 +279,6 @@
         "78d38e2b7ea34d65",
         "8c3f9364fc8059ef",
         "9357832d2caa594c",
-        "a07406183c402b17",
         "a2e2d8066328e671",
         "a63a13552fa1255d",
         "ad61f86e32993247",
@@ -283,7 +286,6 @@
         "c69febda21b6263e",
         "c77dcc0b7801255c",
         "ce3313e1b74adfc4",
-        "d41580f0507f921c",
         "ddb1acb2cf28170e",
         "e30a76d65a7d260d"
       ],
@@ -291,7 +293,6 @@
       "method_id": "bank_transfer",
       "source_refs": [
         "https://stripe.com/au/pricing/local-payment-methods",
-        "https://stripe.com/en-br/pricing",
         "https://stripe.com/en-de/pricing/local-payment-methods",
         "https://stripe.com/en-jp/pricing/local-payment-methods",
         "https://stripe.com/gb/pricing/local-payment-methods",
@@ -299,7 +300,6 @@
       ],
       "supported_account_countries": [
         "AU",
-        "BR",
         "DE",
         "GB",
         "JP",
@@ -310,10 +310,10 @@
       "display_name": "Billie",
       "family": "buy_now_pay_later",
       "fee_rule_refs": [
-        "3ffe0a5a3f6604e1",
-        "6a2a31099f86ec14",
-        "927401aef47005b0",
-        "989d2a3a313fcf68"
+        "17c938fcc07b58d7",
+        "4a4df6c1b4197812",
+        "bd0bd0de72be9016",
+        "f66da94ec0e97893"
       ],
       "localized_names": [],
       "method_id": "billie",
@@ -332,18 +332,18 @@
       "fee_rule_refs": [
         "03e00bb23ce4ea6a",
         "178dd967f7ba1ebd",
-        "193c4f9e796ce080",
         "2049f2154e87dec6",
         "37cf2c8d9243d10c",
         "38a1058f0fd47264",
         "4df3f62dd6407079",
         "554d8c62a7292512",
+        "6cc78678d6edad01",
         "7a75dafdfabb7121",
+        "96a0400a3cb027ad",
         "a97dad52be7cc1ab",
         "b216d94700a30b14",
         "b870e7197d95416e",
-        "c3ccf03ab263dd7b",
-        "c629db5ccf32a205"
+        "c3ccf03ab263dd7b"
       ],
       "localized_names": [],
       "method_id": "bizum",
@@ -371,13 +371,13 @@
         "45415d6af14a99a0",
         "490a3afa8d0cf0b9",
         "4f05003029dbc570",
+        "51af429c820bc173",
         "54c0214ae91fc6ff",
-        "67d083b79387d422",
         "685646fe92c1f8d0",
         "6978d81270e27bb0",
         "6fcf9732f099254a",
         "86b7bbb2bae1eadb",
-        "d46ade89ee2cea5d",
+        "904fb151bbffffdf",
         "d531aab2e50bbf50",
         "e5971ff6b209d4a6"
       ],
@@ -402,74 +402,91 @@
       "display_name": "Card",
       "family": "card",
       "fee_rule_refs": [
-        "05523dd74434ccdf",
+        "0535e8bfc94404f6",
         "13b5f3efd1506229",
         "16fd0a90f2f5065d",
-        "1c127474c77028de",
+        "18ab4ff081964f8e",
+        "19701db7eb2225a4",
         "1f81aa4b79f7ee68",
+        "231807b9607631e6",
         "24264fb141b22104",
+        "278dfa85f33d0ca3",
         "297758ee820729a0",
-        "2c6ac3f09f7ea5a5",
-        "2f1225ab9a3f73fc",
-        "359c4df4dbd54c45",
+        "2d18f7f7acc9b553",
+        "37725b48eaad799e",
         "3963ece32d3d4b65",
         "3b55c9d766475a5e",
-        "3c811daf79095c13",
+        "4030aee902078383",
         "407cfb4d646812c5",
         "42889d79ad3c2caa",
-        "432aa787b70665a7",
-        "48dda1f454b801e2",
-        "4deb5683ac40f1f5",
-        "51b0e1aeb1a551cb",
-        "5342d7d8c3fe2e19",
+        "428d9b399ad19421",
+        "444f68992fe370ab",
+        "48608e42484d926e",
+        "4a99f6d1b848d15c",
+        "4d96d57b474979ea",
+        "530e4c56c1689a25",
+        "5569a25c22f639d0",
+        "579bb4b7470e205c",
         "5d92d9a9184d6f36",
+        "64c11425a2c831e9",
         "64e2a9be4bd4d819",
         "68987ec0b8649d7d",
-        "69af75bf06eb7e90",
-        "69f238bbda46a7fb",
-        "6bd344a98090edbe",
-        "6c0b4fcc976947f1",
+        "6d177b49ca362470",
         "7714932d6f0b7117",
-        "77f043c89a1f5365",
         "785d9e882ed92c2e",
-        "8370d8b8042c19aa",
-        "844fef2aedcb31bf",
+        "81a945db6c34214a",
+        "857b8f954aa1b365",
+        "85a9b51fc609fe7a",
+        "89483a05a34c2eb1",
         "89ae50007e449af2",
-        "91be45ee96e72e1a",
+        "935f29827928b4cd",
         "95f80830bf0d02cf",
-        "9825b6e921aa3dc2",
         "98772b36e8b0a982",
-        "9dded4b573a38f84",
-        "a8c794b8e2c3552a",
-        "b989db6c004a0827",
-        "c27290fce871e22e",
-        "c30bd82e7b1e4e8f",
-        "c484928ce65ac15e",
+        "9a45a59ebebf8b8c",
+        "9ab8c802b8dce14b",
+        "a0e37d15430ca2fa",
+        "a14954c1a93db8a7",
+        "aa8c9092687c8c2e",
+        "ae0cf113a4174625",
+        "b4da677eac9f48f2",
+        "c51d24373935b882",
+        "c57d364447bb439e",
         "c58bd314c653e697",
-        "cfdb181e7071cf59",
+        "ca2cc99055d9c86d",
+        "d44c8806c7be5393",
+        "da2b01a31c4cb116",
+        "da75f142cb52cae8",
+        "daa893ca18267956",
+        "dca364322eb1b1cd",
+        "de7cb6e3a87f9117",
+        "e41590d819a17152",
         "e4a5d1320dad538a",
-        "e71a79e81dd8d6c7",
         "f0c8493e493e1df4",
         "f1d652897351a0a3",
+        "f1f63aafbc9da152",
         "f4458645e2ce61ae",
+        "f5e0cd95e7288d3e",
+        "f946921ba7f9c4d3",
         "ffaac752627e59b4"
       ],
       "localized_names": [],
       "method_id": "card",
       "source_refs": [
-        "https://stripe.com/ae/pricing",
+        "https://stripe.com/ae/payments/pricing",
+        "https://stripe.com/au/payments/pricing",
         "https://stripe.com/au/pricing",
-        "https://stripe.com/au/pricing/local-payment-methods",
-        "https://stripe.com/en-br/pricing",
+        "https://stripe.com/en-br/payments/pricing",
+        "https://stripe.com/en-de/payments/pricing",
         "https://stripe.com/en-de/pricing",
         "https://stripe.com/en-de/pricing/local-payment-methods",
-        "https://stripe.com/en-jp/pricing",
-        "https://stripe.com/en-jp/pricing/local-payment-methods",
+        "https://stripe.com/en-jp/payments/pricing",
+        "https://stripe.com/gb/payments/pricing",
         "https://stripe.com/gb/pricing",
         "https://stripe.com/gb/pricing/local-payment-methods",
+        "https://stripe.com/in/payments/pricing",
         "https://stripe.com/in/pricing",
-        "https://stripe.com/pricing",
-        "https://stripe.com/pricing/local-payment-methods"
+        "https://stripe.com/payments/pricing",
+        "https://stripe.com/pricing"
       ],
       "supported_account_countries": [
         "AE",
@@ -486,9 +503,9 @@
       "display_name": "Cash App Afterpay",
       "family": "other",
       "fee_rule_refs": [
-        "2b17d825ae531cee",
-        "cd2b0bb356e57c02",
-        "da92a4945c06e3e2"
+        "2446c4fb13af2ccf",
+        "3a3abb72a30e482b",
+        "5c4a8eaefeecdf61"
       ],
       "localized_names": [],
       "method_id": "cash_app_afterpay",
@@ -504,7 +521,7 @@
       "family": "other",
       "fee_rule_refs": [
         "1082a4f4509fb988",
-        "165ccef37862d497",
+        "60f373d3f34a4c2e",
         "680078196a01f8f1",
         "af0869e99996695e"
       ],
@@ -521,10 +538,9 @@
       "display_name": "Clearpay",
       "family": "other",
       "fee_rule_refs": [
-        "161ec9fc8665d5c4",
-        "6b378b8b99662f69",
-        "ad61116726dac38c",
-        "d890b347f803483d"
+        "5e06014baa47fa72",
+        "6cd1ff5d0fe2b548",
+        "a43a93bca193d8b6"
       ],
       "localized_names": [],
       "method_id": "clearpay",
@@ -540,8 +556,8 @@
       "family": "other",
       "fee_rule_refs": [
         "41789af0cbca57df",
-        "94ab695ea9733ab1",
-        "9f11fcab834e7c89"
+        "9f11fcab834e7c89",
+        "fa640a603d76b99c"
       ],
       "localized_names": [],
       "method_id": "click_to_pay",
@@ -561,13 +577,13 @@
         "259612a98b3a700e",
         "32c5fb0e6ef51ba7",
         "3dc5b85ef250be37",
-        "47cd2c066fdedf0b",
         "5a61cfdab4986c96",
         "5b9c4830b1c89d0a",
-        "7513df5e832bcf52",
         "9c361d163f0d12bb",
         "a32679c906895a40",
         "b8090b3e1f3952d1",
+        "ba2313ea70361d18",
+        "bacedb8606e5b0ee",
         "e2c575a3d5aab485",
         "ef0a8775e5bfb975"
       ],
@@ -596,7 +612,7 @@
         "144887191a6be805",
         "1b3a88f04ead5352",
         "3464bf201c5dacd3",
-        "a17251b4afda11dd",
+        "356f41c4ff829148",
         "a3a787a0ca18e124",
         "c68a873e5318d158",
         "dad66abc57c95f6a"
@@ -654,56 +670,63 @@
       "display_name": "Klarna",
       "family": "buy_now_pay_later",
       "fee_rule_refs": [
-        "06e22cc7746b6f51",
-        "0a1defd2dfa850fb",
-        "0b0178e22260edb9",
-        "0cb86ec593d27db0",
-        "14e609a93bb5ad6a",
-        "16d9dcc59afada75",
-        "224b2fd885d6cc3e",
-        "225dc90e0ab3e6f7",
-        "22a93dd12db8b0eb",
-        "252161002b47ed6f",
-        "2c520f155cb57bb8",
-        "2e303232d978f461",
-        "3837946256bfc20e",
-        "431cf0bb494604ac",
-        "4bb4cd4767762d0c",
-        "4c7e9f97ff0e5fe4",
-        "56cd4f28e05a1845",
-        "5b16d271398bdd10",
-        "5c169448e18fe7a8",
-        "5eb3d817490aed98",
-        "5f1df43006a77c22",
-        "605fd3377adc350d",
-        "7755d38faaf11bd8",
-        "7a981d49509b1178",
-        "7eeb9eea18b8124d",
-        "8cfb3b8a256cf3c3",
-        "8f0f7fb293ef4a68",
-        "a7fe381937836f1d",
-        "a8dd7841b359b3de",
-        "b6d29f5635302a30",
-        "b73fee620a4170b7",
-        "b85c37cc4c6251f0",
-        "ceb242cbef183839",
-        "d1dc4cd5419d4477",
-        "d4505bd99352c875",
-        "e47e46fdb5fe27e9",
-        "ef9fd123ab920d71",
-        "f3378cc17ac125a5",
-        "f724587bfeec3274",
-        "fd934a84955a5398"
+        "03dc86da038107ce",
+        "05c3d5ea0cad4759",
+        "1bc2cde15852e369",
+        "24d6f375c876cf76",
+        "2e6be1f15c19b347",
+        "3433751529c59edb",
+        "35f2c1034a8fefbc",
+        "3ad5d99a90672837",
+        "3ec12a999c854484",
+        "4330026629ed585f",
+        "561d39e30dbfae80",
+        "5857bc68adb69e32",
+        "5fb06b5bfdad357a",
+        "629483aa73d746c4",
+        "67f739ff1d59d019",
+        "6e5b4ccfdd3b21fd",
+        "72e1793f13d80791",
+        "872cbbce66f3d3d4",
+        "89cb3f0122044ac3",
+        "90a2c4f15840176f",
+        "913d2d133370e048",
+        "92c40d2ced169e98",
+        "98af5460d3829a42",
+        "98cbfa8530a715fa",
+        "9bd1ab4aa13f5f42",
+        "a0d790481715daba",
+        "a3c16516e9a5d805",
+        "a4365186a45e800a",
+        "a4797ad925018224",
+        "a636fbd1e1fe9480",
+        "a7607334871193bc",
+        "b3164016607ab05e",
+        "be6cff3859b7fee8",
+        "cfe14672b2a2f612",
+        "d0a5a4b0b4d1a5a7",
+        "d367c7e233647d1d",
+        "d3b9b6b7baa982d0",
+        "d5d40f056c04398b",
+        "d740751192d95c38",
+        "f855adf4bac3b338",
+        "f86cb7a1042ffaeb",
+        "fbcbca25e9dea204",
+        "fdce504c076ed0ae",
+        "fe0a06a83ac2c250",
+        "ff5c6be210976397"
       ],
       "localized_names": [],
       "method_id": "klarna",
       "source_refs": [
         "https://stripe.com/au/pricing/local-payment-methods",
+        "https://stripe.com/en-de/payments/pricing",
         "https://stripe.com/en-de/pricing",
         "https://stripe.com/en-de/pricing/local-payment-methods",
+        "https://stripe.com/gb/payments/pricing",
         "https://stripe.com/gb/pricing",
         "https://stripe.com/gb/pricing/local-payment-methods",
-        "https://stripe.com/pricing",
+        "https://stripe.com/payments/pricing",
         "https://stripe.com/pricing/local-payment-methods"
       ],
       "supported_account_countries": [
@@ -717,13 +740,12 @@
       "display_name": "Konbini",
       "family": "other",
       "fee_rule_refs": [
-        "59950ebe6e8a9cf7",
-        "ac75caddfb621000"
+        "779f0799034585d1"
       ],
       "localized_names": [],
       "method_id": "konbini",
       "source_refs": [
-        "https://stripe.com/en-jp/pricing"
+        "https://stripe.com/en-jp/pricing/local-payment-methods"
       ],
       "supported_account_countries": [
         "JP"
@@ -734,18 +756,24 @@
       "family": "other",
       "fee_rule_refs": [
         "1bd15ce4b6506ad4",
-        "401cf10bf38224e5",
-        "a62a79b091dadf2f",
+        "889f33294bcb9110",
+        "a7882d33460698a9",
         "b8723557de55bd85",
         "b872899f44bf010d",
+        "c0f9a157d2ad27bb",
+        "cae0041999127729",
+        "d1531a293a9bb02e",
         "ef798554dd4d2296"
       ],
       "localized_names": [],
       "method_id": "link",
       "source_refs": [
+        "https://stripe.com/en-de/payments/pricing",
+        "https://stripe.com/pricing",
         "https://stripe.com/pricing/local-payment-methods"
       ],
       "supported_account_countries": [
+        "DE",
         "US"
       ]
     },
@@ -757,15 +785,15 @@
         "12ee9962b68351ab",
         "13181cc4af4c14e9",
         "14cfc461b3173df2",
-        "15d7597415767750",
         "1d93c0e2a513ada7",
         "40f52faea380472e",
+        "41a64880b1416776",
         "70f75b52d7c58712",
+        "77f7cb5dd4a6dff3",
         "7b29ade21fd8ca1b",
         "a5b23a2eb9b56f08",
         "a5f64939294391d1",
         "b5d3d1d0dae99a5e",
-        "cfb6adb00b26b899",
         "dd3e38222b6acdda",
         "ecebfa1eaa215d5c"
       ],
@@ -806,14 +834,14 @@
       "display_name": "Multibanco",
       "family": "cash_voucher",
       "fee_rule_refs": [
-        "14532e0de1e7ba5c",
-        "248f188f59c116ac",
-        "7f04f6716e9e3db9",
-        "80236f67a072fa62",
-        "a996e7bb67faa443",
-        "b17432b7b0afa559",
-        "f3d836a9ffbc6de1",
-        "fc00d7a575c77568"
+        "074ddbddfd6c2da8",
+        "07c77ce06de5381c",
+        "49e3871533ddcbcf",
+        "65582a8c2ed87aad",
+        "6c1e58ee55b58cc8",
+        "9ef88fdee9d91871",
+        "d7eb1e634fa4159c",
+        "d9e96660d39c42f2"
       ],
       "localized_names": [],
       "method_id": "multibanco",
@@ -829,40 +857,13 @@
       ]
     },
     {
-      "display_name": "Pad",
-      "family": "other",
-      "fee_rule_refs": [
-        "0dff856238807a80",
-        "2150b783565c3d2d",
-        "28526b269c0d08c6",
-        "8e0572c44a1f1232",
-        "b376d4bd53221759"
-      ],
-      "localized_names": [],
-      "method_id": "pad",
-      "source_refs": [
-        "https://stripe.com/au/pricing/local-payment-methods",
-        "https://stripe.com/en-de/pricing/local-payment-methods",
-        "https://stripe.com/en-jp/pricing/local-payment-methods",
-        "https://stripe.com/gb/pricing/local-payment-methods",
-        "https://stripe.com/pricing/local-payment-methods"
-      ],
-      "supported_account_countries": [
-        "AU",
-        "DE",
-        "GB",
-        "JP",
-        "US"
-      ]
-    },
-    {
       "display_name": "Pay By Bank",
       "family": "bank_redirect",
       "fee_rule_refs": [
         "18c8a29c1609ab8e",
+        "2670d0c5807d842b",
         "2c420c8244fd396b",
         "2df7c5507b84ff70",
-        "2f5189b0a4945345",
         "35cdff2b381ed66c",
         "4491bbb0688defde",
         "460f256840958c8d",
@@ -870,8 +871,8 @@
         "a22f5b81bb067576",
         "a81eb33b0654c2a7",
         "ac30b5564a8b37f7",
-        "b00794cd1d463c1c",
         "c526df8ab58e0e1a",
+        "e0e8e58e120ef018",
         "fb6b8ce8605d6608",
         "fcf9faf67b784b15"
       ],
@@ -896,10 +897,10 @@
       "display_name": "Paypal",
       "family": "wallet",
       "fee_rule_refs": [
-        "1d63222c40888c30",
         "4a24e497df4ea3a9",
         "68711951e6f6dbe3",
-        "a697fdb509b0d274"
+        "a697fdb509b0d274",
+        "db06f85fb25300f3"
       ],
       "localized_names": [],
       "method_id": "paypal",
@@ -916,7 +917,7 @@
       "display_name": "Paypay",
       "family": "other",
       "fee_rule_refs": [
-        "bfe1cd0632cafc0b"
+        "8a0b2564d2ade152"
       ],
       "localized_names": [],
       "method_id": "paypay",
@@ -934,10 +935,7 @@
         "093b15c4ffae3243",
         "17fa8de0028a2155",
         "19855d065e8fb92f",
-        "1c04703e668b812e",
-        "46598fa8fc7c7a44",
         "4a6d45e523487940",
-        "527bcb6cae2e553d",
         "553bba28cd434417",
         "7e29067fc40c6b7a",
         "80b995d3ca5d6c4e",
@@ -952,10 +950,9 @@
       "method_id": "pix",
       "source_refs": [
         "https://stripe.com/au/pricing/local-payment-methods",
-        "https://stripe.com/en-br/pricing/local-payment-methods",
+        "https://stripe.com/en-br/payments/pricing",
         "https://stripe.com/en-de/pricing/local-payment-methods",
         "https://stripe.com/gb/pricing/local-payment-methods",
-        "https://stripe.com/pricing",
         "https://stripe.com/pricing/local-payment-methods"
       ],
       "supported_account_countries": [
@@ -970,16 +967,16 @@
       "display_name": "Przelewy24",
       "family": "bank_redirect",
       "fee_rule_refs": [
+        "09434bf885beb6e0",
         "0d9987b21544830e",
         "0e4a1253df5f856d",
         "1c7f8e5b1d19aa75",
         "286189393ecfaada",
         "2df75d43a356989d",
         "444ec42504a205cf",
-        "55e594739378e06a",
         "788d807844b6be84",
-        "7a46bfdf20330acf",
         "a0f5b2dfaea0c088",
+        "abb205b6a261d6a4",
         "b17541321505c480",
         "dab225932dc20fbe",
         "fc4c0b96ad99937b",
@@ -1006,8 +1003,8 @@
       "display_name": "Revolut Pay",
       "family": "wallet",
       "fee_rule_refs": [
+        "44b75f1fd69003ff",
         "86eb77955de56313",
-        "87f0629d27d55e29",
         "a6b40a1b808ce114",
         "d1e0f20c975dd8f6"
       ],
@@ -1026,18 +1023,18 @@
       "display_name": "Satispay",
       "family": "wallet",
       "fee_rule_refs": [
-        "0f14bd483ee4da70",
         "0f1cff48a361f9e9",
         "1347abd155e5937a",
         "14700129e2b01147",
-        "1a199127890bd564",
         "41af53be1bcedf26",
         "59006e33f1905bec",
         "940985297b852cb4",
         "b1872bdbcb4e5d80",
         "b278df03c4c1b392",
         "b2e5cf4d3292e293",
-        "b55c6664e2bf837e"
+        "b55c6664e2bf837e",
+        "b61a1e8e953ae739",
+        "d019f27f500595ea"
       ],
       "localized_names": [],
       "method_id": "satispay",
@@ -1058,15 +1055,20 @@
       "display_name": "Scalapay",
       "family": "buy_now_pay_later",
       "fee_rule_refs": [
-        "1f68b648d8c6f3c3",
-        "23960a1f33cecb00",
-        "484ef749c375ccea",
-        "60402448bd293b50",
-        "612a9cb8d79784f0",
-        "9217127dc3f5bb44",
-        "bf567e482ed8c361",
-        "d6c4ddc55a60ef0c",
-        "ea66a8bc27e33151"
+        "131547f6ad446835",
+        "1477c5f0b7a08755",
+        "47bee3b7742ea944",
+        "617cd91ecbf631c5",
+        "6e30f960609efdda",
+        "71c361b5a1c04f32",
+        "783e35e4f82dd704",
+        "96d923b0d0934a1d",
+        "972aed2aab4f2960",
+        "a4e021bf7b669cd6",
+        "bd854aebcbdd0f9e",
+        "d470963af610d6b4",
+        "d64f961a89388172",
+        "fa4d6baf9d158bad"
       ],
       "localized_names": [],
       "method_id": "scalapay",
@@ -1089,6 +1091,8 @@
       "display_name": "Sepa Bank Transfer",
       "family": "bank_debit",
       "fee_rule_refs": [
+        "089e29eaf349f149",
+        "63595bf0c7ea6f7c",
         "763fe56e17414466"
       ],
       "localized_names": [],
@@ -1106,6 +1110,7 @@
       "fee_rule_refs": [
         "0e0a86631750ecfa",
         "161a714497d5f9b1",
+        "2647165b45c2c636",
         "269ca03ed593efb1",
         "2f42c918a210709b",
         "34d45ab32c325fe3",
@@ -1117,7 +1122,6 @@
         "7fa59ba245fb8293",
         "a7dfc07e2b39c649",
         "adcf325555bef0d5",
-        "af4cd1a2c284c85c",
         "bbadc2b7d45ad234",
         "c24cb142ab1bff47",
         "cb516a433470d0fc",
@@ -1134,7 +1138,7 @@
       "method_id": "sepa_direct_debit",
       "source_refs": [
         "https://stripe.com/au/pricing/local-payment-methods",
-        "https://stripe.com/en-de/pricing",
+        "https://stripe.com/en-de/payments/pricing",
         "https://stripe.com/en-de/pricing/local-payment-methods",
         "https://stripe.com/en-jp/pricing/local-payment-methods",
         "https://stripe.com/gb/pricing/local-payment-methods",
@@ -1152,8 +1156,7 @@
       "display_name": "Sunbit",
       "family": "other",
       "fee_rule_refs": [
-        "8330f4d4d75fafb1",
-        "8479d2c822508361"
+        "9a1b3231f6d940d2"
       ],
       "localized_names": [],
       "method_id": "sunbit",
@@ -1184,18 +1187,18 @@
       "display_name": "Tap To Pay",
       "family": "other",
       "fee_rule_refs": [
-        "23aad04209dea73b",
-        "8e920b2534fa0fb1",
-        "b49e7e21557d72f1",
-        "c8073404b8d60191"
+        "74b63d4fe8be5d36",
+        "89666cbdc08756ae",
+        "baafb684b46603e6",
+        "ccf8e7f08fa12217"
       ],
       "localized_names": [],
       "method_id": "tap_to_pay",
       "source_refs": [
-        "https://stripe.com/au/pricing",
-        "https://stripe.com/en-de/pricing",
-        "https://stripe.com/gb/pricing",
-        "https://stripe.com/pricing"
+        "https://stripe.com/au/payments/pricing",
+        "https://stripe.com/en-de/payments/pricing",
+        "https://stripe.com/gb/payments/pricing",
+        "https://stripe.com/payments/pricing"
       ],
       "supported_account_countries": [
         "AU",
@@ -1205,11 +1208,26 @@
       ]
     },
     {
+      "display_name": "Terminal",
+      "family": "other",
+      "fee_rule_refs": [
+        "70e56759aa14ab1e"
+      ],
+      "localized_names": [],
+      "method_id": "terminal",
+      "source_refs": [
+        "https://stripe.com/en-jp/pricing"
+      ],
+      "supported_account_countries": [
+        "JP"
+      ]
+    },
+    {
       "display_name": "Twint",
       "family": "bank_redirect",
       "fee_rule_refs": [
+        "0e6bc8e49464cb78",
         "1098a7b407106e5b",
-        "4ac468422b13b2d6",
         "79a14ee47b703929",
         "a0b07cdcf9c56db0",
         "f622635c8f9b0c1c"
@@ -1267,10 +1285,10 @@
         "212848a26fabe6ce",
         "2b13e665920763b3",
         "2b2fe81079c4becb",
-        "68c3f31b83f9bbe9",
         "a9e1e6e96dbe2893",
-        "c4154c758a19b726",
-        "e27bf30abe86f766"
+        "cabae2d706ffc814",
+        "e27bf30abe86f766",
+        "f590b75b3d806820"
       ],
       "localized_names": [],
       "method_id": "wechat_pay",
@@ -1293,15 +1311,15 @@
       "display_name": "Zip",
       "family": "other",
       "fee_rule_refs": [
-        "8560ebce5d80efb6",
-        "b04a9d5248cb7d64",
-        "bdf8ede6996accd2",
-        "e881c6913b1370c4"
+        "0d7b81f208589928",
+        "1d63acfebc83537d",
+        "78d9fdd5ecebdf9b",
+        "dbba253a6ab9bb4c"
       ],
       "localized_names": [],
       "method_id": "zip",
       "source_refs": [
-        "https://stripe.com/au/pricing",
+        "https://stripe.com/au/payments/pricing",
         "https://stripe.com/au/pricing/local-payment-methods",
         "https://stripe.com/pricing/local-payment-methods"
       ],

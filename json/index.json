@@ -4,7 +4,7 @@
     {
       "account_country": "AE",
       "calculator_coverage_status": "complete",
-      "content_sha256": "773178010be6535e12e6431035b27f5127532f15a1bf955a265d36ee693b3b75",
+      "content_sha256": "f891cf81e5558639e050af7e1a9643130b8867ca54bc0e6ebdbf537c7f5eb1b0",
       "data_path": "json/AE.json",
       "derivation_status": "complete",
       "locale": "en-ae",
@@ -12,6 +12,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/ae/pricing",
+        "https://stripe.com/ae/payments/pricing",
         "https://stripe.com/ae/pricing"
       ],
       "stripe_market_code": "ae"
@@ -19,7 +20,7 @@
     {
       "account_country": "AU",
       "calculator_coverage_status": "complete",
-      "content_sha256": "8bde1f393af276a38d4074a189b1d0fa2df32339e021d8c7dae446f7aa2d31d5",
+      "content_sha256": "21ffd208e5d1b1ab6b96ce231846ab8c220404fd5e81816f45566e3b95653bba",
       "data_path": "json/AU.json",
       "derivation_status": "complete",
       "locale": "en-au",
@@ -27,6 +28,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/au/pricing",
+        "https://stripe.com/au/payments/pricing",
         "https://stripe.com/au/pricing/local-payment-methods"
       ],
       "stripe_market_code": "au"
@@ -34,7 +36,7 @@
     {
       "account_country": "BR",
       "calculator_coverage_status": "complete",
-      "content_sha256": "74872bc1299b8be9f093e9fbaa382e47b15819df6b98290343c65dfd11c4835c",
+      "content_sha256": "279c71c2d286eb7ed05cd5027dde9cc124e5d21728a91c849c76a965ae2de59e",
       "data_path": "json/BR.json",
       "derivation_status": "complete",
       "locale": "en-br",
@@ -42,6 +44,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/en-br/pricing",
+        "https://stripe.com/en-br/payments/pricing",
         "https://stripe.com/en-br/pricing/local-payment-methods"
       ],
       "stripe_market_code": "br"
@@ -49,7 +52,7 @@
     {
       "account_country": "DE",
       "calculator_coverage_status": "complete",
-      "content_sha256": "13926c3a7a9b19dc6ed75fd8cdcd2b45510058a8bb196b7f5583ab5db9c9a89c",
+      "content_sha256": "9685528b2fa215936589170662e6ff25e0aff6ed261427ac1d11ac5f1ac1740e",
       "data_path": "json/DE.json",
       "derivation_status": "complete",
       "locale": "en-de",
@@ -57,6 +60,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/en-de/pricing",
+        "https://stripe.com/en-de/payments/pricing",
         "https://stripe.com/en-de/pricing/local-payment-methods"
       ],
       "stripe_market_code": "de"
@@ -64,7 +68,7 @@
     {
       "account_country": "GB",
       "calculator_coverage_status": "complete",
-      "content_sha256": "b73e3fa82d69ec641fc899b739d12b6fb61dfa5b9a5193d52024db0c6ef83bca",
+      "content_sha256": "5b55c25ef76c190522891d5d18dfd5b4cc5b5fd85305b2b9084120f1059c22b7",
       "data_path": "json/GB.json",
       "derivation_status": "complete",
       "locale": "en-gb",
@@ -72,6 +76,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/gb/pricing",
+        "https://stripe.com/gb/payments/pricing",
         "https://stripe.com/gb/pricing/local-payment-methods"
       ],
       "stripe_market_code": "gb"
@@ -79,7 +84,7 @@
     {
       "account_country": "IN",
       "calculator_coverage_status": "complete",
-      "content_sha256": "b1f816ebfe8d1aa0af28c185e11c4b685a6b5442ba3bebe313e2ec4c68de557c",
+      "content_sha256": "a9c1452f6f176779dfd3abf1c4645c6581e4cb0584abea409018aaa7aa5ca0ae",
       "data_path": "json/IN.json",
       "derivation_status": "complete",
       "locale": "en-in",
@@ -87,6 +92,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/in/pricing",
+        "https://stripe.com/in/payments/pricing",
         "https://stripe.com/in/pricing"
       ],
       "stripe_market_code": "in"
@@ -94,7 +100,7 @@
     {
       "account_country": "JP",
       "calculator_coverage_status": "complete",
-      "content_sha256": "efeea8996102552cc0f9800c87eda197ed49884db1755f2caf4b0ca588528060",
+      "content_sha256": "0f0eaeb9e6a2a9b69b9cd65e33c06985b54c5330ae1991c9be5d7975aacd1f82",
       "data_path": "json/JP.json",
       "derivation_status": "complete",
       "locale": "en-jp",
@@ -102,6 +108,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/en-jp/pricing",
+        "https://stripe.com/en-jp/payments/pricing",
         "https://stripe.com/en-jp/pricing/local-payment-methods"
       ],
       "stripe_market_code": "jp"
@@ -109,7 +116,7 @@
     {
       "account_country": "US",
       "calculator_coverage_status": "complete",
-      "content_sha256": "f84100cb87766a3df343be153bcc61247d9405a95da82c53267085ee1b3ae1a9",
+      "content_sha256": "edf528b26db2cd69aaac3d4e6a04b77418ac89612ed4ef8ae34be27d5d8c7480",
       "data_path": "json/US.json",
       "derivation_status": "complete",
       "locale": "en-us",
@@ -117,6 +124,7 @@
       "source_updated_at": null,
       "source_urls": [
         "https://stripe.com/pricing",
+        "https://stripe.com/payments/pricing",
         "https://stripe.com/pricing/local-payment-methods"
       ],
       "stripe_market_code": "us"
