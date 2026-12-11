@@ -1,6 +1,6 @@
 {
   "cache_stats": {
-    "bytes_avoided": 7893700,
+    "bytes_avoided": 7874864,
     "cache_304_responses": 0,
     "cache_dir": "/home/runner/.cache/stripe-fee-crawler/http",
     "cache_enabled": true,
@@ -20,7 +20,7 @@
     "blocking_fee_conflicts": 0,
     "calculable_rules": 647,
     "conflicting_rule_identities": 92,
-    "custom_pricing": 42,
+    "custom_pricing": 40,
     "dropped_numeric_entries": 0,
     "free": 0,
     "ignored_non_fee": 16,
@@ -32,7 +32,7 @@
     "numeric_source_entries": 1044,
     "reference_only": 0,
     "referenced_numeric_entries": 1044,
-    "source_entries": 1176,
+    "source_entries": 1174,
     "unclassified_fee_candidates": 0,
     "unsupported_fee_shapes": 0
   },

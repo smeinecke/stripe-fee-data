@@ -5,7 +5,7 @@
     "blocking_fee_conflicts": 0,
     "calculable_rules": 82,
     "conflicting_rule_identities": 21,
-    "custom_pricing": 4,
+    "custom_pricing": 3,
     "dropped_numeric_entries": 0,
     "free": 0,
     "ignored_non_fee": 2,
@@ -17,7 +17,7 @@
     "numeric_source_entries": 142,
     "reference_only": 0,
     "referenced_numeric_entries": 142,
-    "source_entries": 155,
+    "source_entries": 154,
     "unclassified_fee_candidates": 0,
     "unsupported_fee_shapes": 0
   },
@@ -12649,50 +12649,6 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "28e954b8042527fd",
-      "fee_category": "Custom pricing",
-      "footnotes": [],
-      "links": [
-        {
-          "text": "Contact sales",
-          "uri": "https://stripe.com/en-jp/contact/sales"
-        }
-      ],
-      "payment_method": null,
-      "payment_method_family": null,
-      "product": "Custom pricing",
-      "product_category": "pricing",
-      "qualifiers": [],
-      "section_path": [
-        "Custom pricing"
-      ],
-      "source_evidence": "",
-      "source_order": 0,
-      "source_text": "Custom pricing",
-      "source_url": "https://stripe.com/en-jp/pricing",
-      "tokens": [
-        {
-          "amount": null,
-          "basis_points": null,
-          "currency": null,
-          "exactness": "custom",
-          "is_minor_currency": false,
-          "kind": "qualifier",
-          "note": null,
-          "operator": null,
-          "percentage": null,
-          "raw": "Custom pricing",
-          "token_id": null,
-          "value": null
-        }
-      ]
-    },
-    {
-      "channel": null,
-      "classification_evidence": [],
-      "classification_status": "unclassified",
-      "confidence": 0.0,
-      "context": {},
       "entry_id": "242338085c4b3966",
       "fee_category": "3.6% per successful transaction for cards",
       "footnotes": [],
@@ -12716,7 +12672,7 @@
         "3.6% per successful transaction for cards"
       ],
       "source_evidence": "",
-      "source_order": 1,
+      "source_order": 0,
       "source_text": "3.6% per successful transaction for cards",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -12769,7 +12725,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 2,
+      "source_order": 1,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -12822,7 +12778,7 @@
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
       "source_evidence": "",
-      "source_order": 3,
+      "source_order": 2,
       "source_text": "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -12871,7 +12827,7 @@
         "You handle pricing for your users ¥200 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 4,
+      "source_order": 3,
       "source_text": "You handle pricing for your users ¥200 per monthly active account",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -12920,7 +12876,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 5,
+      "source_order": 4,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -12969,7 +12925,7 @@
         "+ ¥250 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 6,
+      "source_order": 5,
       "source_text": "+ ¥250 per payout sent",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13018,7 +12974,7 @@
         "3.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 7,
+      "source_order": 6,
       "source_text": "3.5% per successful transaction",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13063,7 +13019,7 @@
         "Pay as you go Starting at ¥8 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 8,
+      "source_order": 7,
       "source_text": "Pay as you go Starting at ¥8 per screened transaction",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13112,7 +13068,7 @@
         "3.6% per successful transaction for cards"
       ],
       "source_evidence": "",
-      "source_order": 9,
+      "source_order": 8,
       "source_text": "3.6% per successful transaction for cards",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13161,7 +13117,7 @@
         "Cash-based vouchers 3.6% for Konbini payments"
       ],
       "source_evidence": "",
-      "source_order": 10,
+      "source_order": 9,
       "source_text": "Cash-based vouchers 3.6% for Konbini payments",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13210,7 +13166,7 @@
         "Cash-based vouchers Minimum fee of ¥120"
       ],
       "source_evidence": "",
-      "source_order": 11,
+      "source_order": 10,
       "source_text": "Cash-based vouchers Minimum fee of ¥120",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13259,7 +13215,7 @@
         "Wallets 3.98% for PayPay"
       ],
       "source_evidence": "",
-      "source_order": 12,
+      "source_order": 11,
       "source_text": "Wallets 3.98% for PayPay",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13308,7 +13264,7 @@
         "3.5% per successful Managed Payments transaction"
       ],
       "source_evidence": "",
-      "source_order": 13,
+      "source_order": 12,
       "source_text": "3.5% per successful Managed Payments transaction",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13357,7 +13313,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 14,
+      "source_order": 13,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13406,7 +13362,7 @@
         "Payments 3.24% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 15,
+      "source_order": 14,
       "source_text": "Payments 3.24% per successful transaction",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13455,7 +13411,7 @@
         "Devices Starting at ¥10,480 for BBPOS WisePad 3"
       ],
       "source_evidence": "",
-      "source_order": 16,
+      "source_order": 15,
       "source_text": "Devices Starting at ¥10,480 for BBPOS WisePad 3",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13504,7 +13460,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 17,
+      "source_order": 16,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13553,7 +13509,7 @@
         "3% of order value"
       ],
       "source_evidence": "",
-      "source_order": 18,
+      "source_order": 17,
       "source_text": "3% of order value",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13598,7 +13554,7 @@
         "Pay as you go Starting at ¥8 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 19,
+      "source_order": 18,
       "source_text": "Pay as you go Starting at ¥8 per screened transaction",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13647,7 +13603,7 @@
         "¥300 per verification"
       ],
       "source_evidence": "",
-      "source_order": 20,
+      "source_order": 19,
       "source_text": "¥300 per verification",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13696,7 +13652,7 @@
         "¥100 per lookup"
       ],
       "source_evidence": "",
-      "source_order": 21,
+      "source_order": 20,
       "source_text": "¥100 per lookup",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13727,11 +13683,11 @@
       "footnotes": [],
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/en-jp/contact/sales"
         }
       ],
@@ -13745,7 +13701,7 @@
         "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
       "source_evidence": "",
-      "source_order": 22,
+      "source_order": 21,
       "source_text": "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction.",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13790,7 +13746,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 23,
+      "source_order": 22,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13839,7 +13795,7 @@
         "$0.04 per 1K ingest events"
       ],
       "source_evidence": "",
-      "source_order": 24,
+      "source_order": 23,
       "source_text": "$0.04 per 1K ingest events",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13888,7 +13844,7 @@
         "0.8% of billing volume"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 24,
       "source_text": "0.8% of billing volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13937,7 +13893,7 @@
         "0.4% per paid invoice"
       ],
       "source_evidence": "",
-      "source_order": 26,
+      "source_order": 25,
       "source_text": "0.4% per paid invoice",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -13986,7 +13942,7 @@
         "0.5% per transaction for no-code integration"
       ],
       "source_evidence": "",
-      "source_order": 27,
+      "source_order": 26,
       "source_text": "0.5% per transaction for no-code integration",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14035,7 +13991,7 @@
         "Starting at ¥3,670 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 28,
+      "source_order": 27,
       "source_text": "Starting at ¥3,670 per month 30-day free trial",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14084,7 +14040,7 @@
         "Postgres database sync ¥0.4 per row synced 5,000 rows synced free per month"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 28,
       "source_text": "Postgres database sync ¥0.4 per row synced 5,000 rows synced free per month",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14133,7 +14089,7 @@
         "Data warehouse or cloud storage sync ¥3 per transaction 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 30,
+      "source_order": 29,
       "source_text": "Data warehouse or cloud storage sync ¥3 per transaction 30-day free trial",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14182,7 +14138,7 @@
         "Starting at ¥1,000 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 31,
+      "source_order": 30,
       "source_text": "Starting at ¥1,000 per month 30-day free trial",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14231,7 +14187,7 @@
         "You handle pricing for your users ¥200 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 31,
       "source_text": "You handle pricing for your users ¥200 per monthly active account",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14280,7 +14236,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 33,
+      "source_order": 32,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14329,7 +14285,7 @@
         "+ ¥250 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 34,
+      "source_order": 33,
       "source_text": "+ ¥250 per payout sent",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14378,7 +14334,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 35,
+      "source_order": 34,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14427,7 +14383,7 @@
         "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users"
       ],
       "source_evidence": "",
-      "source_order": 36,
+      "source_order": 35,
       "source_text": "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14460,10 +14416,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/en-jp/atlas#pricing"
         }
       ],
       "payment_method": null,
@@ -14476,7 +14428,7 @@
         "$500.00 one-time setup cost"
       ],
       "source_evidence": "",
-      "source_order": 37,
+      "source_order": 36,
       "source_text": "$500.00 one-time setup cost",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14525,7 +14477,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 38,
+      "source_order": 37,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14574,7 +14526,7 @@
         "¥2.81 per additional step"
       ],
       "source_evidence": "",
-      "source_order": 39,
+      "source_order": 38,
       "source_text": "¥2.81 per additional step",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -14623,7 +14575,7 @@
         "3.6% per successful transaction for cards"
       ],
       "source_evidence": "",
-      "source_order": 40,
+      "source_order": 39,
       "source_text": "3.6% per successful transaction for cards",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14667,7 +14619,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 41,
+      "source_order": 40,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14712,7 +14664,7 @@
         "3.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 42,
+      "source_order": 41,
       "source_text": "3.5% per successful transaction",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14761,7 +14713,7 @@
         "3.6% per successful transaction for cards"
       ],
       "source_evidence": "",
-      "source_order": 43,
+      "source_order": 42,
       "source_text": "3.6% per successful transaction for cards",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14810,7 +14762,7 @@
         "+ 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 44,
+      "source_order": 43,
       "source_text": "+ 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14855,7 +14807,7 @@
         "3.6% ¥250 + 10% consumption tax for refunds"
       ],
       "source_evidence": "",
-      "source_order": 45,
+      "source_order": 44,
       "source_text": "3.6% ¥250 + 10% consumption tax for refunds",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14928,7 +14880,7 @@
         "Minimum fee of ¥120"
       ],
       "source_evidence": "",
-      "source_order": 46,
+      "source_order": 45,
       "source_text": "Minimum fee of ¥120",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -14968,7 +14920,7 @@
         "3.98% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 47,
+      "source_order": 46,
       "source_text": "3.98% per successful transaction",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15008,7 +14960,7 @@
         "For digital content businesses 9.48% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 48,
+      "source_order": 47,
       "source_text": "For digital content businesses 9.48% per successful transaction",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15053,7 +15005,7 @@
         "1.5% ¥250 + 10% consumption tax for refunds"
       ],
       "source_evidence": "",
-      "source_order": 49,
+      "source_order": 48,
       "source_text": "1.5% ¥250 + 10% consumption tax for refunds",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15146,7 +15098,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 50,
+      "source_order": 49,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15211,7 +15163,7 @@
         "Custom domain add-on $10.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 51,
+      "source_order": 50,
       "source_text": "Custom domain add-on $10.00 per month",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15276,7 +15228,7 @@
         "Post-payment invoice add-on 0.4% of transaction total"
       ],
       "source_evidence": "",
-      "source_order": 52,
+      "source_order": 51,
       "source_text": "Post-payment invoice add-on 0.4% of transaction total",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15341,7 +15293,7 @@
         "Post-payment invoice add-on $2.00 cap per invoice"
       ],
       "source_evidence": "",
-      "source_order": 53,
+      "source_order": 52,
       "source_text": "Post-payment invoice add-on $2.00 cap per invoice",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15386,7 +15338,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 54,
+      "source_order": 53,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15431,7 +15383,7 @@
         "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
       ],
       "source_evidence": "",
-      "source_order": 55,
+      "source_order": 54,
       "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15480,7 +15432,7 @@
         "3.24% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 56,
+      "source_order": 55,
       "source_text": "3.24% per successful transaction",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15529,7 +15481,7 @@
         "+ ¥18 per authorization for Tap to Pay"
       ],
       "source_evidence": "",
-      "source_order": 57,
+      "source_order": 56,
       "source_text": "+ ¥18 per authorization for Tap to Pay",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15578,7 +15530,7 @@
         "+ ¥8 per authorization for optional point-to-point-encryption"
       ],
       "source_evidence": "",
-      "source_order": 58,
+      "source_order": 57,
       "source_text": "+ ¥8 per authorization for optional point-to-point-encryption",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15618,7 +15570,7 @@
         "¥10,480 BBPOS WisePad 3"
       ],
       "source_evidence": "",
-      "source_order": 59,
+      "source_order": 58,
       "source_text": "¥10,480 BBPOS WisePad 3",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15658,7 +15610,7 @@
         "¥46,480 Stripe Reader S710"
       ],
       "source_evidence": "",
-      "source_order": 60,
+      "source_order": 59,
       "source_text": "¥46,480 Stripe Reader S710",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15698,7 +15650,7 @@
         "¥46,480 Stripe Reader S700"
       ],
       "source_evidence": "",
-      "source_order": 61,
+      "source_order": 60,
       "source_text": "¥46,480 Stripe Reader S700",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15738,7 +15690,7 @@
         "¥52,000 Stripe Reader T600"
       ],
       "source_evidence": "",
-      "source_order": 62,
+      "source_order": 61,
       "source_text": "¥52,000 Stripe Reader T600",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15778,7 +15730,7 @@
         "¥1,580 per reader per month"
       ],
       "source_evidence": "",
-      "source_order": 63,
+      "source_order": 62,
       "source_text": "¥1,580 per reader per month",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15823,7 +15775,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 64,
+      "source_order": 63,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15868,7 +15820,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 65,
+      "source_order": 64,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15913,7 +15865,7 @@
         "Dispute received fee ¥1,500 for each dispute you receive"
       ],
       "source_evidence": "",
-      "source_order": 66,
+      "source_order": 65,
       "source_text": "Dispute received fee ¥1,500 for each dispute you receive",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -15958,7 +15910,7 @@
         "Smart Disputes fee 30% of the disputed amount You only pay if you win the dispute."
       ],
       "source_evidence": "",
-      "source_order": 67,
+      "source_order": 66,
       "source_text": "Smart Disputes fee 30% of the disputed amount You only pay if you win the dispute.",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -16015,7 +15967,7 @@
         "Included Dispute deflection lookups"
       ],
       "source_evidence": "",
-      "source_order": 68,
+      "source_order": 67,
       "source_text": "Included Dispute deflection lookups",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -16072,7 +16024,7 @@
         "¥1,500 per Visa resolution"
       ],
       "source_evidence": "",
-      "source_order": 69,
+      "source_order": 68,
       "source_text": "¥1,500 per Visa resolution",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -16129,7 +16081,7 @@
         "¥1,500 per Visa Compelling Evidence 3.0 block"
       ],
       "source_evidence": "",
-      "source_order": 70,
+      "source_order": 69,
       "source_text": "¥1,500 per Visa Compelling Evidence 3.0 block",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -16186,7 +16138,7 @@
         "¥3,000 per Mastercard resolution"
       ],
       "source_evidence": "",
-      "source_order": 71,
+      "source_order": 70,
       "source_text": "¥3,000 per Mastercard resolution",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -16231,7 +16183,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 72,
+      "source_order": 71,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -16280,7 +16232,7 @@
         "Card payments 3.6% per successful transaction for cards"
       ],
       "source_evidence": "",
-      "source_order": 73,
+      "source_order": 72,
       "source_text": "Card payments 3.6% per successful transaction for cards",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16329,7 +16281,7 @@
         "Card payments + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 74,
+      "source_order": 73,
       "source_text": "Card payments + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16374,7 +16326,7 @@
         "Alipay 3.6% per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 75,
+      "source_order": 74,
       "source_text": "Alipay 3.6% per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16419,7 +16371,7 @@
         "Alipay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 76,
+      "source_order": 75,
       "source_text": "Alipay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16464,7 +16416,7 @@
         "Apple Pay 3.6% per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 77,
+      "source_order": 76,
       "source_text": "Apple Pay 3.6% per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16509,7 +16461,7 @@
         "Apple Pay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 78,
+      "source_order": 77,
       "source_text": "Apple Pay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16554,7 +16506,7 @@
         "Google Pay 3.6% per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 79,
+      "source_order": 78,
       "source_text": "Google Pay 3.6% per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16599,7 +16551,7 @@
         "Google Pay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 80,
+      "source_order": 79,
       "source_text": "Google Pay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16644,7 +16596,7 @@
         "Satispay 1.8% + ¥50 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 81,
+      "source_order": 80,
       "source_text": "Satispay 1.8% + ¥50 per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16703,7 +16655,7 @@
         "Satispay + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 82,
+      "source_order": 81,
       "source_text": "Satispay + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16748,7 +16700,7 @@
         "Satispay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 83,
+      "source_order": 82,
       "source_text": "Satispay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16793,7 +16745,7 @@
         "WeChat Pay 3.6% per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 84,
+      "source_order": 83,
       "source_text": "WeChat Pay 3.6% per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16838,7 +16790,7 @@
         "WeChat Pay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 85,
+      "source_order": 84,
       "source_text": "WeChat Pay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16883,7 +16835,7 @@
         "PayPay 3.98% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 86,
+      "source_order": 85,
       "source_text": "PayPay 3.98% per successful transaction",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16928,7 +16880,7 @@
         "PayPay For digital content businesses 9.48% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 87,
+      "source_order": 86,
       "source_text": "PayPay For digital content businesses 9.48% per successful transaction",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -16977,7 +16929,7 @@
         "ACH Direct Debit 1% + ¥50"
       ],
       "source_evidence": "",
-      "source_order": 88,
+      "source_order": 87,
       "source_text": "ACH Direct Debit 1% + ¥50",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17040,7 +16992,7 @@
         "ACH Direct Debit ¥1,000 cap"
       ],
       "source_evidence": "",
-      "source_order": 89,
+      "source_order": 88,
       "source_text": "ACH Direct Debit ¥1,000 cap",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17089,7 +17041,7 @@
         "ACH Direct Debit + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 90,
+      "source_order": 89,
       "source_text": "ACH Direct Debit + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17138,7 +17090,7 @@
         "ACH Direct Debit + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 91,
+      "source_order": 90,
       "source_text": "ACH Direct Debit + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17187,7 +17139,7 @@
         "ACH Direct Debit ¥245 per instant bank account verification"
       ],
       "source_evidence": "",
-      "source_order": 92,
+      "source_order": 91,
       "source_text": "ACH Direct Debit ¥245 per instant bank account verification",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17236,7 +17188,7 @@
         "ACH Direct Debit ¥2,500 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 93,
+      "source_order": 92,
       "source_text": "ACH Direct Debit ¥2,500 for disputed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17285,7 +17237,7 @@
         "ACH Direct Debit ¥650 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 94,
+      "source_order": 93,
       "source_text": "ACH Direct Debit ¥650 for failed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17334,7 +17286,7 @@
         "ACH Direct Debit ¥85 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 95,
+      "source_order": 94,
       "source_text": "ACH Direct Debit ¥85 per successful refund",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17379,7 +17331,7 @@
         "Bacs Direct Debit 1% + ¥50"
       ],
       "source_evidence": "",
-      "source_order": 96,
+      "source_order": 95,
       "source_text": "Bacs Direct Debit 1% + ¥50",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17438,7 +17390,7 @@
         "Bacs Direct Debit ¥1,000 cap"
       ],
       "source_evidence": "",
-      "source_order": 97,
+      "source_order": 96,
       "source_text": "Bacs Direct Debit ¥1,000 cap",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17483,7 +17435,7 @@
         "Bacs Direct Debit + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 98,
+      "source_order": 97,
       "source_text": "Bacs Direct Debit + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17528,7 +17480,7 @@
         "Bacs Direct Debit + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 99,
+      "source_order": 98,
       "source_text": "Bacs Direct Debit + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17573,7 +17525,7 @@
         "Bacs Direct Debit ¥2,500 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 100,
+      "source_order": 99,
       "source_text": "Bacs Direct Debit ¥2,500 for disputed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17618,7 +17570,7 @@
         "Bacs Direct Debit ¥650 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 101,
+      "source_order": 100,
       "source_text": "Bacs Direct Debit ¥650 for failed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17663,7 +17615,7 @@
         "Bacs Direct Debit ¥85 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 102,
+      "source_order": 101,
       "source_text": "Bacs Direct Debit ¥85 per successful refund",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17708,7 +17660,7 @@
         "Bancontact 1.4% + ¥35"
       ],
       "source_evidence": "",
-      "source_order": 103,
+      "source_order": 102,
       "source_text": "Bancontact 1.4% + ¥35",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17767,7 +17719,7 @@
         "Bancontact + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 104,
+      "source_order": 103,
       "source_text": "Bancontact + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17812,7 +17764,7 @@
         "Bancontact + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 105,
+      "source_order": 104,
       "source_text": "Bancontact + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17861,7 +17813,7 @@
         "Bank Transfers 1.5% ¥250 + 10% consumption tax for refunds"
       ],
       "source_evidence": "",
-      "source_order": 106,
+      "source_order": 105,
       "source_text": "Bank Transfers 1.5% ¥250 + 10% consumption tax for refunds",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17934,7 +17886,7 @@
         "Bizum 1.9% + ¥50 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 107,
+      "source_order": 106,
       "source_text": "Bizum 1.9% + ¥50 per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -17993,7 +17945,7 @@
         "Bizum + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 108,
+      "source_order": 107,
       "source_text": "Bizum + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18038,7 +17990,7 @@
         "Bizum + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 109,
+      "source_order": 108,
       "source_text": "Bizum + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18083,7 +18035,7 @@
         "BLIK 1.9% + ¥50"
       ],
       "source_evidence": "",
-      "source_order": 110,
+      "source_order": 109,
       "source_text": "BLIK 1.9% + ¥50",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18142,7 +18094,7 @@
         "BLIK + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 111,
+      "source_order": 110,
       "source_text": "BLIK + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18187,7 +18139,7 @@
         "BLIK + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 112,
+      "source_order": 111,
       "source_text": "BLIK + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18232,7 +18184,7 @@
         "EPS 1.6% + ¥35"
       ],
       "source_evidence": "",
-      "source_order": 113,
+      "source_order": 112,
       "source_text": "EPS 1.6% + ¥35",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18291,7 +18243,7 @@
         "EPS + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 114,
+      "source_order": 113,
       "source_text": "EPS + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18336,7 +18288,7 @@
         "EPS + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 115,
+      "source_order": 114,
       "source_text": "EPS + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18381,7 +18333,7 @@
         "GBP Bank Transfers 0.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 116,
+      "source_order": 115,
       "source_text": "GBP Bank Transfers 0.5% per successful transaction",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18426,7 +18378,7 @@
         "GBP Bank Transfers ¥1,000 cap"
       ],
       "source_evidence": "",
-      "source_order": 117,
+      "source_order": 116,
       "source_text": "GBP Bank Transfers ¥1,000 cap",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18471,7 +18423,7 @@
         "GBP Bank Transfers + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 118,
+      "source_order": 117,
       "source_text": "GBP Bank Transfers + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18516,7 +18468,7 @@
         "GBP Bank Transfers + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 119,
+      "source_order": 118,
       "source_text": "GBP Bank Transfers + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18561,7 +18513,7 @@
         "GBP Bank Transfers ¥85 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 120,
+      "source_order": 119,
       "source_text": "GBP Bank Transfers ¥85 per successful refund",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18606,7 +18558,7 @@
         "iDEAL | Wero ¥55"
       ],
       "source_evidence": "",
-      "source_order": 121,
+      "source_order": 120,
       "source_text": "iDEAL | Wero ¥55",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18651,7 +18603,7 @@
         "iDEAL | Wero + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 122,
+      "source_order": 121,
       "source_text": "iDEAL | Wero + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18696,7 +18648,7 @@
         "iDEAL | Wero + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 123,
+      "source_order": 122,
       "source_text": "iDEAL | Wero + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18745,7 +18697,7 @@
         "Pre-authorized debits in Canada 1% + ¥50"
       ],
       "source_evidence": "",
-      "source_order": 124,
+      "source_order": 123,
       "source_text": "Pre-authorized debits in Canada 1% + ¥50",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18808,7 +18760,7 @@
         "Pre-authorized debits in Canada ¥1,000 cap"
       ],
       "source_evidence": "",
-      "source_order": 125,
+      "source_order": 124,
       "source_text": "Pre-authorized debits in Canada ¥1,000 cap",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18857,7 +18809,7 @@
         "Pre-authorized debits in Canada + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 126,
+      "source_order": 125,
       "source_text": "Pre-authorized debits in Canada + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18906,7 +18858,7 @@
         "Pre-authorized debits in Canada + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 127,
+      "source_order": 126,
       "source_text": "Pre-authorized debits in Canada + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -18955,7 +18907,7 @@
         "Pre-authorized debits in Canada ¥2,500 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 128,
+      "source_order": 127,
       "source_text": "Pre-authorized debits in Canada ¥2,500 for disputed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19004,7 +18956,7 @@
         "Pre-authorized debits in Canada ¥650 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 129,
+      "source_order": 128,
       "source_text": "Pre-authorized debits in Canada ¥650 for failed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19053,7 +19005,7 @@
         "Pre-authorized debits in Canada ¥245 per instant bank account verification"
       ],
       "source_evidence": "",
-      "source_order": 130,
+      "source_order": 129,
       "source_text": "Pre-authorized debits in Canada ¥245 per instant bank account verification",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19102,7 +19054,7 @@
         "Pre-authorized debits in Canada ¥85 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 131,
+      "source_order": 130,
       "source_text": "Pre-authorized debits in Canada ¥85 per successful refund",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19147,7 +19099,7 @@
         "Pay by Bank 1.5% + ¥50 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 132,
+      "source_order": 131,
       "source_text": "Pay by Bank 1.5% + ¥50 per successful charge",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19206,7 +19158,7 @@
         "Pay by Bank + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 133,
+      "source_order": 132,
       "source_text": "Pay by Bank + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19251,7 +19203,7 @@
         "Pay by Bank + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 134,
+      "source_order": 133,
       "source_text": "Pay by Bank + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19296,7 +19248,7 @@
         "SEPA Direct Debit 0.8% + ¥35"
       ],
       "source_evidence": "",
-      "source_order": 135,
+      "source_order": 134,
       "source_text": "SEPA Direct Debit 0.8% + ¥35",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19355,7 +19307,7 @@
         "SEPA Direct Debit ¥620 cap"
       ],
       "source_evidence": "",
-      "source_order": 136,
+      "source_order": 135,
       "source_text": "SEPA Direct Debit ¥620 cap",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19400,7 +19352,7 @@
         "SEPA Direct Debit + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 137,
+      "source_order": 136,
       "source_text": "SEPA Direct Debit + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19445,7 +19397,7 @@
         "SEPA Direct Debit + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 138,
+      "source_order": 137,
       "source_text": "SEPA Direct Debit + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19490,7 +19442,7 @@
         "SEPA Direct Debit ¥2,375 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 139,
+      "source_order": 138,
       "source_text": "SEPA Direct Debit ¥2,375 for disputed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19535,7 +19487,7 @@
         "SEPA Direct Debit ¥550 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 140,
+      "source_order": 139,
       "source_text": "SEPA Direct Debit ¥550 for failed payments",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19580,7 +19532,7 @@
         "Przelewy24 2.2% + ¥35"
       ],
       "source_evidence": "",
-      "source_order": 141,
+      "source_order": 140,
       "source_text": "Przelewy24 2.2% + ¥35",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19639,7 +19591,7 @@
         "Przelewy24 + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 142,
+      "source_order": 141,
       "source_text": "Przelewy24 + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19684,7 +19636,7 @@
         "Przelewy24 + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 143,
+      "source_order": 142,
       "source_text": "Przelewy24 + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19729,7 +19681,7 @@
         "MB WAY 1.5% + ¥41"
       ],
       "source_evidence": "",
-      "source_order": 144,
+      "source_order": 143,
       "source_text": "MB WAY 1.5% + ¥41",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19788,7 +19740,7 @@
         "MB WAY + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 145,
+      "source_order": 144,
       "source_text": "MB WAY + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19833,7 +19785,7 @@
         "MB WAY + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 146,
+      "source_order": 145,
       "source_text": "MB WAY + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19878,7 +19830,7 @@
         "Scalapay 4.99% + ¥50"
       ],
       "source_evidence": "",
-      "source_order": 147,
+      "source_order": 146,
       "source_text": "Scalapay 4.99% + ¥50",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19937,7 +19889,7 @@
         "Scalapay + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 148,
+      "source_order": 147,
       "source_text": "Scalapay + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -19982,7 +19934,7 @@
         "Scalapay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 149,
+      "source_order": 148,
       "source_text": "Scalapay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -20031,7 +19983,7 @@
         "Konbini 3.6% ¥250 + 10% consumption tax for refunds"
       ],
       "source_evidence": "",
-      "source_order": 150,
+      "source_order": 149,
       "source_text": "Konbini 3.6% ¥250 + 10% consumption tax for refunds",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -20108,7 +20060,7 @@
         "Konbini Minimum fee of ¥120"
       ],
       "source_evidence": "",
-      "source_order": 151,
+      "source_order": 150,
       "source_text": "Konbini Minimum fee of ¥120",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -20153,7 +20105,7 @@
         "South Korean payment methods 3.1%"
       ],
       "source_evidence": "",
-      "source_order": 152,
+      "source_order": 151,
       "source_text": "South Korean payment methods 3.1%",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -20198,7 +20150,7 @@
         "South Korean payment methods + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 153,
+      "source_order": 152,
       "source_text": "South Korean payment methods + 1.5% for international transactions",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -20243,7 +20195,7 @@
         "South Korean payment methods + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 154,
+      "source_order": 153,
       "source_text": "South Korean payment methods + 2% if currency conversion is required",
       "source_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
       "tokens": [
@@ -20292,38 +20244,6 @@
   "sections": [
     {
       "body": "",
-      "heading": "Standard pricing",
-      "level": 2,
-      "links": [
-        {
-          "text": "Get started",
-          "uri": "https://dashboard.stripe.com/register"
-        }
-      ],
-      "section_id": "82420f8ecdfdce27",
-      "section_path": [
-        "Standard pricing"
-      ],
-      "source_order": 0
-    },
-    {
-      "body": "",
-      "heading": "Custom pricing",
-      "level": 2,
-      "links": [
-        {
-          "text": "Contact sales",
-          "uri": "https://stripe.com/en-jp/contact/sales"
-        }
-      ],
-      "section_id": "aa593a4d28612131",
-      "section_path": [
-        "Custom pricing"
-      ],
-      "source_order": 1
-    },
-    {
-      "body": "",
       "heading": "Payments",
       "level": 2,
       "links": [
@@ -20340,7 +20260,7 @@
       "section_path": [
         "Payments"
       ],
-      "source_order": 2
+      "source_order": 0
     },
     {
       "body": "",
@@ -20361,7 +20281,7 @@
         "Payments",
         "3.6% per successful transaction for cards"
       ],
-      "source_order": 3
+      "source_order": 1
     },
     {
       "body": "",
@@ -20385,7 +20305,7 @@
       "section_path": [
         "Billing"
       ],
-      "source_order": 4
+      "source_order": 2
     },
     {
       "body": "",
@@ -20410,7 +20330,7 @@
         "Billing",
         "Subscriptions 0.7% of subscription volume"
       ],
-      "source_order": 5
+      "source_order": 3
     },
     {
       "body": "",
@@ -20435,7 +20355,7 @@
         "Billing",
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
-      "source_order": 6
+      "source_order": 4
     },
     {
       "body": "",
@@ -20455,7 +20375,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 7
+      "source_order": 5
     },
     {
       "body": "",
@@ -20476,7 +20396,7 @@
         "Connect",
         "You handle pricing for your users ¥200 per monthly active account"
       ],
-      "source_order": 8
+      "source_order": 6
     },
     {
       "body": "",
@@ -20497,7 +20417,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 9
+      "source_order": 7
     },
     {
       "body": "",
@@ -20518,7 +20438,7 @@
         "Connect",
         "+ ¥250 per payout sent"
       ],
-      "source_order": 10
+      "source_order": 8
     },
     {
       "body": "",
@@ -20538,7 +20458,7 @@
       "section_path": [
         "Managed Payments"
       ],
-      "source_order": 11
+      "source_order": 9
     },
     {
       "body": "",
@@ -20559,7 +20479,7 @@
         "Managed Payments",
         "3.5% per successful transaction"
       ],
-      "source_order": 12
+      "source_order": 10
     },
     {
       "body": "",
@@ -20575,7 +20495,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 13
+      "source_order": 11
     },
     {
       "body": "",
@@ -20592,7 +20512,7 @@
         "Radar",
         "Pay as you go Starting at ¥8 per screened transaction"
       ],
-      "source_order": 14
+      "source_order": 12
     },
     {
       "body": "",
@@ -20612,7 +20532,7 @@
       "section_path": [
         "Cards and wallets"
       ],
-      "source_order": 15
+      "source_order": 13
     },
     {
       "body": "",
@@ -20633,7 +20553,7 @@
         "Cards and wallets",
         "3.6% per successful transaction for cards"
       ],
-      "source_order": 16
+      "source_order": 14
     },
     {
       "body": "",
@@ -20653,7 +20573,7 @@
       "section_path": [
         "Payment methods"
       ],
-      "source_order": 17
+      "source_order": 15
     },
     {
       "body": "",
@@ -20674,7 +20594,7 @@
         "Payment methods",
         "Cash-based vouchers 3.6% for Konbini payments"
       ],
-      "source_order": 18
+      "source_order": 16
     },
     {
       "body": "",
@@ -20695,7 +20615,7 @@
         "Payment methods",
         "Cash-based vouchers Minimum fee of ¥120"
       ],
-      "source_order": 19
+      "source_order": 17
     },
     {
       "body": "",
@@ -20716,7 +20636,7 @@
         "Payment methods",
         "Wallets 3.98% for PayPay"
       ],
-      "source_order": 20
+      "source_order": 18
     },
     {
       "body": "",
@@ -20736,7 +20656,7 @@
       "section_path": [
         "Managed Payments"
       ],
-      "source_order": 21
+      "source_order": 19
     },
     {
       "body": "",
@@ -20757,7 +20677,7 @@
         "Managed Payments",
         "3.5% per successful Managed Payments transaction"
       ],
-      "source_order": 22
+      "source_order": 20
     },
     {
       "body": "",
@@ -20777,7 +20697,7 @@
       "section_path": [
         "Checkout"
       ],
-      "source_order": 23
+      "source_order": 21
     },
     {
       "body": "",
@@ -20798,7 +20718,7 @@
         "Checkout",
         "Included with Payments"
       ],
-      "source_order": 24
+      "source_order": 22
     },
     {
       "body": "",
@@ -20818,7 +20738,7 @@
       "section_path": [
         "Terminal"
       ],
-      "source_order": 25
+      "source_order": 23
     },
     {
       "body": "",
@@ -20839,7 +20759,7 @@
         "Terminal",
         "Payments 3.24% per successful transaction"
       ],
-      "source_order": 26
+      "source_order": 24
     },
     {
       "body": "",
@@ -20860,7 +20780,7 @@
         "Terminal",
         "Devices Starting at ¥10,480 for BBPOS WisePad 3"
       ],
-      "source_order": 27
+      "source_order": 25
     },
     {
       "body": "",
@@ -20880,7 +20800,7 @@
       "section_path": [
         "Authorization Boost"
       ],
-      "source_order": 28
+      "source_order": 26
     },
     {
       "body": "",
@@ -20901,7 +20821,7 @@
         "Authorization Boost",
         "Included with Payments"
       ],
-      "source_order": 29
+      "source_order": 27
     },
     {
       "body": "",
@@ -20921,7 +20841,7 @@
       "section_path": [
         "Climate"
       ],
-      "source_order": 30
+      "source_order": 28
     },
     {
       "body": "",
@@ -20942,7 +20862,7 @@
         "Climate",
         "3% of order value"
       ],
-      "source_order": 31
+      "source_order": 29
     },
     {
       "body": "",
@@ -20958,7 +20878,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 32
+      "source_order": 30
     },
     {
       "body": "",
@@ -20975,7 +20895,7 @@
         "Radar",
         "Pay as you go Starting at ¥8 per screened transaction"
       ],
-      "source_order": 33
+      "source_order": 31
     },
     {
       "body": "",
@@ -20995,7 +20915,7 @@
       "section_path": [
         "Identity"
       ],
-      "source_order": 34
+      "source_order": 32
     },
     {
       "body": "",
@@ -21016,7 +20936,7 @@
         "Identity",
         "¥300 per verification"
       ],
-      "source_order": 35
+      "source_order": 33
     },
     {
       "body": "",
@@ -21037,7 +20957,7 @@
         "Identity",
         "¥100 per lookup"
       ],
-      "source_order": 36
+      "source_order": 34
     },
     {
       "body": "",
@@ -21045,11 +20965,11 @@
       "level": 2,
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/en-jp/contact/sales"
         }
       ],
@@ -21057,7 +20977,7 @@
       "section_path": [
         "Managed Risk"
       ],
-      "source_order": 37
+      "source_order": 35
     },
     {
       "body": "",
@@ -21065,11 +20985,11 @@
       "level": 3,
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/en-jp/contact/sales"
         }
       ],
@@ -21078,7 +20998,7 @@
         "Managed Risk",
         "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
-      "source_order": 38
+      "source_order": 36
     },
     {
       "body": "",
@@ -21094,7 +21014,7 @@
       "section_path": [
         "Subscriptions"
       ],
-      "source_order": 39
+      "source_order": 37
     },
     {
       "body": "",
@@ -21111,7 +21031,7 @@
         "Subscriptions",
         "Pay as you go 0.7% of subscription volume"
       ],
-      "source_order": 40
+      "source_order": 38
     },
     {
       "body": "",
@@ -21131,7 +21051,7 @@
       "section_path": [
         "Metronome"
       ],
-      "source_order": 41
+      "source_order": 39
     },
     {
       "body": "",
@@ -21152,7 +21072,7 @@
         "Metronome",
         "$0.04 per 1K ingest events"
       ],
-      "source_order": 42
+      "source_order": 40
     },
     {
       "body": "",
@@ -21173,7 +21093,7 @@
         "Metronome",
         "0.8% of billing volume"
       ],
-      "source_order": 43
+      "source_order": 41
     },
     {
       "body": "",
@@ -21193,7 +21113,7 @@
       "section_path": [
         "Invoicing"
       ],
-      "source_order": 44
+      "source_order": 42
     },
     {
       "body": "",
@@ -21214,7 +21134,7 @@
         "Invoicing",
         "0.4% per paid invoice"
       ],
-      "source_order": 45
+      "source_order": 43
     },
     {
       "body": "",
@@ -21234,7 +21154,7 @@
       "section_path": [
         "Tax"
       ],
-      "source_order": 46
+      "source_order": 44
     },
     {
       "body": "",
@@ -21255,7 +21175,7 @@
         "Tax",
         "0.5% per transaction for no-code integration"
       ],
-      "source_order": 47
+      "source_order": 45
     },
     {
       "body": "",
@@ -21275,7 +21195,7 @@
       "section_path": [
         "Revenue Recognition"
       ],
-      "source_order": 48
+      "source_order": 46
     },
     {
       "body": "",
@@ -21296,7 +21216,7 @@
         "Revenue Recognition",
         "Starting at ¥3,670 per month 30-day free trial"
       ],
-      "source_order": 49
+      "source_order": 47
     },
     {
       "body": "",
@@ -21316,7 +21236,7 @@
       "section_path": [
         "Data Pipeline"
       ],
-      "source_order": 50
+      "source_order": 48
     },
     {
       "body": "",
@@ -21337,7 +21257,7 @@
         "Data Pipeline",
         "Postgres database sync ¥0.4 per row synced 5,000 rows synced free per month"
       ],
-      "source_order": 51
+      "source_order": 49
     },
     {
       "body": "",
@@ -21358,7 +21278,7 @@
         "Data Pipeline",
         "Data warehouse or cloud storage sync ¥3 per transaction 30-day free trial"
       ],
-      "source_order": 52
+      "source_order": 50
     },
     {
       "body": "",
@@ -21378,7 +21298,7 @@
       "section_path": [
         "Stripe Sigma"
       ],
-      "source_order": 53
+      "source_order": 51
     },
     {
       "body": "",
@@ -21399,7 +21319,7 @@
         "Stripe Sigma",
         "Starting at ¥1,000 per month 30-day free trial"
       ],
-      "source_order": 54
+      "source_order": 52
     },
     {
       "body": "",
@@ -21419,7 +21339,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 55
+      "source_order": 53
     },
     {
       "body": "",
@@ -21440,7 +21360,7 @@
         "Connect",
         "You handle pricing for your users ¥200 per monthly active account"
       ],
-      "source_order": 56
+      "source_order": 54
     },
     {
       "body": "",
@@ -21461,7 +21381,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 57
+      "source_order": 55
     },
     {
       "body": "",
@@ -21482,7 +21402,7 @@
         "Connect",
         "+ ¥250 per payout sent"
       ],
-      "source_order": 58
+      "source_order": 56
     },
     {
       "body": "",
@@ -21502,7 +21422,7 @@
       "section_path": [
         "Stablecoin cards"
       ],
-      "source_order": 59
+      "source_order": 57
     },
     {
       "body": "",
@@ -21523,7 +21443,7 @@
         "Stablecoin cards",
         "Custom pricing"
       ],
-      "source_order": 60
+      "source_order": 58
     },
     {
       "body": "",
@@ -21543,7 +21463,7 @@
       "section_path": [
         "Embedded wallets by Privy"
       ],
-      "source_order": 61
+      "source_order": 59
     },
     {
       "body": "",
@@ -21564,7 +21484,7 @@
         "Embedded wallets by Privy",
         "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users"
       ],
-      "source_order": 62
+      "source_order": 60
     },
     {
       "body": "",
@@ -21574,17 +21494,13 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/en-jp/atlas#pricing"
         }
       ],
       "section_id": "7c82602500857aa6",
       "section_path": [
         "Atlas"
       ],
-      "source_order": 63
+      "source_order": 61
     },
     {
       "body": "",
@@ -21594,10 +21510,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/en-jp/atlas#pricing"
         }
       ],
       "section_id": "c5ebad43f99b9280",
@@ -21605,7 +21517,7 @@
         "Atlas",
         "$500.00 one-time setup cost"
       ],
-      "source_order": 64
+      "source_order": 62
     },
     {
       "body": "",
@@ -21625,7 +21537,7 @@
       "section_path": [
         "Workflows"
       ],
-      "source_order": 65
+      "source_order": 63
     },
     {
       "body": "",
@@ -21646,7 +21558,7 @@
         "Workflows",
         "Included up to 10,000 steps per month"
       ],
-      "source_order": 66
+      "source_order": 64
     },
     {
       "body": "",
@@ -21667,7 +21579,7 @@
         "Workflows",
         "¥2.81 per additional step"
       ],
-      "source_order": 67
+      "source_order": 65
     },
     {
       "body": "",
@@ -24129,13 +24041,13 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-jp/pricing",
-      "content_sha256": "a92d7d65effb71181562be6af14fbf8f2ec36c0ab9cec35182f5d7494ed53391",
+      "content_sha256": "00e79eaaa10e1f23b67f85a7d27584c8e7e707728f1575504e3881d870abfcc5",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
       "effective_url": "https://stripe.com/en-jp/pricing",
       "etag": null,
-      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Standard pricing Get started quickly with simple and transparent pay-as-you-go pricing or subscription plans. Get started No setup fees No hidden fees Per-product pricing Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion, and increases acceptance rates. 3.6% per successful transaction for cards See pricing details Billing Monetize faster with any pricing model. Power subscriptions, launch usage-based pricing 1 , and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance, and monetize payments. Stripe handles pricing for your users No fees You handle pricing for your users ¥200 per monthly active account 0.25% of payout volume + ¥250 per payout sent See pricing details Managed Payments Focus on growth while Stripe's merchant of record solution handles indirect tax compliance, fraud, disputes, and transaction-level support. 3.5% per successful transaction See pricing details Radar Block transaction fraud, account fraud, and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Pay as you go Starting at ¥8 per screened transaction More ways to get started Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimize payments globally T",
+      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Get started for custom pricing Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion, and increases acceptance rates. 3.6% per successful transaction for cards See pricing details Billing Monetize faster with any pricing model. Power subscriptions, launch usage-based pricing 1 , and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance, and monetize payments. Stripe handles pricing for your users No fees You handle pricing for your users ¥200 per monthly active account 0.25% of payout volume + ¥250 per payout sent See pricing details Managed Payments Focus on growth while Stripe's merchant of record solution handles indirect tax compliance, fraud, disputes, and transaction-level support. 3.5% per successful transaction See pricing details Radar Block transaction fraud, account fraud, and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Pay as you go Starting at ¥8 per screened transaction More ways to get started Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimize payments globally Take payments anywhere—online, in person, and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion, and increases acceptance rates. 3.",
       "last_modified": null,
       "page_id": null,
       "page_title": "Stripe Pricing & Fees | Simple, Transparent Pricing",
@@ -24145,7 +24057,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-jp/payments/pricing",
-      "content_sha256": "69916533929d3dab7b7100303c273c935d15f96797a23032237e166a54b4d91d",
+      "content_sha256": "9ae103ad54ada979d55f554bc20c93bbeb3224036f683b7b85f8d3e85faed593",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
@@ -24161,7 +24073,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
-      "content_sha256": "e038c8761d67c32200ce02e4b86f3bed104d0dbe63449b2670bfa4f986f806ed",
+      "content_sha256": "53dc1bf90a5be3d8648ae9b19d6704a8b0ad6002383c1e18e3bed5e57e29779c",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
@@ -24213,7 +24125,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 2,
+      "source_order": 1,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -24260,7 +24172,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 23,
+      "source_order": 22,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -24306,7 +24218,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 41,
+      "source_order": 40,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24357,7 +24269,7 @@
         "+ ¥18 per authorization for Tap to Pay"
       ],
       "source_evidence": "",
-      "source_order": 57,
+      "source_order": 56,
       "source_text": "+ ¥18 per authorization for Tap to Pay",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24399,7 +24311,7 @@
         "¥10,480 BBPOS WisePad 3"
       ],
       "source_evidence": "",
-      "source_order": 59,
+      "source_order": 58,
       "source_text": "¥10,480 BBPOS WisePad 3",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24441,7 +24353,7 @@
         "¥46,480 Stripe Reader S710"
       ],
       "source_evidence": "",
-      "source_order": 60,
+      "source_order": 59,
       "source_text": "¥46,480 Stripe Reader S710",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24483,7 +24395,7 @@
         "¥46,480 Stripe Reader S700"
       ],
       "source_evidence": "",
-      "source_order": 61,
+      "source_order": 60,
       "source_text": "¥46,480 Stripe Reader S700",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24525,7 +24437,7 @@
         "¥52,000 Stripe Reader T600"
       ],
       "source_evidence": "",
-      "source_order": 62,
+      "source_order": 61,
       "source_text": "¥52,000 Stripe Reader T600",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24567,7 +24479,7 @@
         "¥1,580 per reader per month"
       ],
       "source_evidence": "",
-      "source_order": 63,
+      "source_order": 62,
       "source_text": "¥1,580 per reader per month",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
@@ -24614,55 +24526,9 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 72,
+      "source_order": 71,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
-      "tokens": [
-        {
-          "amount": null,
-          "basis_points": null,
-          "currency": null,
-          "exactness": "custom",
-          "is_minor_currency": false,
-          "kind": "qualifier",
-          "note": null,
-          "operator": null,
-          "percentage": null,
-          "raw": "Custom pricing",
-          "token_id": null,
-          "value": null
-        }
-      ]
-    },
-    {
-      "channel": null,
-      "classification_evidence": [
-        "no clear calculable fee or unsupported shape"
-      ],
-      "classification_status": "custom_pricing",
-      "confidence": 0.0,
-      "context": {},
-      "entry_id": "28e954b8042527fd",
-      "fee_category": "Custom pricing",
-      "footnotes": [],
-      "links": [
-        {
-          "text": "Contact sales",
-          "uri": "https://stripe.com/en-jp/contact/sales"
-        }
-      ],
-      "payment_method": null,
-      "payment_method_family": null,
-      "product": "Custom pricing",
-      "product_category": "pricing",
-      "qualifiers": [],
-      "section_path": [
-        "Custom pricing"
-      ],
-      "source_evidence": "",
-      "source_order": 0,
-      "source_text": "Custom pricing",
-      "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
         {
           "amount": null,
@@ -24711,7 +24577,7 @@
         "Devices Starting at ¥10,480 for BBPOS WisePad 3"
       ],
       "source_evidence": "",
-      "source_order": 16,
+      "source_order": 15,
       "source_text": "Devices Starting at ¥10,480 for BBPOS WisePad 3",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -24762,7 +24628,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 35,
+      "source_order": 34,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [
@@ -24813,7 +24679,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 38,
+      "source_order": 37,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/en-jp/pricing",
       "tokens": [

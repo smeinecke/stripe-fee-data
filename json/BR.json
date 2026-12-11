@@ -3715,11 +3715,11 @@
       "footnotes": [],
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/en-br/contact/sales"
         }
       ],
@@ -4399,10 +4399,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/en-br/atlas#pricing"
         }
       ],
       "payment_method": null,
@@ -6361,11 +6357,11 @@
       "level": 2,
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/en-br/contact/sales"
         }
       ],
@@ -6381,11 +6377,11 @@
       "level": 3,
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/en-br/contact/sales"
         }
       ],
@@ -6849,10 +6845,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/en-br/atlas#pricing"
         }
       ],
       "section_id": "7c82602500857aa6",
@@ -6869,10 +6861,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/en-br/atlas#pricing"
         }
       ],
       "section_id": "c5ebad43f99b9280",
@@ -7736,7 +7724,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-br/pricing",
-      "content_sha256": "7fa7bf0bf9d1be78e9f677b06ae4869e8c2ee370cbe3973cb9e32638fc2c3d40",
+      "content_sha256": "ff5cd87179d8e497c62d819e6855a73d429cc387389ed066ccaf904b69861145",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -7752,7 +7740,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/payments/pricing",
-      "content_sha256": "1d719ea9516cdf728c8bf3bf8fed26ad9c0dcaf026a5878090eb87f62bbadf15",
+      "content_sha256": "e7ea92dfd03e79be3d5df9f9c102e7190c7d845da6ed207867da1fc4fa180868",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -7768,7 +7756,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/pricing/local-payment-methods",
-      "content_sha256": "e06242e1d26683646a7b57aff926c02e7d01e81e2f604ec5bfae7996adf03ddf",
+      "content_sha256": "ee830e6922dbbb479165351d912baf67c08ece53023455afe5036ae1d9828a42",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",

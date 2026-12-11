@@ -16833,11 +16833,11 @@
       "footnotes": [],
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/au/contact/sales"
         }
       ],
@@ -17408,10 +17408,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/au/atlas#pricing"
         }
       ],
       "payment_method": null,
@@ -26127,11 +26123,11 @@
       "level": 2,
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/au/contact/sales"
         }
       ],
@@ -26147,11 +26143,11 @@
       "level": 3,
       "links": [
         {
-          "text": "Start now",
+          "text": "Learn more",
           "uri": "https://docs.stripe.com/connect/risk-management/managed-risk"
         },
         {
-          "text": "Pricing details",
+          "text": "Contact sales",
           "uri": "https://stripe.com/au/contact/sales"
         }
       ],
@@ -26582,10 +26578,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/au/atlas#pricing"
         }
       ],
       "section_id": "7c82602500857aa6",
@@ -26602,10 +26594,6 @@
         {
           "text": "Start now",
           "uri": "https://dashboard.stripe.com/register/atlas"
-        },
-        {
-          "text": "Pricing details",
-          "uri": "https://stripe.com/au/atlas#pricing"
         }
       ],
       "section_id": "49e03653467bed9c",
@@ -30236,7 +30224,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/au/pricing",
-      "content_sha256": "c6712d2e7f1108ef48d922b69af3634a4b3ee8f4c8526e5982da54b13f3d8e83",
+      "content_sha256": "36aa2fb90a73fdedc21b033d12c3b9064f158cbb884904e591296ccac81a4789",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",
@@ -30252,7 +30240,7 @@
     },
     {
       "canonical_url": "https://stripe.com/au/payments/pricing",
-      "content_sha256": "65594658c0b5df88aa9672708bb476f7b2c0ca63c6351daee7bcee4421415e9c",
+      "content_sha256": "eabe51d427e248356f1b436028e6c23ee9c6467467b73860f90f689bc8ef5102",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",
@@ -30268,7 +30256,7 @@
     },
     {
       "canonical_url": "https://stripe.com/au/pricing/local-payment-methods",
-      "content_sha256": "4744d71302c89240df5f3d2301597b6f25f4a924266b7778cbe959d5097cbed1",
+      "content_sha256": "ce1768bd5a98594942dc4e0aff10644ea118598b086395fca532f2b7d239d268",
       "detected_currency": "AUD",
       "detected_locale": "en-au",
       "detected_market": "AU",
