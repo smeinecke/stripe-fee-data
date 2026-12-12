@@ -7724,7 +7724,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-br/pricing",
-      "content_sha256": "ff5cd87179d8e497c62d819e6855a73d429cc387389ed066ccaf904b69861145",
+      "content_sha256": "393208de79c1eed9d9ef22cbe20eac5925441287508b7fbe44a0a0f9daec02a2",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -7740,7 +7740,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/payments/pricing",
-      "content_sha256": "e7ea92dfd03e79be3d5df9f9c102e7190c7d845da6ed207867da1fc4fa180868",
+      "content_sha256": "12e2e4b17a70ffd2ec31b5622f234d543525972665bb2867e113653ab11d0e11",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -7756,7 +7756,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/pricing/local-payment-methods",
-      "content_sha256": "ee830e6922dbbb479165351d912baf67c08ece53023455afe5036ae1d9828a42",
+      "content_sha256": "a14233d7f74e5c8eb1300b7d4780e623d76e65e76666dd354ab2f5d787f79f04",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",

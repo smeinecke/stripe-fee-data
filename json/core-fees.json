@@ -1403,7 +1403,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 104,
         "conflicting_rule_identities": 24,
-        "custom_pricing": 5,
+        "custom_pricing": 6,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -1415,7 +1415,7 @@
         "numeric_source_entries": 171,
         "reference_only": 0,
         "referenced_numeric_entries": 171,
-        "source_entries": 189,
+        "source_entries": 190,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -8528,7 +8528,7 @@
         }
       ],
       "stripe_market_code": "au",
-      "unclassified_count": 14
+      "unclassified_count": 15
     },
     {
       "account_country": "BR",
@@ -18723,7 +18723,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 130,
         "conflicting_rule_identities": 15,
-        "custom_pricing": 7,
+        "custom_pricing": 6,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -18735,7 +18735,7 @@
         "numeric_source_entries": 200,
         "reference_only": 0,
         "referenced_numeric_entries": 200,
-        "source_entries": 222,
+        "source_entries": 221,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -27786,7 +27786,7 @@
         }
       ],
       "stripe_market_code": "gb",
-      "unclassified_count": 15
+      "unclassified_count": 14
     },
     {
       "account_country": "IN",
@@ -27796,7 +27796,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 13,
         "conflicting_rule_identities": 0,
-        "custom_pricing": 3,
+        "custom_pricing": 2,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -27808,7 +27808,7 @@
         "numeric_source_entries": 20,
         "reference_only": 0,
         "referenced_numeric_entries": 20,
-        "source_entries": 34,
+        "source_entries": 33,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -28841,7 +28841,7 @@
         }
       ],
       "stripe_market_code": "in",
-      "unclassified_count": 6
+      "unclassified_count": 5
     },
     {
       "account_country": "JP",
