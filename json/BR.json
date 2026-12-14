@@ -5,7 +5,7 @@
     "blocking_fee_conflicts": 0,
     "calculable_rules": 19,
     "conflicting_rule_identities": 0,
-    "custom_pricing": 3,
+    "custom_pricing": 2,
     "dropped_numeric_entries": 0,
     "free": 0,
     "ignored_non_fee": 2,
@@ -17,7 +17,7 @@
     "numeric_source_entries": 44,
     "reference_only": 0,
     "referenced_numeric_entries": 44,
-    "source_entries": 56,
+    "source_entries": 55,
     "unclassified_fee_candidates": 0,
     "unsupported_fee_shapes": 0
   },
@@ -3001,50 +3001,6 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "28e954b8042527fd",
-      "fee_category": "Custom pricing",
-      "footnotes": [],
-      "links": [
-        {
-          "text": "Contact sales",
-          "uri": "https://stripe.com/en-br/contact/sales"
-        }
-      ],
-      "payment_method": null,
-      "payment_method_family": null,
-      "product": "Custom pricing",
-      "product_category": "pricing",
-      "qualifiers": [],
-      "section_path": [
-        "Custom pricing"
-      ],
-      "source_evidence": "",
-      "source_order": 0,
-      "source_text": "Custom pricing",
-      "source_url": "https://stripe.com/en-br/pricing",
-      "tokens": [
-        {
-          "amount": null,
-          "basis_points": null,
-          "currency": null,
-          "exactness": "custom",
-          "is_minor_currency": false,
-          "kind": "qualifier",
-          "note": null,
-          "operator": null,
-          "percentage": null,
-          "raw": "Custom pricing",
-          "token_id": null,
-          "value": null
-        }
-      ]
-    },
-    {
-      "channel": null,
-      "classification_evidence": [],
-      "classification_status": "unclassified",
-      "confidence": 0.0,
-      "context": {},
       "entry_id": "2eac39a3e82b5743",
       "fee_category": "3.99% + R$0.39 per successful transaction for domestic cards",
       "footnotes": [],
@@ -3068,7 +3024,7 @@
         "3.99% + R$0.39 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 1,
+      "source_order": 0,
       "source_text": "3.99% + R$0.39 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3135,7 +3091,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 2,
+      "source_order": 1,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3188,7 +3144,7 @@
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
       "source_evidence": "",
-      "source_order": 3,
+      "source_order": 2,
       "source_text": "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3237,7 +3193,7 @@
         "You handle pricing for your users R$6.00 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 4,
+      "source_order": 3,
       "source_text": "You handle pricing for your users R$6.00 per monthly active account",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3286,7 +3242,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 5,
+      "source_order": 4,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3335,7 +3291,7 @@
         "+ R$0.67 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 6,
+      "source_order": 5,
       "source_text": "+ R$0.67 per payout sent",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3380,7 +3336,7 @@
         "Pay as you go Starting at R$0.25 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 7,
+      "source_order": 6,
       "source_text": "Pay as you go Starting at R$0.25 per screened transaction",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3429,7 +3385,7 @@
         "3.99% + R$0.39 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 8,
+      "source_order": 7,
       "source_text": "3.99% + R$0.39 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3492,7 +3448,7 @@
         "Real-time payments 1.19% per paid PIX"
       ],
       "source_evidence": "",
-      "source_order": 9,
+      "source_order": 8,
       "source_text": "Real-time payments 1.19% per paid PIX",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3541,7 +3497,7 @@
         "Cash-based vouchers R$3.45 for Boleto Bancário"
       ],
       "source_evidence": "",
-      "source_order": 10,
+      "source_order": 9,
       "source_text": "Cash-based vouchers R$3.45 for Boleto Bancário",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3590,7 +3546,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 11,
+      "source_order": 10,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3639,7 +3595,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 12,
+      "source_order": 11,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3684,7 +3640,7 @@
         "Pay as you go Starting at R$0.25 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 13,
+      "source_order": 12,
       "source_text": "Pay as you go Starting at R$0.25 per screened transaction",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3733,7 +3689,7 @@
         "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
       "source_evidence": "",
-      "source_order": 14,
+      "source_order": 13,
       "source_text": "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction.",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3778,7 +3734,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 15,
+      "source_order": 14,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3827,7 +3783,7 @@
         "$0.04 per 1K ingest events"
       ],
       "source_evidence": "",
-      "source_order": 16,
+      "source_order": 15,
       "source_text": "$0.04 per 1K ingest events",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3876,7 +3832,7 @@
         "0.8% of billing volume"
       ],
       "source_evidence": "",
-      "source_order": 17,
+      "source_order": 16,
       "source_text": "0.8% of billing volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3925,7 +3881,7 @@
         "0.4% per paid invoice"
       ],
       "source_evidence": "",
-      "source_order": 18,
+      "source_order": 17,
       "source_text": "0.4% per paid invoice",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -3974,7 +3930,7 @@
         "Starting at R$140.00 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 19,
+      "source_order": 18,
       "source_text": "Starting at R$140.00 per month 30-day free trial",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4023,7 +3979,7 @@
         "Postgres database sync R$0.013 per row synced 5,000 rows synced free per month"
       ],
       "source_evidence": "",
-      "source_order": 20,
+      "source_order": 19,
       "source_text": "Postgres database sync R$0.013 per row synced 5,000 rows synced free per month",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4072,7 +4028,7 @@
         "Data warehouse or cloud storage sync R$0.10 per transaction 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 21,
+      "source_order": 20,
       "source_text": "Data warehouse or cloud storage sync R$0.10 per transaction 30-day free trial",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4121,7 +4077,7 @@
         "Starting at R$50.00 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 22,
+      "source_order": 21,
       "source_text": "Starting at R$50.00 per month 30-day free trial",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4170,7 +4126,7 @@
         "You handle pricing for your users R$6.00 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 23,
+      "source_order": 22,
       "source_text": "You handle pricing for your users R$6.00 per monthly active account",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4219,7 +4175,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 24,
+      "source_order": 23,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4268,7 +4224,7 @@
         "+ R$0.67 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 24,
       "source_text": "+ R$0.67 per payout sent",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4317,7 +4273,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 26,
+      "source_order": 25,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4366,7 +4322,7 @@
         "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users"
       ],
       "source_evidence": "",
-      "source_order": 27,
+      "source_order": 26,
       "source_text": "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4411,7 +4367,7 @@
         "$500.00 one-time setup cost"
       ],
       "source_evidence": "",
-      "source_order": 28,
+      "source_order": 27,
       "source_text": "$500.00 one-time setup cost",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4460,7 +4416,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 28,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4509,7 +4465,7 @@
         "R$0.093 per additional step"
       ],
       "source_evidence": "",
-      "source_order": 30,
+      "source_order": 29,
       "source_text": "R$0.093 per additional step",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -4558,7 +4514,7 @@
         "3.99% + R$0.39 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 31,
+      "source_order": 30,
       "source_text": "3.99% + R$0.39 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4616,7 +4572,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 31,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4665,7 +4621,7 @@
         "3.99% + R$0.39 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 33,
+      "source_order": 32,
       "source_text": "3.99% + R$0.39 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4728,7 +4684,7 @@
         "+ 2% for transactions with international cards, Stripe will charge the User a fee corresponding to the percentage applied above on the transaction amount (after conversion to local currency )."
       ],
       "source_evidence": "",
-      "source_order": 34,
+      "source_order": 33,
       "source_text": "+ 2% for transactions with international cards, Stripe will charge the User a fee corresponding to the percentage applied above on the transaction amount (after conversion to local currency ).",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4773,7 +4729,7 @@
         "1.19% per paid PIX"
       ],
       "source_evidence": "",
-      "source_order": 35,
+      "source_order": 34,
       "source_text": "1.19% per paid PIX",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4818,7 +4774,7 @@
         "R$3.45 Boleto Bancário per paid Boleto"
       ],
       "source_evidence": "",
-      "source_order": 36,
+      "source_order": 35,
       "source_text": "R$3.45 Boleto Bancário per paid Boleto",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4883,7 +4839,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 37,
+      "source_order": 36,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -4948,7 +4904,7 @@
         "Custom domain add-on $10.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 38,
+      "source_order": 37,
       "source_text": "Custom domain add-on $10.00 per month",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5013,7 +4969,7 @@
         "Post-payment invoice add-on 0.4% of transaction total"
       ],
       "source_evidence": "",
-      "source_order": 39,
+      "source_order": 38,
       "source_text": "Post-payment invoice add-on 0.4% of transaction total",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5078,7 +5034,7 @@
         "Post-payment invoice add-on $2.00 cap per invoice"
       ],
       "source_evidence": "",
-      "source_order": 40,
+      "source_order": 39,
       "source_text": "Post-payment invoice add-on $2.00 cap per invoice",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5123,7 +5079,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 41,
+      "source_order": 40,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5168,7 +5124,7 @@
         "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
       ],
       "source_evidence": "",
-      "source_order": 42,
+      "source_order": 41,
       "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5213,7 +5169,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 43,
+      "source_order": 42,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5258,7 +5214,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 44,
+      "source_order": 43,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5303,7 +5259,7 @@
         "Dispute received fee R$55.00 for each dispute you receive"
       ],
       "source_evidence": "",
-      "source_order": 45,
+      "source_order": 44,
       "source_text": "Dispute received fee R$55.00 for each dispute you receive",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5348,7 +5304,7 @@
         "Dispute countered fee R$55.00 for each dispute you respond to manually You get this fee back for won disputes."
       ],
       "source_evidence": "",
-      "source_order": 46,
+      "source_order": 45,
       "source_text": "Dispute countered fee R$55.00 for each dispute you respond to manually You get this fee back for won disputes.",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5393,7 +5349,7 @@
         "Smart Disputes fee 30% of the disputed amount You only pay if you win the dispute."
       ],
       "source_evidence": "",
-      "source_order": 47,
+      "source_order": 46,
       "source_text": "Smart Disputes fee 30% of the disputed amount You only pay if you win the dispute.",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5450,7 +5406,7 @@
         "Included Dispute deflection lookups"
       ],
       "source_evidence": "",
-      "source_order": 48,
+      "source_order": 47,
       "source_text": "Included Dispute deflection lookups",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5507,7 +5463,7 @@
         "R$55.00 per Visa resolution"
       ],
       "source_evidence": "",
-      "source_order": 49,
+      "source_order": 48,
       "source_text": "R$55.00 per Visa resolution",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5564,7 +5520,7 @@
         "R$55.00 per Visa Compelling Evidence 3.0 block"
       ],
       "source_evidence": "",
-      "source_order": 50,
+      "source_order": 49,
       "source_text": "R$55.00 per Visa Compelling Evidence 3.0 block",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5621,7 +5577,7 @@
         "R$110.00 per Mastercard resolution"
       ],
       "source_evidence": "",
-      "source_order": 51,
+      "source_order": 50,
       "source_text": "R$110.00 per Mastercard resolution",
       "source_url": "https://stripe.com/en-br/payments/pricing",
       "tokens": [
@@ -5670,7 +5626,7 @@
         "Card payments 3.99% + R$0.39 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 52,
+      "source_order": 51,
       "source_text": "Card payments 3.99% + R$0.39 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/en-br/pricing/local-payment-methods",
       "tokens": [
@@ -5733,7 +5689,7 @@
         "Card payments + 2% for transactions with international cards, Stripe will charge the User a fee corresponding to the percentage applied above on the transaction amount (after conversion to local currency )."
       ],
       "source_evidence": "",
-      "source_order": 53,
+      "source_order": 52,
       "source_text": "Card payments + 2% for transactions with international cards, Stripe will charge the User a fee corresponding to the percentage applied above on the transaction amount (after conversion to local currency ).",
       "source_url": "https://stripe.com/en-br/pricing/local-payment-methods",
       "tokens": [
@@ -5778,7 +5734,7 @@
         "Pix 1.19%"
       ],
       "source_evidence": "",
-      "source_order": 54,
+      "source_order": 53,
       "source_text": "Pix 1.19%",
       "source_url": "https://stripe.com/en-br/pricing/local-payment-methods",
       "tokens": [
@@ -5823,7 +5779,7 @@
         "Boleto Bancário R$3.45"
       ],
       "source_evidence": "",
-      "source_order": 55,
+      "source_order": 54,
       "source_text": "Boleto Bancário R$3.45",
       "source_url": "https://stripe.com/en-br/pricing/local-payment-methods",
       "tokens": [
@@ -5872,38 +5828,6 @@
   "sections": [
     {
       "body": "",
-      "heading": "Standard pricing",
-      "level": 2,
-      "links": [
-        {
-          "text": "Get started",
-          "uri": "https://dashboard.stripe.com/register"
-        }
-      ],
-      "section_id": "82420f8ecdfdce27",
-      "section_path": [
-        "Standard pricing"
-      ],
-      "source_order": 0
-    },
-    {
-      "body": "",
-      "heading": "Custom pricing",
-      "level": 2,
-      "links": [
-        {
-          "text": "Contact sales",
-          "uri": "https://stripe.com/en-br/contact/sales"
-        }
-      ],
-      "section_id": "aa593a4d28612131",
-      "section_path": [
-        "Custom pricing"
-      ],
-      "source_order": 1
-    },
-    {
-      "body": "",
       "heading": "Payments",
       "level": 2,
       "links": [
@@ -5920,7 +5844,7 @@
       "section_path": [
         "Payments"
       ],
-      "source_order": 2
+      "source_order": 0
     },
     {
       "body": "",
@@ -5941,7 +5865,7 @@
         "Payments",
         "3.99% + R$0.39 per successful transaction for domestic cards"
       ],
-      "source_order": 3
+      "source_order": 1
     },
     {
       "body": "",
@@ -5965,7 +5889,7 @@
       "section_path": [
         "Billing"
       ],
-      "source_order": 4
+      "source_order": 2
     },
     {
       "body": "",
@@ -5990,7 +5914,7 @@
         "Billing",
         "Subscriptions 0.7% of subscription volume"
       ],
-      "source_order": 5
+      "source_order": 3
     },
     {
       "body": "",
@@ -6015,7 +5939,7 @@
         "Billing",
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
-      "source_order": 6
+      "source_order": 4
     },
     {
       "body": "",
@@ -6035,7 +5959,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 7
+      "source_order": 5
     },
     {
       "body": "",
@@ -6056,7 +5980,7 @@
         "Connect",
         "You handle pricing for your users R$6.00 per monthly active account"
       ],
-      "source_order": 8
+      "source_order": 6
     },
     {
       "body": "",
@@ -6077,7 +6001,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 9
+      "source_order": 7
     },
     {
       "body": "",
@@ -6098,7 +6022,7 @@
         "Connect",
         "+ R$0.67 per payout sent"
       ],
-      "source_order": 10
+      "source_order": 8
     },
     {
       "body": "",
@@ -6114,7 +6038,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 11
+      "source_order": 9
     },
     {
       "body": "",
@@ -6131,7 +6055,7 @@
         "Radar",
         "Pay as you go Starting at R$0.25 per screened transaction"
       ],
-      "source_order": 12
+      "source_order": 10
     },
     {
       "body": "",
@@ -6151,7 +6075,7 @@
       "section_path": [
         "Cards and wallets"
       ],
-      "source_order": 13
+      "source_order": 11
     },
     {
       "body": "",
@@ -6172,7 +6096,7 @@
         "Cards and wallets",
         "3.99% + R$0.39 per successful transaction for domestic cards"
       ],
-      "source_order": 14
+      "source_order": 12
     },
     {
       "body": "",
@@ -6192,7 +6116,7 @@
       "section_path": [
         "Payment methods"
       ],
-      "source_order": 15
+      "source_order": 13
     },
     {
       "body": "",
@@ -6213,7 +6137,7 @@
         "Payment methods",
         "Real-time payments 1.19% per paid PIX"
       ],
-      "source_order": 16
+      "source_order": 14
     },
     {
       "body": "",
@@ -6234,7 +6158,7 @@
         "Payment methods",
         "Cash-based vouchers R$3.45 for Boleto Bancário"
       ],
-      "source_order": 17
+      "source_order": 15
     },
     {
       "body": "",
@@ -6254,7 +6178,7 @@
       "section_path": [
         "Checkout"
       ],
-      "source_order": 18
+      "source_order": 16
     },
     {
       "body": "",
@@ -6275,7 +6199,7 @@
         "Checkout",
         "Included with Payments"
       ],
-      "source_order": 19
+      "source_order": 17
     },
     {
       "body": "",
@@ -6295,7 +6219,7 @@
       "section_path": [
         "Authorization Boost"
       ],
-      "source_order": 20
+      "source_order": 18
     },
     {
       "body": "",
@@ -6316,7 +6240,7 @@
         "Authorization Boost",
         "Included with Payments"
       ],
-      "source_order": 21
+      "source_order": 19
     },
     {
       "body": "",
@@ -6332,7 +6256,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 22
+      "source_order": 20
     },
     {
       "body": "",
@@ -6349,7 +6273,7 @@
         "Radar",
         "Pay as you go Starting at R$0.25 per screened transaction"
       ],
-      "source_order": 23
+      "source_order": 21
     },
     {
       "body": "",
@@ -6369,7 +6293,7 @@
       "section_path": [
         "Managed Risk"
       ],
-      "source_order": 24
+      "source_order": 22
     },
     {
       "body": "",
@@ -6390,7 +6314,7 @@
         "Managed Risk",
         "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
-      "source_order": 25
+      "source_order": 23
     },
     {
       "body": "",
@@ -6406,7 +6330,7 @@
       "section_path": [
         "Subscriptions"
       ],
-      "source_order": 26
+      "source_order": 24
     },
     {
       "body": "",
@@ -6423,7 +6347,7 @@
         "Subscriptions",
         "Pay as you go 0.7% of subscription volume"
       ],
-      "source_order": 27
+      "source_order": 25
     },
     {
       "body": "",
@@ -6443,7 +6367,7 @@
       "section_path": [
         "Metronome"
       ],
-      "source_order": 28
+      "source_order": 26
     },
     {
       "body": "",
@@ -6464,7 +6388,7 @@
         "Metronome",
         "$0.04 per 1K ingest events"
       ],
-      "source_order": 29
+      "source_order": 27
     },
     {
       "body": "",
@@ -6485,7 +6409,7 @@
         "Metronome",
         "0.8% of billing volume"
       ],
-      "source_order": 30
+      "source_order": 28
     },
     {
       "body": "",
@@ -6505,7 +6429,7 @@
       "section_path": [
         "Invoicing"
       ],
-      "source_order": 31
+      "source_order": 29
     },
     {
       "body": "",
@@ -6526,7 +6450,7 @@
         "Invoicing",
         "0.4% per paid invoice"
       ],
-      "source_order": 32
+      "source_order": 30
     },
     {
       "body": "",
@@ -6546,7 +6470,7 @@
       "section_path": [
         "Revenue Recognition"
       ],
-      "source_order": 33
+      "source_order": 31
     },
     {
       "body": "",
@@ -6567,7 +6491,7 @@
         "Revenue Recognition",
         "Starting at R$140.00 per month 30-day free trial"
       ],
-      "source_order": 34
+      "source_order": 32
     },
     {
       "body": "",
@@ -6587,7 +6511,7 @@
       "section_path": [
         "Data Pipeline"
       ],
-      "source_order": 35
+      "source_order": 33
     },
     {
       "body": "",
@@ -6608,7 +6532,7 @@
         "Data Pipeline",
         "Postgres database sync R$0.013 per row synced 5,000 rows synced free per month"
       ],
-      "source_order": 36
+      "source_order": 34
     },
     {
       "body": "",
@@ -6629,7 +6553,7 @@
         "Data Pipeline",
         "Data warehouse or cloud storage sync R$0.10 per transaction 30-day free trial"
       ],
-      "source_order": 37
+      "source_order": 35
     },
     {
       "body": "",
@@ -6649,7 +6573,7 @@
       "section_path": [
         "Stripe Sigma"
       ],
-      "source_order": 38
+      "source_order": 36
     },
     {
       "body": "",
@@ -6670,7 +6594,7 @@
         "Stripe Sigma",
         "Starting at R$50.00 per month 30-day free trial"
       ],
-      "source_order": 39
+      "source_order": 37
     },
     {
       "body": "",
@@ -6690,7 +6614,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 40
+      "source_order": 38
     },
     {
       "body": "",
@@ -6711,7 +6635,7 @@
         "Connect",
         "You handle pricing for your users R$6.00 per monthly active account"
       ],
-      "source_order": 41
+      "source_order": 39
     },
     {
       "body": "",
@@ -6732,7 +6656,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 42
+      "source_order": 40
     },
     {
       "body": "",
@@ -6753,7 +6677,7 @@
         "Connect",
         "+ R$0.67 per payout sent"
       ],
-      "source_order": 43
+      "source_order": 41
     },
     {
       "body": "",
@@ -6773,7 +6697,7 @@
       "section_path": [
         "Stablecoin cards"
       ],
-      "source_order": 44
+      "source_order": 42
     },
     {
       "body": "",
@@ -6794,7 +6718,7 @@
         "Stablecoin cards",
         "Custom pricing"
       ],
-      "source_order": 45
+      "source_order": 43
     },
     {
       "body": "",
@@ -6814,7 +6738,7 @@
       "section_path": [
         "Embedded wallets by Privy"
       ],
-      "source_order": 46
+      "source_order": 44
     },
     {
       "body": "",
@@ -6835,7 +6759,7 @@
         "Embedded wallets by Privy",
         "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users"
       ],
-      "source_order": 47
+      "source_order": 45
     },
     {
       "body": "",
@@ -6851,7 +6775,7 @@
       "section_path": [
         "Atlas"
       ],
-      "source_order": 48
+      "source_order": 46
     },
     {
       "body": "",
@@ -6868,7 +6792,7 @@
         "Atlas",
         "$500.00 one-time setup cost"
       ],
-      "source_order": 49
+      "source_order": 47
     },
     {
       "body": "",
@@ -6888,7 +6812,7 @@
       "section_path": [
         "Workflows"
       ],
-      "source_order": 50
+      "source_order": 48
     },
     {
       "body": "",
@@ -6909,7 +6833,7 @@
         "Workflows",
         "Included up to 10,000 steps per month"
       ],
-      "source_order": 51
+      "source_order": 49
     },
     {
       "body": "",
@@ -6930,7 +6854,7 @@
         "Workflows",
         "R$0.093 per additional step"
       ],
-      "source_order": 52
+      "source_order": 50
     },
     {
       "body": "",
@@ -7724,13 +7648,13 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-br/pricing",
-      "content_sha256": "75ce46e5de48f40fd05a7c4260a1638c42e8baecb6efc7c24b72d4001f13c7fe",
+      "content_sha256": "1a17df7cd1e65368e50825bb516dd1e9ed639eebb3823117a292159c35b8bb24",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
       "effective_url": "https://stripe.com/en-br/pricing",
       "etag": null,
-      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Standard pricing Get started quickly with simple and transparent pay-as-you-go pricing or subscription plans. Get started No setup fees No hidden fees Per-product pricing Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion, and increases acceptance rates. 3.99% + R$0.39 per successful transaction for domestic cards See pricing details Billing Monetize faster with any pricing model. Power subscriptions, launch usage-based pricing 1 , and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance, and monetize payments. Stripe handles pricing for your users No fees You handle pricing for your users R$6.00 per monthly active account 0.25% of payout volume + R$0.67 per payout sent See pricing details Radar Block transaction fraud, account fraud, and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Pay as you go Starting at R$0.25 per screened transaction More ways to get started Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimize payments globally Take payments anywhere—online, in person, and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with ",
+      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Get started for custom pricing Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion, and increases acceptance rates. 3.99% + R$0.39 per successful transaction for domestic cards See pricing details Billing Monetize faster with any pricing model. Power subscriptions, launch usage-based pricing 1 , and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance, and monetize payments. Stripe handles pricing for your users No fees You handle pricing for your users R$6.00 per monthly active account 0.25% of payout volume + R$0.67 per payout sent See pricing details Radar Block transaction fraud, account fraud, and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Pay as you go Starting at R$0.25 per screened transaction More ways to get started Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimize payments globally Take payments anywhere—online, in person, and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion, and increases acceptance rates. 3.99% + R$0.39 per successful transaction for domestic cards Pricing details Payment methods Reach more customers and expand into new markets with access to 125+ payment methods from a",
       "last_modified": null,
       "page_id": null,
       "page_title": "Stripe Pricing & Fees | Simple, Transparent Pricing",
@@ -7740,7 +7664,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/payments/pricing",
-      "content_sha256": "7d6efeba46d8db51a1b4b10feb7558892b53f1aa57677a12ca77518eca493126",
+      "content_sha256": "737ede2db668fd82455cc93eecb7763d652e9d30715ab48785c6b0e0a28b4dc1",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -7756,7 +7680,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-br/pricing/local-payment-methods",
-      "content_sha256": "90b2ede3e2bc7735fddffad40b93cf78b81d317158d7c916ef3e40210577d608",
+      "content_sha256": "c7ba5560275b2130ebeed638bec1d5ebe3f7a12d132e667de09cda7d0f535462",
       "detected_currency": "BRL",
       "detected_locale": "en-br",
       "detected_market": "BR",
@@ -7808,7 +7732,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 2,
+      "source_order": 1,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -7855,7 +7779,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 15,
+      "source_order": 14,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -7901,55 +7825,9 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 31,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-br/payments/pricing",
-      "tokens": [
-        {
-          "amount": null,
-          "basis_points": null,
-          "currency": null,
-          "exactness": "custom",
-          "is_minor_currency": false,
-          "kind": "qualifier",
-          "note": null,
-          "operator": null,
-          "percentage": null,
-          "raw": "Custom pricing",
-          "token_id": null,
-          "value": null
-        }
-      ]
-    },
-    {
-      "channel": null,
-      "classification_evidence": [
-        "no clear calculable fee or unsupported shape"
-      ],
-      "classification_status": "custom_pricing",
-      "confidence": 0.0,
-      "context": {},
-      "entry_id": "28e954b8042527fd",
-      "fee_category": "Custom pricing",
-      "footnotes": [],
-      "links": [
-        {
-          "text": "Contact sales",
-          "uri": "https://stripe.com/en-br/contact/sales"
-        }
-      ],
-      "payment_method": null,
-      "payment_method_family": null,
-      "product": "Custom pricing",
-      "product_category": "pricing",
-      "qualifiers": [],
-      "section_path": [
-        "Custom pricing"
-      ],
-      "source_evidence": "",
-      "source_order": 0,
-      "source_text": "Custom pricing",
-      "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
         {
           "amount": null,
@@ -7998,7 +7876,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 26,
+      "source_order": 25,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
@@ -8049,7 +7927,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 28,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/en-br/pricing",
       "tokens": [
