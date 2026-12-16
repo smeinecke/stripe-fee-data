@@ -9,7 +9,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 22,
         "conflicting_rule_identities": 2,
-        "custom_pricing": 2,
+        "custom_pricing": 3,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -21,7 +21,7 @@
         "numeric_source_entries": 48,
         "reference_only": 0,
         "referenced_numeric_entries": 48,
-        "source_entries": 59,
+        "source_entries": 60,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -1393,7 +1393,7 @@
         }
       ],
       "stripe_market_code": "ae",
-      "unclassified_count": 5
+      "unclassified_count": 6
     },
     {
       "account_country": "AU",
@@ -1401,21 +1401,21 @@
       "coverage_summary": {
         "ambiguous_entries": 0,
         "blocking_fee_conflicts": 0,
-        "calculable_rules": 104,
+        "calculable_rules": 109,
         "conflicting_rule_identities": 24,
-        "custom_pricing": 5,
+        "custom_pricing": 6,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
         "included": 6,
         "informational": 9,
         "informational_conflicts": 24,
-        "non_calculable_rules": 3,
+        "non_calculable_rules": 4,
         "numeric_fee_candidates": 0,
-        "numeric_source_entries": 171,
+        "numeric_source_entries": 177,
         "reference_only": 0,
-        "referenced_numeric_entries": 171,
-        "source_entries": 189,
+        "referenced_numeric_entries": 177,
+        "source_entries": 196,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -4016,6 +4016,77 @@
           "product_id": "satispay",
           "provider": "stripe",
           "rule_id": "b1872bdbcb4e5d80",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "AU",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "AU"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.45",
+              "basis_points": null,
+              "currency": "AUD",
+              "minor_amount": "45",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "390.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "3.9"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Vipps 3.9% + A$0.45 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "36669df824b805f6"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Vipps 3.9% + A$0.45 per successful transaction",
+          "payment_method": null,
+          "product_id": "unspecified",
+          "provider": "stripe",
+          "rule_id": "11a0df7a6ddab5d7",
           "unit": "per_transaction",
           "variant_id": "standard"
         },
@@ -7779,6 +7850,290 @@
               "dimension": "payment_method",
               "evidence": null,
               "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "AU"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.30",
+              "basis_points": null,
+              "currency": "AUD",
+              "minor_amount": "30",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "100",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "1"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero 1% + A$0.30 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "fec0d329b15bf8e5"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero 1% + A$0.30 per successful transaction",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "c1d11d9c5c626eba",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "AU",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "cross_border",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            },
+            {
+              "dimension": "transaction_region",
+              "evidence": null,
+              "operator": "eq",
+              "value": "international"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "AU"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "150.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "1.5"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 1.5% for international transactions"
+            ],
+            "source_entry_ids": [
+              "f0219b2dc91ee111"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 1.5% for international transactions",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "a1d49e0a6cef3d05",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "AU",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "AU"
+            },
+            {
+              "dimension": "currency_conversion_required",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "200",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "2"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 2% if currency conversion is required"
+            ],
+            "source_entry_ids": [
+              "27efb6235aa3e4e0"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 2% if currency conversion is required",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "b921e6efc276b134",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "AU",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "AU"
+            },
+            {
+              "dimension": "dispute_state",
+              "evidence": null,
+              "operator": "eq",
+              "value": "lost"
+            },
+            {
+              "dimension": "transaction_type",
+              "evidence": null,
+              "operator": "eq",
+              "value": "dispute"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "20.00",
+              "basis_points": null,
+              "currency": "AUD",
+              "minor_amount": "2000",
+              "operator": null,
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero A$20.00 for disputed payments"
+            ],
+            "source_entry_ids": [
+              "c37545b298d3120e"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero A$20.00 for disputed payments",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "8b403ab13fedf5cf",
+          "unit": "per_dispute",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "AU",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
               "value": "afterpay"
             },
             {
@@ -8528,7 +8883,7 @@
         }
       ],
       "stripe_market_code": "au",
-      "unclassified_count": 14
+      "unclassified_count": 15
     },
     {
       "account_country": "BR",
@@ -9751,21 +10106,21 @@
       "coverage_summary": {
         "ambiguous_entries": 0,
         "blocking_fee_conflicts": 0,
-        "calculable_rules": 128,
+        "calculable_rules": 132,
         "conflicting_rule_identities": 12,
-        "custom_pricing": 8,
+        "custom_pricing": 9,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
         "included": 6,
         "informational": 9,
         "informational_conflicts": 12,
-        "non_calculable_rules": 6,
+        "non_calculable_rules": 7,
         "numeric_fee_candidates": 0,
-        "numeric_source_entries": 189,
+        "numeric_source_entries": 194,
         "reference_only": 0,
-        "referenced_numeric_entries": 189,
-        "source_entries": 210,
+        "referenced_numeric_entries": 194,
+        "source_entries": 216,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -13175,6 +13530,77 @@
           "product_id": "revolut_pay",
           "provider": "stripe",
           "rule_id": "d1e0f20c975dd8f6",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "DE",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "DE"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.35",
+              "basis_points": null,
+              "currency": "EUR",
+              "minor_amount": "35",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "200",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "2"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Vipps 2% + €0.35 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "ba53868abaa6759f"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Vipps 2% + €0.35 per successful transaction",
+          "payment_method": null,
+          "product_id": "unspecified",
+          "provider": "stripe",
+          "rule_id": "24102f7944102042",
           "unit": "per_transaction",
           "variant_id": "standard"
         },
@@ -17589,6 +18015,219 @@
               "dimension": "payment_method",
               "evidence": null,
               "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "DE"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.25",
+              "basis_points": null,
+              "currency": "EUR",
+              "minor_amount": "25",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "100",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "1"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero 1% + €0.25 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "e36651bd2c927945"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero 1% + €0.25 per successful transaction",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "179f5c8b82372aec",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "DE",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "DE"
+            },
+            {
+              "dimension": "currency_conversion_required",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "200",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "2"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 2% if currency conversion is required"
+            ],
+            "source_entry_ids": [
+              "27efb6235aa3e4e0"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 2% if currency conversion is required",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "41b8c682d144007b",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "DE",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "DE"
+            },
+            {
+              "dimension": "dispute_state",
+              "evidence": null,
+              "operator": "eq",
+              "value": "lost"
+            },
+            {
+              "dimension": "transaction_type",
+              "evidence": null,
+              "operator": "eq",
+              "value": "dispute"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "13.00",
+              "basis_points": null,
+              "currency": "EUR",
+              "minor_amount": "1300",
+              "operator": null,
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero €13.00 for disputed payments"
+            ],
+            "source_entry_ids": [
+              "f5db7e45c2be6963"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero €13.00 for disputed payments",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "69d68073b63d2812",
+          "unit": "per_dispute",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "DE",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
               "value": "klarna"
             },
             {
@@ -18713,7 +19352,7 @@
         }
       ],
       "stripe_market_code": "de",
-      "unclassified_count": 17
+      "unclassified_count": 18
     },
     {
       "account_country": "GB",
@@ -18721,7 +19360,7 @@
       "coverage_summary": {
         "ambiguous_entries": 0,
         "blocking_fee_conflicts": 0,
-        "calculable_rules": 130,
+        "calculable_rules": 135,
         "conflicting_rule_identities": 15,
         "custom_pricing": 7,
         "dropped_numeric_entries": 0,
@@ -18730,12 +19369,12 @@
         "included": 7,
         "informational": 8,
         "informational_conflicts": 15,
-        "non_calculable_rules": 8,
+        "non_calculable_rules": 9,
         "numeric_fee_candidates": 0,
-        "numeric_source_entries": 200,
+        "numeric_source_entries": 206,
         "reference_only": 0,
-        "referenced_numeric_entries": 200,
-        "source_entries": 222,
+        "referenced_numeric_entries": 206,
+        "source_entries": 228,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -21947,6 +22586,77 @@
           "product_id": "satispay",
           "provider": "stripe",
           "rule_id": "41af53be1bcedf26",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "GB",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "GB"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.30",
+              "basis_points": null,
+              "currency": "GBP",
+              "minor_amount": "30",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "290.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "2.9"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Vipps 2.9% + £0.30 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "523f05e9ec1cacfc"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Vipps 2.9% + £0.30 per successful transaction",
+          "payment_method": null,
+          "product_id": "unspecified",
+          "provider": "stripe",
+          "rule_id": "5c4266b5840f993a",
           "unit": "per_transaction",
           "variant_id": "standard"
         },
@@ -26118,6 +26828,290 @@
               "dimension": "payment_method",
               "evidence": null,
               "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "GB"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.20",
+              "basis_points": null,
+              "currency": "GBP",
+              "minor_amount": "20",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "100",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "1"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero 1% + £0.20 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "86e8e6785ba5ccd4"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero 1% + £0.20 per successful transaction",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "88f9e7c4b1509a8b",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "GB",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "cross_border",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            },
+            {
+              "dimension": "transaction_region",
+              "evidence": null,
+              "operator": "eq",
+              "value": "international"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "GB"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "150.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "1.5"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 1.5% for international transactions"
+            ],
+            "source_entry_ids": [
+              "f0219b2dc91ee111"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 1.5% for international transactions",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "0ef53673d6ed0780",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "GB",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "GB"
+            },
+            {
+              "dimension": "currency_conversion_required",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "200",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "2"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 2% if currency conversion is required"
+            ],
+            "source_entry_ids": [
+              "27efb6235aa3e4e0"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 2% if currency conversion is required",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "6464845e5000e275",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "GB",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "GB"
+            },
+            {
+              "dimension": "dispute_state",
+              "evidence": null,
+              "operator": "eq",
+              "value": "lost"
+            },
+            {
+              "dimension": "transaction_type",
+              "evidence": null,
+              "operator": "eq",
+              "value": "dispute"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "15.00",
+              "basis_points": null,
+              "currency": "GBP",
+              "minor_amount": "1500",
+              "operator": null,
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero £15.00 for disputed payments"
+            ],
+            "source_entry_ids": [
+              "cd2a9d422049edcc"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero £15.00 for disputed payments",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "4060ebe406de3877",
+          "unit": "per_dispute",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "GB",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
               "value": "clearpay"
             },
             {
@@ -28849,7 +29843,7 @@
       "coverage_summary": {
         "ambiguous_entries": 0,
         "blocking_fee_conflicts": 0,
-        "calculable_rules": 82,
+        "calculable_rules": 87,
         "conflicting_rule_identities": 21,
         "custom_pricing": 3,
         "dropped_numeric_entries": 0,
@@ -28858,12 +29852,12 @@
         "included": 6,
         "informational": 10,
         "informational_conflicts": 21,
-        "non_calculable_rules": 4,
+        "non_calculable_rules": 5,
         "numeric_fee_candidates": 0,
-        "numeric_source_entries": 142,
+        "numeric_source_entries": 148,
         "reference_only": 0,
-        "referenced_numeric_entries": 142,
-        "source_entries": 154,
+        "referenced_numeric_entries": 148,
+        "source_entries": 160,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -30722,6 +31716,77 @@
           "product_id": "satispay",
           "provider": "stripe",
           "rule_id": "0f1cff48a361f9e9",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "JP",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "JP"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "15",
+              "basis_points": null,
+              "currency": "JPY",
+              "minor_amount": "15",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "400",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "4"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Vipps 4% + ¥15 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "535ef25a05f480a3"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Vipps 4% + ¥15 per successful transaction",
+          "payment_method": null,
+          "product_id": "unspecified",
+          "provider": "stripe",
+          "rule_id": "05b98ac029cf2a59",
           "unit": "per_transaction",
           "variant_id": "standard"
         },
@@ -34122,6 +35187,290 @@
               "dimension": "payment_method",
               "evidence": null,
               "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "JP"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "35",
+              "basis_points": null,
+              "currency": "JPY",
+              "minor_amount": "35",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "100",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "1"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero 1% + ¥35 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "d925ffd4e96c336b"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero 1% + ¥35 per successful transaction",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "8273ba01b2a1fac4",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "JP",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "cross_border",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            },
+            {
+              "dimension": "transaction_region",
+              "evidence": null,
+              "operator": "eq",
+              "value": "international"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "JP"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "150.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "1.5"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 1.5% for international transactions"
+            ],
+            "source_entry_ids": [
+              "f0219b2dc91ee111"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 1.5% for international transactions",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "fd091860f4bafdcc",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "JP",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "JP"
+            },
+            {
+              "dimension": "currency_conversion_required",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "200",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "2"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 2% if currency conversion is required"
+            ],
+            "source_entry_ids": [
+              "27efb6235aa3e4e0"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 2% if currency conversion is required",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "a371d66b96a5e2dc",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "JP",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "JP"
+            },
+            {
+              "dimension": "dispute_state",
+              "evidence": null,
+              "operator": "eq",
+              "value": "lost"
+            },
+            {
+              "dimension": "transaction_type",
+              "evidence": null,
+              "operator": "eq",
+              "value": "dispute"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "2500",
+              "basis_points": null,
+              "currency": "JPY",
+              "minor_amount": "2500",
+              "operator": null,
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero ¥2,500 for disputed payments"
+            ],
+            "source_entry_ids": [
+              "b2461af5b09afea4"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero ¥2,500 for disputed payments",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "735699586b778e83",
+          "unit": "per_dispute",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "JP",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
               "value": "scalapay"
             },
             {
@@ -34408,21 +35757,21 @@
       "coverage_summary": {
         "ambiguous_entries": 0,
         "blocking_fee_conflicts": 0,
-        "calculable_rules": 149,
+        "calculable_rules": 154,
         "conflicting_rule_identities": 18,
-        "custom_pricing": 9,
+        "custom_pricing": 10,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
         "included": 8,
         "informational": 8,
         "informational_conflicts": 18,
-        "non_calculable_rules": 8,
+        "non_calculable_rules": 9,
         "numeric_fee_candidates": 0,
-        "numeric_source_entries": 230,
+        "numeric_source_entries": 236,
         "reference_only": 0,
-        "referenced_numeric_entries": 230,
-        "source_entries": 250,
+        "referenced_numeric_entries": 236,
+        "source_entries": 257,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -38875,6 +40224,77 @@
           "classification_status": "calculable_rule",
           "conditions": [
             {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "US"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.40",
+              "basis_points": null,
+              "currency": "USD",
+              "minor_amount": "40",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "490.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "4.9"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Vipps 4.9% + $0.40 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "b65282c4ea0f7305"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Vipps 4.9% + $0.40 per successful transaction",
+          "payment_method": null,
+          "product_id": "unspecified",
+          "provider": "stripe",
+          "rule_id": "bb709b6b5c496030",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "US",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
               "dimension": "payment_method",
               "evidence": null,
               "operator": "eq",
@@ -43015,6 +44435,290 @@
               "dimension": "payment_method",
               "evidence": null,
               "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "US"
+            },
+            {
+              "dimension": "success",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "0.30",
+              "basis_points": null,
+              "currency": "USD",
+              "minor_amount": "30",
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            },
+            {
+              "amount": null,
+              "basis_points": "100",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage",
+              "value": "1"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero 1% + $0.30 per successful transaction"
+            ],
+            "source_entry_ids": [
+              "818dc5af059ce701"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero 1% + $0.30 per successful transaction",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "642706659d7231e3",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "US",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "cross_border",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            },
+            {
+              "dimension": "transaction_region",
+              "evidence": null,
+              "operator": "eq",
+              "value": "international"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "US"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "150.0",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "1.5"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 1.5% for international transactions"
+            ],
+            "source_entry_ids": [
+              "f0219b2dc91ee111"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 1.5% for international transactions",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "21f24e18899a24b5",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "US",
+          "behavior": "additive",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "US"
+            },
+            {
+              "dimension": "currency_conversion_required",
+              "evidence": null,
+              "operator": "eq",
+              "value": true
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": null,
+              "basis_points": "100",
+              "currency": null,
+              "minor_amount": null,
+              "operator": "+",
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "percentage_surcharge",
+              "value": "1"
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero + 1% if currency conversion is required"
+            ],
+            "source_entry_ids": [
+              "4a22d2829e8472e5"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero + 1% if currency conversion is required",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "b2a48dffb0b36b2b",
+          "unit": "per_transaction",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "US",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
+              "value": "wero"
+            },
+            {
+              "dimension": "channel",
+              "evidence": null,
+              "operator": "eq",
+              "value": "online"
+            },
+            {
+              "dimension": "account_country",
+              "evidence": null,
+              "operator": "eq",
+              "value": "US"
+            },
+            {
+              "dimension": "dispute_state",
+              "evidence": null,
+              "operator": "eq",
+              "value": "lost"
+            },
+            {
+              "dimension": "transaction_type",
+              "evidence": null,
+              "operator": "eq",
+              "value": "dispute"
+            }
+          ],
+          "confidence": 0.85,
+          "exactness": "exact",
+          "fee_components": [
+            {
+              "amount": "15.00",
+              "basis_points": null,
+              "currency": "USD",
+              "minor_amount": "1500",
+              "operator": null,
+              "schedule_id": null,
+              "source_entry_id": null,
+              "source_text": null,
+              "type": "fixed_amount",
+              "value": null
+            }
+          ],
+          "fee_evidence": {
+            "confidence": 0.85,
+            "phrases": [
+              "Wero $15.00 for disputed payments"
+            ],
+            "source_entry_ids": [
+              "5f0bd3ccfeda9af9"
+            ],
+            "type": "explicit_fee_phrase"
+          },
+          "label": "Wero $15.00 for disputed payments",
+          "payment_method": "wero",
+          "product_id": "wero",
+          "provider": "stripe",
+          "rule_id": "811e82fa7b50a76b",
+          "unit": "per_dispute",
+          "variant_id": "standard"
+        },
+        {
+          "account_country": "US",
+          "behavior": "conditional",
+          "channel": "online",
+          "classification_status": "calculable_rule",
+          "conditions": [
+            {
+              "dimension": "payment_method",
+              "evidence": null,
+              "operator": "eq",
               "value": "affirm"
             },
             {
@@ -44789,7 +46493,7 @@
         }
       ],
       "stripe_market_code": "us",
-      "unclassified_count": 17
+      "unclassified_count": 18
     }
   ],
   "schema_version": 1

@@ -1308,6 +1308,47 @@
       ]
     },
     {
+      "display_name": "Wero",
+      "family": "bank_redirect",
+      "fee_rule_refs": [
+        "0ef53673d6ed0780",
+        "179f5c8b82372aec",
+        "21f24e18899a24b5",
+        "4060ebe406de3877",
+        "41b8c682d144007b",
+        "642706659d7231e3",
+        "6464845e5000e275",
+        "69d68073b63d2812",
+        "735699586b778e83",
+        "811e82fa7b50a76b",
+        "8273ba01b2a1fac4",
+        "88f9e7c4b1509a8b",
+        "8b403ab13fedf5cf",
+        "a1d49e0a6cef3d05",
+        "a371d66b96a5e2dc",
+        "b2a48dffb0b36b2b",
+        "b921e6efc276b134",
+        "c1d11d9c5c626eba",
+        "fd091860f4bafdcc"
+      ],
+      "localized_names": [],
+      "method_id": "wero",
+      "source_refs": [
+        "https://stripe.com/au/pricing/local-payment-methods",
+        "https://stripe.com/en-de/pricing/local-payment-methods",
+        "https://stripe.com/en-jp/pricing/local-payment-methods",
+        "https://stripe.com/gb/pricing/local-payment-methods",
+        "https://stripe.com/pricing/local-payment-methods"
+      ],
+      "supported_account_countries": [
+        "AU",
+        "DE",
+        "GB",
+        "JP",
+        "US"
+      ]
+    },
+    {
       "display_name": "Zip",
       "family": "other",
       "fee_rule_refs": [
