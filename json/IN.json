@@ -5,7 +5,7 @@
     "blocking_fee_conflicts": 0,
     "calculable_rules": 13,
     "conflicting_rule_identities": 0,
-    "custom_pricing": 2,
+    "custom_pricing": 3,
     "dropped_numeric_entries": 0,
     "free": 0,
     "ignored_non_fee": 2,
@@ -17,7 +17,7 @@
     "numeric_source_entries": 20,
     "reference_only": 0,
     "referenced_numeric_entries": 20,
-    "source_entries": 33,
+    "source_entries": 34,
     "unclassified_fee_candidates": 0,
     "unsupported_fee_shapes": 0
   },
@@ -3189,6 +3189,50 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
+      "entry_id": "28e954b8042527fd",
+      "fee_category": "Custom pricing",
+      "footnotes": [],
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/in/contact/sales"
+        }
+      ],
+      "payment_method": null,
+      "payment_method_family": null,
+      "product": "Custom pricing",
+      "product_category": "pricing",
+      "qualifiers": [],
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_evidence": "",
+      "source_order": 15,
+      "source_text": "Custom pricing",
+      "source_url": "https://stripe.com/in/pricing",
+      "tokens": [
+        {
+          "amount": null,
+          "basis_points": null,
+          "currency": null,
+          "exactness": "custom",
+          "is_minor_currency": false,
+          "kind": "qualifier",
+          "note": null,
+          "operator": null,
+          "percentage": null,
+          "raw": "Custom pricing",
+          "token_id": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "channel": null,
+      "classification_evidence": [],
+      "classification_status": "unclassified",
+      "confidence": 0.0,
+      "context": {},
       "entry_id": "4cc9c024e54dba70",
       "fee_category": "2% for cards issued in India",
       "footnotes": [],
@@ -3212,7 +3256,7 @@
         "2% for cards issued in India"
       ],
       "source_evidence": "",
-      "source_order": 15,
+      "source_order": 16,
       "source_text": "2% for cards issued in India",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3261,7 +3305,7 @@
         "3% for cards issued outside India"
       ],
       "source_evidence": "",
-      "source_order": 16,
+      "source_order": 17,
       "source_text": "3% for cards issued outside India",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3314,7 +3358,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 17,
+      "source_order": 18,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3367,7 +3411,7 @@
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
       "source_evidence": "",
-      "source_order": 18,
+      "source_order": 19,
       "source_text": "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3412,7 +3456,7 @@
         "Included For accounts with all payment methods on standard pricing"
       ],
       "source_evidence": "",
-      "source_order": 19,
+      "source_order": 20,
       "source_text": "Included For accounts with all payment methods on standard pricing",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3461,7 +3505,7 @@
         "2% for cards issued in India"
       ],
       "source_evidence": "",
-      "source_order": 20,
+      "source_order": 21,
       "source_text": "2% for cards issued in India",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3510,7 +3554,7 @@
         "3% for cards issued outside India"
       ],
       "source_evidence": "",
-      "source_order": 21,
+      "source_order": 22,
       "source_text": "3% for cards issued outside India",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3559,7 +3603,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 22,
+      "source_order": 23,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3604,7 +3648,7 @@
         "Included For accounts with all payment methods on standard pricing"
       ],
       "source_evidence": "",
-      "source_order": 23,
+      "source_order": 24,
       "source_text": "Included For accounts with all payment methods on standard pricing",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3653,7 +3697,7 @@
         "Included with Stripe Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
       "source_evidence": "",
-      "source_order": 24,
+      "source_order": 25,
       "source_text": "Included with Stripe Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction.",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3702,7 +3746,7 @@
         "0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 26,
       "source_text": "0.7% of subscription volume",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3751,7 +3795,7 @@
         "US$0.04 per 1K ingest events"
       ],
       "source_evidence": "",
-      "source_order": 26,
+      "source_order": 27,
       "source_text": "US$0.04 per 1K ingest events",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": []
@@ -3785,7 +3829,7 @@
         "0.8% of billing volume"
       ],
       "source_evidence": "",
-      "source_order": 27,
+      "source_order": 28,
       "source_text": "0.8% of billing volume",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3834,7 +3878,7 @@
         "0.4% per paid invoice"
       ],
       "source_evidence": "",
-      "source_order": 28,
+      "source_order": 29,
       "source_text": "0.4% per paid invoice",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3883,7 +3927,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 30,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3932,7 +3976,7 @@
         "Included with Privy 50K signatures per month US$1 million transaction volume per month 500 monthly active users"
       ],
       "source_evidence": "",
-      "source_order": 30,
+      "source_order": 31,
       "source_text": "Included with Privy 50K signatures per month US$1 million transaction volume per month 500 monthly active users",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -3977,7 +4021,7 @@
         "US$500.00 one-time setup cost"
       ],
       "source_evidence": "",
-      "source_order": 31,
+      "source_order": 32,
       "source_text": "US$500.00 one-time setup cost",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": []
@@ -4011,7 +4055,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 33,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -4056,6 +4100,38 @@
   "sections": [
     {
       "body": "",
+      "heading": "Standard pricing",
+      "level": 2,
+      "links": [
+        {
+          "text": "Get started",
+          "uri": "https://dashboard.stripe.com/register"
+        }
+      ],
+      "section_id": "82420f8ecdfdce27",
+      "section_path": [
+        "Standard pricing"
+      ],
+      "source_order": 0
+    },
+    {
+      "body": "",
+      "heading": "Custom pricing",
+      "level": 2,
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/in/contact/sales"
+        }
+      ],
+      "section_id": "aa593a4d28612131",
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_order": 1
+    },
+    {
+      "body": "",
       "heading": "Payments",
       "level": 2,
       "links": [
@@ -4072,7 +4148,7 @@
       "section_path": [
         "Payments"
       ],
-      "source_order": 0
+      "source_order": 2
     },
     {
       "body": "",
@@ -4093,7 +4169,7 @@
         "Payments",
         "2% for cards issued in India"
       ],
-      "source_order": 1
+      "source_order": 3
     },
     {
       "body": "",
@@ -4114,7 +4190,7 @@
         "Payments",
         "3% for cards issued outside India"
       ],
-      "source_order": 2
+      "source_order": 4
     },
     {
       "body": "",
@@ -4138,7 +4214,7 @@
       "section_path": [
         "Billing"
       ],
-      "source_order": 3
+      "source_order": 5
     },
     {
       "body": "",
@@ -4163,7 +4239,7 @@
         "Billing",
         "Subscriptions 0.7% of subscription volume"
       ],
-      "source_order": 4
+      "source_order": 6
     },
     {
       "body": "",
@@ -4188,7 +4264,7 @@
         "Billing",
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
-      "source_order": 5
+      "source_order": 7
     },
     {
       "body": "",
@@ -4208,7 +4284,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 6
+      "source_order": 8
     },
     {
       "body": "",
@@ -4224,7 +4300,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 7
+      "source_order": 9
     },
     {
       "body": "",
@@ -4241,7 +4317,7 @@
         "Radar",
         "Included For accounts with all payment methods on standard pricing"
       ],
-      "source_order": 8
+      "source_order": 10
     },
     {
       "body": "",
@@ -4261,7 +4337,7 @@
       "section_path": [
         "Cards and wallets"
       ],
-      "source_order": 9
+      "source_order": 11
     },
     {
       "body": "",
@@ -4282,7 +4358,7 @@
         "Cards and wallets",
         "2% for cards issued in India"
       ],
-      "source_order": 10
+      "source_order": 12
     },
     {
       "body": "",
@@ -4303,7 +4379,7 @@
         "Cards and wallets",
         "3% for cards issued outside India"
       ],
-      "source_order": 11
+      "source_order": 13
     },
     {
       "body": "",
@@ -4323,7 +4399,7 @@
       "section_path": [
         "Authorization Boost"
       ],
-      "source_order": 12
+      "source_order": 14
     },
     {
       "body": "",
@@ -4344,7 +4420,7 @@
         "Authorization Boost",
         "Included with Payments"
       ],
-      "source_order": 13
+      "source_order": 15
     },
     {
       "body": "",
@@ -4360,7 +4436,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 14
+      "source_order": 16
     },
     {
       "body": "",
@@ -4377,7 +4453,7 @@
         "Radar",
         "Included For accounts with all payment methods on standard pricing"
       ],
-      "source_order": 15
+      "source_order": 17
     },
     {
       "body": "",
@@ -4397,7 +4473,7 @@
       "section_path": [
         "Managed Risk"
       ],
-      "source_order": 16
+      "source_order": 18
     },
     {
       "body": "",
@@ -4418,7 +4494,7 @@
         "Managed Risk",
         "Included with Stripe Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
-      "source_order": 17
+      "source_order": 19
     },
     {
       "body": "",
@@ -4438,7 +4514,7 @@
       "section_path": [
         "Subscriptions"
       ],
-      "source_order": 18
+      "source_order": 20
     },
     {
       "body": "",
@@ -4459,7 +4535,7 @@
         "Subscriptions",
         "0.7% of subscription volume"
       ],
-      "source_order": 19
+      "source_order": 21
     },
     {
       "body": "",
@@ -4479,7 +4555,7 @@
       "section_path": [
         "Metronome"
       ],
-      "source_order": 20
+      "source_order": 22
     },
     {
       "body": "",
@@ -4500,7 +4576,7 @@
         "Metronome",
         "US$0.04 per 1K ingest events"
       ],
-      "source_order": 21
+      "source_order": 23
     },
     {
       "body": "",
@@ -4521,7 +4597,7 @@
         "Metronome",
         "0.8% of billing volume"
       ],
-      "source_order": 22
+      "source_order": 24
     },
     {
       "body": "",
@@ -4541,7 +4617,7 @@
       "section_path": [
         "Invoicing"
       ],
-      "source_order": 23
+      "source_order": 25
     },
     {
       "body": "",
@@ -4562,7 +4638,7 @@
         "Invoicing",
         "0.4% per paid invoice"
       ],
-      "source_order": 24
+      "source_order": 26
     },
     {
       "body": "",
@@ -4582,7 +4658,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 25
+      "source_order": 27
     },
     {
       "body": "",
@@ -4602,7 +4678,7 @@
       "section_path": [
         "Stablecoin cards"
       ],
-      "source_order": 26
+      "source_order": 28
     },
     {
       "body": "",
@@ -4623,7 +4699,7 @@
         "Stablecoin cards",
         "Custom pricing"
       ],
-      "source_order": 27
+      "source_order": 29
     },
     {
       "body": "",
@@ -4643,7 +4719,7 @@
       "section_path": [
         "Embedded wallets by Privy"
       ],
-      "source_order": 28
+      "source_order": 30
     },
     {
       "body": "",
@@ -4664,7 +4740,7 @@
         "Embedded wallets by Privy",
         "Included with Privy 50K signatures per month US$1 million transaction volume per month 500 monthly active users"
       ],
-      "source_order": 29
+      "source_order": 31
     },
     {
       "body": "",
@@ -4680,7 +4756,7 @@
       "section_path": [
         "Atlas"
       ],
-      "source_order": 30
+      "source_order": 32
     },
     {
       "body": "",
@@ -4697,7 +4773,7 @@
         "Atlas",
         "US$500.00 one-time setup cost"
       ],
-      "source_order": 31
+      "source_order": 33
     },
     {
       "body": "",
@@ -4717,7 +4793,7 @@
       "section_path": [
         "Workflows"
       ],
-      "source_order": 32
+      "source_order": 34
     },
     {
       "body": "",
@@ -4738,7 +4814,7 @@
         "Workflows",
         "Included up to 10,000 steps per month"
       ],
-      "source_order": 33
+      "source_order": 35
     },
     {
       "body": "",
@@ -4759,7 +4835,7 @@
         "Workflows",
         "₹1.64 per additional step"
       ],
-      "source_order": 34
+      "source_order": 36
     },
     {
       "body": "",
@@ -5384,13 +5460,13 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "f1f2195b0eb3a0ec70e01537302b868ae41ee4a50a1d3f4b1b5c6fd66bcd7840",
+      "content_sha256": "2e11db3f7d12f0f5227f13a754faa88b1bd8b95ab8f12e6bdb1ae197ae77703b",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
       "effective_url": "https://stripe.com/in/pricing",
       "etag": null,
-      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Get started for custom pricing Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion and increases acceptance rates. 2% for cards issued in India 3% for cards issued outside India See pricing details Billing Monetise faster with any pricing model. Power subscriptions, launch usage-based pricing 1 and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance and monetise payments. Stripe handles pricing for your users No fees See pricing details Radar Block transaction fraud, account fraud and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Included For accounts with all payment methods on standard pricing More ways to get started Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimise payments globally Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion and increases acceptance rates. 2% for cards issued in India 3% for cards issued outside India Pricing details Authorization Boost Increase acceptance rates by 3.8% on average and reduce costs by up to 3.3% with AI-powered optimisations trained on billions of transactions. Included with Payments Pricing details Safeguard y",
+      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Standard pricing Get started quickly with simple and transparent pay-as-you-go pricing or subscription plans. Get started No setup fees No hidden fees Per-product pricing Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion and increases acceptance rates. 2% for cards issued in India 3% for cards issued outside India See pricing details Billing Monetise faster with any pricing model. Power subscriptions, launch usage-based pricing 1 and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance and monetise payments. Stripe handles pricing for your users No fees See pricing details Radar Block transaction fraud, account fraud and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Included For accounts with all payment methods on standard pricing More ways to get started Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimise payments globally Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion and increases acceptance rates",
       "last_modified": null,
       "page_id": null,
       "page_title": "Stripe Pricing & Fees | Simple, Transparent Pricing",
@@ -5400,7 +5476,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/payments/pricing",
-      "content_sha256": "00309ff9aedffbde0998f51f6fe6ed25a7d9b38fa694c166261b12ce24503f82",
+      "content_sha256": "14e70ad164f9e54bce3ab831cfa1bb303dab48d8e27a432523df9fc84c322bec",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -5416,7 +5492,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "58583d49426b0b4c5676e1bbfd00187f81296ff566883a1855d2358b335c284d",
+      "content_sha256": "9d180c45004999b95a385893edabcc4c3a7bc969ecdd9f4daf2a5de635801955",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -5468,7 +5544,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 17,
+      "source_order": 18,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -5519,7 +5595,7 @@
         "0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 26,
       "source_text": "0.7% of subscription volume",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -5593,6 +5669,52 @@
       "classification_status": "custom_pricing",
       "confidence": 0.0,
       "context": {},
+      "entry_id": "28e954b8042527fd",
+      "fee_category": "Custom pricing",
+      "footnotes": [],
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/in/contact/sales"
+        }
+      ],
+      "payment_method": null,
+      "payment_method_family": null,
+      "product": "Custom pricing",
+      "product_category": "pricing",
+      "qualifiers": [],
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_evidence": "",
+      "source_order": 15,
+      "source_text": "Custom pricing",
+      "source_url": "https://stripe.com/in/pricing",
+      "tokens": [
+        {
+          "amount": null,
+          "basis_points": null,
+          "currency": null,
+          "exactness": "custom",
+          "is_minor_currency": false,
+          "kind": "qualifier",
+          "note": null,
+          "operator": null,
+          "percentage": null,
+          "raw": "Custom pricing",
+          "token_id": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "channel": null,
+      "classification_evidence": [
+        "no clear calculable fee or unsupported shape"
+      ],
+      "classification_status": "custom_pricing",
+      "confidence": 0.0,
+      "context": {},
       "entry_id": "cb9452d7e2b4f086",
       "fee_category": "Custom pricing",
       "footnotes": [],
@@ -5616,7 +5738,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 30,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
@@ -5667,7 +5789,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 33,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/in/pricing",
       "tokens": [
