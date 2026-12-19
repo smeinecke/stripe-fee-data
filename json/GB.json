@@ -2395,12 +2395,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "ecf21dd841e421a2"
+        "b9a291db47b7eafb"
       ],
       "currency_conversion_required": true,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "ecf21dd841e421a2",
+      "entry_id": "b9a291db47b7eafb",
       "exactness": "from",
       "fee_components": [
         {
@@ -2410,8 +2410,8 @@
           "minor_amount": null,
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "ecf21dd841e421a2",
-          "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+          "source_entry_id": "b9a291db47b7eafb",
+          "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
           "type": "percentage",
           "value": "2"
         }
@@ -2419,17 +2419,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+          "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
         ],
         "source_entry_ids": [
-          "ecf21dd841e421a2"
+          "b9a291db47b7eafb"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": null,
       "fixed_amount_minor": null,
       "fixed_currency": null,
-      "label": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "label": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "adaptive_pricing",
@@ -2444,13 +2444,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "ecf21dd841e421a2",
-          "text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+          "entry_id": "b9a291db47b7eafb",
+          "text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
         }
       ],
-      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "source_texts": [
-        "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+        "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_url": "https://stripe.com/gb/payments/pricing",
       "transaction_amount_max": null,
@@ -3586,12 +3586,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "46559083b7abadde"
+        "5387b302ff270fba"
       ],
       "currency_conversion_required": null,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "46559083b7abadde",
+      "entry_id": "5387b302ff270fba",
       "exactness": "exact",
       "fee_components": [
         {
@@ -3601,8 +3601,8 @@
           "minor_amount": "2000",
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "46559083b7abadde",
-          "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes.",
+          "source_entry_id": "5387b302ff270fba",
+          "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
           "type": "fixed_amount",
           "value": null
         }
@@ -3610,17 +3610,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes."
+          "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes."
         ],
         "source_entry_ids": [
-          "46559083b7abadde"
+          "5387b302ff270fba"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": "20.00",
       "fixed_amount_minor": "2000",
       "fixed_currency": "GBP",
-      "label": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes.",
+      "label": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "disputes",
@@ -3635,13 +3635,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "46559083b7abadde",
-          "text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes."
+          "entry_id": "5387b302ff270fba",
+          "text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes."
         }
       ],
-      "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes.",
+      "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
       "source_texts": [
-        "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes."
+        "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes."
       ],
       "source_url": "https://stripe.com/gb/payments/pricing",
       "transaction_amount_max": null,
@@ -23158,8 +23158,8 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "ecf21dd841e421a2",
-      "fee_category": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "entry_id": "b9a291db47b7eafb",
+      "fee_category": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "footnotes": [],
       "links": [
         {
@@ -23174,11 +23174,11 @@
       "qualifiers": [],
       "section_path": [
         "Adaptive Pricing",
-        "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+        "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_evidence": "",
       "source_order": 77,
-      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
         {
@@ -23909,8 +23909,8 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "46559083b7abadde",
-      "fee_category": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes.",
+      "entry_id": "5387b302ff270fba",
+      "fee_category": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
       "footnotes": [],
       "links": [
         {
@@ -23925,11 +23925,11 @@
       "qualifiers": [],
       "section_path": [
         "Disputes",
-        "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes."
+        "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes."
       ],
       "source_evidence": "",
       "source_order": 93,
-      "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes.",
+      "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
         {
@@ -33404,7 +33404,7 @@
     },
     {
       "body": "",
-      "heading": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "heading": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "level": 3,
       "links": [
         {
@@ -33412,10 +33412,10 @@
           "uri": "https://docs.stripe.com/payments/currencies/localize-prices/adaptive-pricing?payment-ui=stripe-hosted#pricing"
         }
       ],
-      "section_id": "2eec62b8a69d1ea5",
+      "section_id": "b48c7a36e4ee15d4",
       "section_path": [
         "Adaptive Pricing",
-        "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+        "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_order": 29
     },
@@ -33842,7 +33842,7 @@
     },
     {
       "body": "",
-      "heading": "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes.",
+      "heading": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
       "level": 3,
       "links": [
         {
@@ -33850,10 +33850,10 @@
           "uri": "https://docs.stripe.com/disputes"
         }
       ],
-      "section_id": "f252808637fd58ec",
+      "section_id": "b056a9b61d5eaccc",
       "section_path": [
         "Disputes",
-        "Dispute countered fee £20.00 for each dispute you respond to manually You get this fee back for won disputes."
+        "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes."
       ],
       "source_order": 55
     },
@@ -36490,7 +36490,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/gb/pricing",
-      "content_sha256": "0ac3bd91670e9e512901d31f7dd3d1a5c60a3bd4a1599c987a0c3381a945020c",
+      "content_sha256": "5f3d078ac5e89c7bdb108db65b99b9137fd324bbf4a8e9fd39d6abf9e6971c0d",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -36506,7 +36506,7 @@
     },
     {
       "canonical_url": "https://stripe.com/gb/payments/pricing",
-      "content_sha256": "53baecf9b98eb1d45390303ed3850e9c1e2217cc072fd2fb3672230e75676e63",
+      "content_sha256": "381aa2171d9b4589196b722e27671bc6d3a994b3d46da53c01f1f1417fea8533",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -36522,7 +36522,7 @@
     },
     {
       "canonical_url": "https://stripe.com/gb/pricing/local-payment-methods",
-      "content_sha256": "8de8de0af0f254dc6d72e68af6a03b5ec37128577a7127dab272108ff4c2943d",
+      "content_sha256": "9460bfb73189b38c91cc2a487a23a7530b6f717c0652b3661681688b1c8f3705",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",

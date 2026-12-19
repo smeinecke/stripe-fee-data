@@ -1834,12 +1834,12 @@
       ],
       "confidence": 0.85,
       "contributing_entry_ids": [
-        "ecf21dd841e421a2"
+        "b9a291db47b7eafb"
       ],
       "currency_conversion_required": true,
       "customer_country": null,
       "dispute_state": null,
-      "entry_id": "ecf21dd841e421a2",
+      "entry_id": "b9a291db47b7eafb",
       "exactness": "from",
       "fee_components": [
         {
@@ -1849,8 +1849,8 @@
           "minor_amount": null,
           "operator": null,
           "schedule_id": null,
-          "source_entry_id": "ecf21dd841e421a2",
-          "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+          "source_entry_id": "b9a291db47b7eafb",
+          "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
           "type": "percentage",
           "value": "2"
         }
@@ -1858,17 +1858,17 @@
       "fee_evidence": {
         "confidence": 0.85,
         "phrases": [
-          "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+          "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
         ],
         "source_entry_ids": [
-          "ecf21dd841e421a2"
+          "b9a291db47b7eafb"
         ],
         "type": "explicit_fee_phrase"
       },
       "fixed_amount": null,
       "fixed_amount_minor": null,
       "fixed_currency": null,
-      "label": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "label": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "maximum_amount": null,
       "minimum_amount": null,
       "name": "adaptive_pricing",
@@ -1883,13 +1883,13 @@
       "settlement_currency": null,
       "source_fragments": [
         {
-          "entry_id": "ecf21dd841e421a2",
-          "text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+          "entry_id": "b9a291db47b7eafb",
+          "text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
         }
       ],
-      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "source_texts": [
-        "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+        "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "transaction_amount_max": null,
@@ -16092,8 +16092,8 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
-      "entry_id": "ecf21dd841e421a2",
-      "fee_category": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "entry_id": "b9a291db47b7eafb",
+      "fee_category": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "footnotes": [],
       "links": [
         {
@@ -16108,11 +16108,11 @@
       "qualifiers": [],
       "section_path": [
         "Adaptive Pricing",
-        "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+        "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_evidence": "",
       "source_order": 55,
-      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "source_url": "https://stripe.com/en-jp/payments/pricing",
       "tokens": [
         {
@@ -23128,7 +23128,7 @@
     },
     {
       "body": "",
-      "heading": "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%",
+      "heading": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "level": 3,
       "links": [
         {
@@ -23136,10 +23136,10 @@
           "uri": "https://docs.stripe.com/payments/currencies/localize-prices/adaptive-pricing?payment-ui=stripe-hosted#pricing"
         }
       ],
-      "section_id": "2eec62b8a69d1ea5",
+      "section_id": "b48c7a36e4ee15d4",
       "section_path": [
         "Adaptive Pricing",
-        "Your customers are presented with an exchange rate that includes a currency conversion fee starting at 2%"
+        "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_order": 23
     },
@@ -25201,7 +25201,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/en-jp/pricing",
-      "content_sha256": "27c480feafb88a47046e2f8523464166c1bee7ab990ce58c101fb8dc6256143c",
+      "content_sha256": "938f4d2a90e1b8c74a055c99613a9cc7770411c8e8bd3a9d453f5a9b3f707224",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
@@ -25217,7 +25217,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-jp/payments/pricing",
-      "content_sha256": "3ccdb740e9b5e9129d196e129f6d62231bf3e8df4d7a126ad13defd1ffaa2bae",
+      "content_sha256": "28c7e6ab8338a35a0b52ac8a3adb2384e546eba78c767b74a7344768084dedc5",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
@@ -25233,7 +25233,7 @@
     },
     {
       "canonical_url": "https://stripe.com/en-jp/pricing/local-payment-methods",
-      "content_sha256": "acd7db78897f2ed549ae0854d63641dd55af340d3cffffdf5f2fde370713cee2",
+      "content_sha256": "4e5e25b38d0b02e22ed4f5b5df56c0770bef83a4511a4815c85a3f250475d4e0",
       "detected_currency": "JPY",
       "detected_locale": "en-jp",
       "detected_market": "JP",
