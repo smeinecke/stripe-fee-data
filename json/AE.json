@@ -5,7 +5,7 @@
     "blocking_fee_conflicts": 0,
     "calculable_rules": 22,
     "conflicting_rule_identities": 2,
-    "custom_pricing": 2,
+    "custom_pricing": 3,
     "dropped_numeric_entries": 0,
     "free": 0,
     "ignored_non_fee": 2,
@@ -17,7 +17,7 @@
     "numeric_source_entries": 48,
     "reference_only": 0,
     "referenced_numeric_entries": 48,
-    "source_entries": 59,
+    "source_entries": 60,
     "unclassified_fee_candidates": 0,
     "unsupported_fee_shapes": 0
   },
@@ -4868,6 +4868,50 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
+      "entry_id": "28e954b8042527fd",
+      "fee_category": "Custom pricing",
+      "footnotes": [],
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/ae/contact/sales"
+        }
+      ],
+      "payment_method": null,
+      "payment_method_family": null,
+      "product": "Custom pricing",
+      "product_category": "pricing",
+      "qualifiers": [],
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_evidence": "",
+      "source_order": 24,
+      "source_text": "Custom pricing",
+      "source_url": "https://stripe.com/ae/pricing",
+      "tokens": [
+        {
+          "amount": null,
+          "basis_points": null,
+          "currency": null,
+          "exactness": "custom",
+          "is_minor_currency": false,
+          "kind": "qualifier",
+          "note": null,
+          "operator": null,
+          "percentage": null,
+          "raw": "Custom pricing",
+          "token_id": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "channel": null,
+      "classification_evidence": [],
+      "classification_status": "unclassified",
+      "confidence": 0.0,
+      "context": {},
       "entry_id": "03e3fc12552a7b8b",
       "fee_category": "2.9% + AED 1.00 per successful transaction for domestic cards",
       "footnotes": [],
@@ -4891,7 +4935,7 @@
         "2.9% + AED 1.00 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 24,
+      "source_order": 25,
       "source_text": "2.9% + AED 1.00 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -4958,7 +5002,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 26,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5011,7 +5055,7 @@
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
       "source_evidence": "",
-      "source_order": 26,
+      "source_order": 27,
       "source_text": "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5060,7 +5104,7 @@
         "You handle pricing for your users AED 7.50 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 27,
+      "source_order": 28,
       "source_text": "You handle pricing for your users AED 7.50 per monthly active account",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5109,7 +5153,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 28,
+      "source_order": 29,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5158,7 +5202,7 @@
         "+ AED 5.50 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 30,
       "source_text": "+ AED 5.50 per payout sent",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5207,7 +5251,7 @@
         "Pay as you go Starting at AED 0.20 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 30,
+      "source_order": 31,
       "source_text": "Pay as you go Starting at AED 0.20 per screened transaction",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5256,7 +5300,7 @@
         "Pay monthly Starting at AED 40.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 31,
+      "source_order": 32,
       "source_text": "Pay monthly Starting at AED 40.00 per month",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5305,7 +5349,7 @@
         "2.9% + AED 1.00 per successful transaction for domestic cards"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 33,
       "source_text": "2.9% + AED 1.00 per successful transaction for domestic cards",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5368,7 +5412,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 33,
+      "source_order": 34,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5417,7 +5461,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 34,
+      "source_order": 35,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5466,7 +5510,7 @@
         "Pay as you go Starting at AED 0.20 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 35,
+      "source_order": 36,
       "source_text": "Pay as you go Starting at AED 0.20 per screened transaction",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5515,7 +5559,7 @@
         "Pay monthly Starting at AED 40.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 36,
+      "source_order": 37,
       "source_text": "Pay monthly Starting at AED 40.00 per month",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5564,7 +5608,7 @@
         "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
       "source_evidence": "",
-      "source_order": 37,
+      "source_order": 38,
       "source_text": "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction.",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5613,7 +5657,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 38,
+      "source_order": 39,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5662,7 +5706,7 @@
         "Pay monthly Starting at AED 2,200.00 per month, 1-year contract"
       ],
       "source_evidence": "",
-      "source_order": 39,
+      "source_order": 40,
       "source_text": "Pay monthly Starting at AED 2,200.00 per month, 1-year contract",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5711,7 +5755,7 @@
         "$0.04 per 1K ingest events"
       ],
       "source_evidence": "",
-      "source_order": 40,
+      "source_order": 41,
       "source_text": "$0.04 per 1K ingest events",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5760,7 +5804,7 @@
         "0.8% of billing volume"
       ],
       "source_evidence": "",
-      "source_order": 41,
+      "source_order": 42,
       "source_text": "0.8% of billing volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5809,7 +5853,7 @@
         "0.4% per paid invoice"
       ],
       "source_evidence": "",
-      "source_order": 42,
+      "source_order": 43,
       "source_text": "0.4% per paid invoice",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5858,7 +5902,7 @@
         "Tax Basic 0.5% per transaction for no-code integration"
       ],
       "source_evidence": "",
-      "source_order": 43,
+      "source_order": 44,
       "source_text": "Tax Basic 0.5% per transaction for no-code integration",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5907,7 +5951,7 @@
         "Tax Complete Starting at AED 330.00 per month, 1-year contract"
       ],
       "source_evidence": "",
-      "source_order": 44,
+      "source_order": 45,
       "source_text": "Tax Complete Starting at AED 330.00 per month, 1-year contract",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -5956,7 +6000,7 @@
         "Starting at AED 90.00 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 45,
+      "source_order": 46,
       "source_text": "Starting at AED 90.00 per month 30-day free trial",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6005,7 +6049,7 @@
         "Postgres database sync AED 0.009 per row synced 5,000 rows synced free per month"
       ],
       "source_evidence": "",
-      "source_order": 46,
+      "source_order": 47,
       "source_text": "Postgres database sync AED 0.009 per row synced 5,000 rows synced free per month",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6054,7 +6098,7 @@
         "Data warehouse or cloud storage sync Starting at AED 239.00 per month, includes up to 1,000 charges 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 47,
+      "source_order": 48,
       "source_text": "Data warehouse or cloud storage sync Starting at AED 239.00 per month, includes up to 1,000 charges 30-day free trial",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6103,7 +6147,7 @@
         "Starting at AED 55.00 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 48,
+      "source_order": 49,
       "source_text": "Starting at AED 55.00 per month 30-day free trial",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6152,7 +6196,7 @@
         "You handle pricing for your users AED 7.50 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 49,
+      "source_order": 50,
       "source_text": "You handle pricing for your users AED 7.50 per monthly active account",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6201,7 +6245,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 50,
+      "source_order": 51,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6250,7 +6294,7 @@
         "+ AED 5.50 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 51,
+      "source_order": 52,
       "source_text": "+ AED 5.50 per payout sent",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6299,7 +6343,7 @@
         "1% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 52,
+      "source_order": 53,
       "source_text": "1% of payout volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6348,7 +6392,7 @@
         "Minimum fee of AED 2.00"
       ],
       "source_evidence": "",
-      "source_order": 53,
+      "source_order": 54,
       "source_text": "Minimum fee of AED 2.00",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6397,7 +6441,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 54,
+      "source_order": 55,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6446,7 +6490,7 @@
         "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users"
       ],
       "source_evidence": "",
-      "source_order": 55,
+      "source_order": 56,
       "source_text": "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6491,7 +6535,7 @@
         "$500.00 one-time setup cost"
       ],
       "source_evidence": "",
-      "source_order": 56,
+      "source_order": 57,
       "source_text": "$500.00 one-time setup cost",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6540,7 +6584,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 57,
+      "source_order": 58,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6589,7 +6633,7 @@
         "AED 0.066 per additional step"
       ],
       "source_evidence": "",
-      "source_order": 58,
+      "source_order": 59,
       "source_text": "AED 0.066 per additional step",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -6634,6 +6678,38 @@
   "sections": [
     {
       "body": "",
+      "heading": "Standard pricing",
+      "level": 2,
+      "links": [
+        {
+          "text": "Get started",
+          "uri": "https://dashboard.stripe.com/register"
+        }
+      ],
+      "section_id": "82420f8ecdfdce27",
+      "section_path": [
+        "Standard pricing"
+      ],
+      "source_order": 0
+    },
+    {
+      "body": "",
+      "heading": "Custom pricing",
+      "level": 2,
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/ae/contact/sales"
+        }
+      ],
+      "section_id": "aa593a4d28612131",
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_order": 1
+    },
+    {
+      "body": "",
       "heading": "Payments",
       "level": 2,
       "links": [
@@ -6650,7 +6726,7 @@
       "section_path": [
         "Payments"
       ],
-      "source_order": 0
+      "source_order": 2
     },
     {
       "body": "",
@@ -6671,7 +6747,7 @@
         "Payments",
         "2.9% + AED 1.00 per successful transaction for domestic cards"
       ],
-      "source_order": 1
+      "source_order": 3
     },
     {
       "body": "",
@@ -6695,7 +6771,7 @@
       "section_path": [
         "Billing"
       ],
-      "source_order": 2
+      "source_order": 4
     },
     {
       "body": "",
@@ -6720,7 +6796,7 @@
         "Billing",
         "Subscriptions 0.7% of subscription volume"
       ],
-      "source_order": 3
+      "source_order": 5
     },
     {
       "body": "",
@@ -6745,7 +6821,7 @@
         "Billing",
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
-      "source_order": 4
+      "source_order": 6
     },
     {
       "body": "",
@@ -6765,7 +6841,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 5
+      "source_order": 7
     },
     {
       "body": "",
@@ -6786,7 +6862,7 @@
         "Connect",
         "You handle pricing for your users AED 7.50 per monthly active account"
       ],
-      "source_order": 6
+      "source_order": 8
     },
     {
       "body": "",
@@ -6807,7 +6883,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 7
+      "source_order": 9
     },
     {
       "body": "",
@@ -6828,7 +6904,7 @@
         "Connect",
         "+ AED 5.50 per payout sent"
       ],
-      "source_order": 8
+      "source_order": 10
     },
     {
       "body": "",
@@ -6848,7 +6924,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 9
+      "source_order": 11
     },
     {
       "body": "",
@@ -6869,7 +6945,7 @@
         "Radar",
         "Pay as you go Starting at AED 0.20 per screened transaction"
       ],
-      "source_order": 10
+      "source_order": 12
     },
     {
       "body": "",
@@ -6890,7 +6966,7 @@
         "Radar",
         "Pay monthly Starting at AED 40.00 per month"
       ],
-      "source_order": 11
+      "source_order": 13
     },
     {
       "body": "",
@@ -6910,7 +6986,7 @@
       "section_path": [
         "Cards and wallets"
       ],
-      "source_order": 12
+      "source_order": 14
     },
     {
       "body": "",
@@ -6931,7 +7007,7 @@
         "Cards and wallets",
         "2.9% + AED 1.00 per successful transaction for domestic cards"
       ],
-      "source_order": 13
+      "source_order": 15
     },
     {
       "body": "",
@@ -6951,7 +7027,7 @@
       "section_path": [
         "Checkout"
       ],
-      "source_order": 14
+      "source_order": 16
     },
     {
       "body": "",
@@ -6972,7 +7048,7 @@
         "Checkout",
         "Included with Payments"
       ],
-      "source_order": 15
+      "source_order": 17
     },
     {
       "body": "",
@@ -6992,7 +7068,7 @@
       "section_path": [
         "Authorization Boost"
       ],
-      "source_order": 16
+      "source_order": 18
     },
     {
       "body": "",
@@ -7013,7 +7089,7 @@
         "Authorization Boost",
         "Included with Payments"
       ],
-      "source_order": 17
+      "source_order": 19
     },
     {
       "body": "",
@@ -7033,7 +7109,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 18
+      "source_order": 20
     },
     {
       "body": "",
@@ -7054,7 +7130,7 @@
         "Radar",
         "Pay as you go Starting at AED 0.20 per screened transaction"
       ],
-      "source_order": 19
+      "source_order": 21
     },
     {
       "body": "",
@@ -7075,7 +7151,7 @@
         "Radar",
         "Pay monthly Starting at AED 40.00 per month"
       ],
-      "source_order": 20
+      "source_order": 22
     },
     {
       "body": "",
@@ -7095,7 +7171,7 @@
       "section_path": [
         "Managed Risk"
       ],
-      "source_order": 21
+      "source_order": 23
     },
     {
       "body": "",
@@ -7116,7 +7192,7 @@
         "Managed Risk",
         "Included with Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
-      "source_order": 22
+      "source_order": 24
     },
     {
       "body": "",
@@ -7136,7 +7212,7 @@
       "section_path": [
         "Subscriptions"
       ],
-      "source_order": 23
+      "source_order": 25
     },
     {
       "body": "",
@@ -7157,7 +7233,7 @@
         "Subscriptions",
         "Pay as you go 0.7% of subscription volume"
       ],
-      "source_order": 24
+      "source_order": 26
     },
     {
       "body": "",
@@ -7178,7 +7254,7 @@
         "Subscriptions",
         "Pay monthly Starting at AED 2,200.00 per month, 1-year contract"
       ],
-      "source_order": 25
+      "source_order": 27
     },
     {
       "body": "",
@@ -7198,7 +7274,7 @@
       "section_path": [
         "Metronome"
       ],
-      "source_order": 26
+      "source_order": 28
     },
     {
       "body": "",
@@ -7219,7 +7295,7 @@
         "Metronome",
         "$0.04 per 1K ingest events"
       ],
-      "source_order": 27
+      "source_order": 29
     },
     {
       "body": "",
@@ -7240,7 +7316,7 @@
         "Metronome",
         "0.8% of billing volume"
       ],
-      "source_order": 28
+      "source_order": 30
     },
     {
       "body": "",
@@ -7260,7 +7336,7 @@
       "section_path": [
         "Invoicing"
       ],
-      "source_order": 29
+      "source_order": 31
     },
     {
       "body": "",
@@ -7281,7 +7357,7 @@
         "Invoicing",
         "0.4% per paid invoice"
       ],
-      "source_order": 30
+      "source_order": 32
     },
     {
       "body": "",
@@ -7301,7 +7377,7 @@
       "section_path": [
         "Tax"
       ],
-      "source_order": 31
+      "source_order": 33
     },
     {
       "body": "",
@@ -7322,7 +7398,7 @@
         "Tax",
         "Tax Basic 0.5% per transaction for no-code integration"
       ],
-      "source_order": 32
+      "source_order": 34
     },
     {
       "body": "",
@@ -7343,7 +7419,7 @@
         "Tax",
         "Tax Complete Starting at AED 330.00 per month, 1-year contract"
       ],
-      "source_order": 33
+      "source_order": 35
     },
     {
       "body": "",
@@ -7363,7 +7439,7 @@
       "section_path": [
         "Revenue Recognition"
       ],
-      "source_order": 34
+      "source_order": 36
     },
     {
       "body": "",
@@ -7384,7 +7460,7 @@
         "Revenue Recognition",
         "Starting at AED 90.00 per month 30-day free trial"
       ],
-      "source_order": 35
+      "source_order": 37
     },
     {
       "body": "",
@@ -7404,7 +7480,7 @@
       "section_path": [
         "Data Pipeline"
       ],
-      "source_order": 36
+      "source_order": 38
     },
     {
       "body": "",
@@ -7425,7 +7501,7 @@
         "Data Pipeline",
         "Postgres database sync AED 0.009 per row synced 5,000 rows synced free per month"
       ],
-      "source_order": 37
+      "source_order": 39
     },
     {
       "body": "",
@@ -7446,7 +7522,7 @@
         "Data Pipeline",
         "Data warehouse or cloud storage sync Starting at AED 239.00 per month, includes up to 1,000 charges 30-day free trial"
       ],
-      "source_order": 38
+      "source_order": 40
     },
     {
       "body": "",
@@ -7466,7 +7542,7 @@
       "section_path": [
         "Stripe Sigma"
       ],
-      "source_order": 39
+      "source_order": 41
     },
     {
       "body": "",
@@ -7487,7 +7563,7 @@
         "Stripe Sigma",
         "Starting at AED 55.00 per month 30-day free trial"
       ],
-      "source_order": 40
+      "source_order": 42
     },
     {
       "body": "",
@@ -7507,7 +7583,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 41
+      "source_order": 43
     },
     {
       "body": "",
@@ -7528,7 +7604,7 @@
         "Connect",
         "You handle pricing for your users AED 7.50 per monthly active account"
       ],
-      "source_order": 42
+      "source_order": 44
     },
     {
       "body": "",
@@ -7549,7 +7625,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 43
+      "source_order": 45
     },
     {
       "body": "",
@@ -7570,7 +7646,7 @@
         "Connect",
         "+ AED 5.50 per payout sent"
       ],
-      "source_order": 44
+      "source_order": 46
     },
     {
       "body": "",
@@ -7590,7 +7666,7 @@
       "section_path": [
         "Instant Payouts for platforms"
       ],
-      "source_order": 45
+      "source_order": 47
     },
     {
       "body": "",
@@ -7611,7 +7687,7 @@
         "Instant Payouts for platforms",
         "1% of payout volume"
       ],
-      "source_order": 46
+      "source_order": 48
     },
     {
       "body": "",
@@ -7632,7 +7708,7 @@
         "Instant Payouts for platforms",
         "Minimum fee of AED 2.00"
       ],
-      "source_order": 47
+      "source_order": 49
     },
     {
       "body": "",
@@ -7652,7 +7728,7 @@
       "section_path": [
         "Stablecoin cards"
       ],
-      "source_order": 48
+      "source_order": 50
     },
     {
       "body": "",
@@ -7673,7 +7749,7 @@
         "Stablecoin cards",
         "Custom pricing"
       ],
-      "source_order": 49
+      "source_order": 51
     },
     {
       "body": "",
@@ -7693,7 +7769,7 @@
       "section_path": [
         "Embedded wallets by Privy"
       ],
-      "source_order": 50
+      "source_order": 52
     },
     {
       "body": "",
@@ -7714,7 +7790,7 @@
         "Embedded wallets by Privy",
         "Included with Privy 50K signatures per month $1M transaction volume per month 500 monthly active users"
       ],
-      "source_order": 51
+      "source_order": 53
     },
     {
       "body": "",
@@ -7730,7 +7806,7 @@
       "section_path": [
         "Atlas"
       ],
-      "source_order": 52
+      "source_order": 54
     },
     {
       "body": "",
@@ -7747,7 +7823,7 @@
         "Atlas",
         "$500.00 one-time setup cost"
       ],
-      "source_order": 53
+      "source_order": 55
     },
     {
       "body": "",
@@ -7767,7 +7843,7 @@
       "section_path": [
         "Workflows"
       ],
-      "source_order": 54
+      "source_order": 56
     },
     {
       "body": "",
@@ -7788,7 +7864,7 @@
         "Workflows",
         "Included up to 10,000 steps per month"
       ],
-      "source_order": 55
+      "source_order": 57
     },
     {
       "body": "",
@@ -7809,7 +7885,7 @@
         "Workflows",
         "AED 0.066 per additional step"
       ],
-      "source_order": 56
+      "source_order": 58
     },
     {
       "body": "",
@@ -8578,13 +8654,13 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/ae/pricing",
-      "content_sha256": "fe2d62eaa76952d1c3b14792d2eff5a28111e733ab158b52e778b904353aaeef",
+      "content_sha256": "4e02f225ac02d3d52565177bf529dde89dc79ab9235d2dae94a946ed23e68562",
       "detected_currency": "AED",
       "detected_locale": "en-ae",
       "detected_market": "AE",
       "effective_url": "https://stripe.com/ae/pricing",
       "etag": null,
-      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Get started for custom pricing Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion, and increases acceptance rates. 2.9% + AED 1.00 per successful transaction for domestic cards See pricing details Billing Monetize faster with any pricing model. Power subscriptions, launch usage-based pricing 1 , and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance, and monetize payments. Stripe handles pricing for your users No fees You handle pricing for your users AED 7.50 per monthly active account 0.25% of payout volume + AED 5.50 per payout sent See pricing details Radar Block transaction fraud, account fraud, and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Pay as you go Starting at AED 0.20 per screened transaction Pay monthly Starting at AED 40.00 per month See pricing details More ways to get started Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimize payments globally Take payments anywhere—online, in person, and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion, and increases acceptance rates. 2.9% + AED 1.00 per successful transaction for domestic cards Pricing details Checkout Launch a customizable, con",
+      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Standard pricing Get started quickly with simple and transparent pay-as-you-go pricing or subscription plans. Get started No setup fees No hidden fees Per-product pricing Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion, and increases acceptance rates. 2.9% + AED 1.00 per successful transaction for domestic cards See pricing details Billing Monetize faster with any pricing model. Power subscriptions, launch usage-based pricing 1 , and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance, and monetize payments. Stripe handles pricing for your users No fees You handle pricing for your users AED 7.50 per monthly active account 0.25% of payout volume + AED 5.50 per payout sent See pricing details Radar Block transaction fraud, account fraud, and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Pay as you go Starting at AED 0.20 per screened transaction Pay monthly Starting at AED 40.00 per month See pricing details More ways to get started Custom pricing Design a custom package—for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimize payments globally Take payments anywhere—online, in person, and through agents. Access 125+ payment methods and 135+ currencies wi",
       "last_modified": null,
       "page_id": null,
       "page_title": "Stripe Pricing & Fees | Simple, Transparent Pricing",
@@ -8594,7 +8670,7 @@
     },
     {
       "canonical_url": "https://stripe.com/ae/payments/pricing",
-      "content_sha256": "ed88fb3d09c79a9a251cf6d5066cb49bc4e61bb5d76e7a8d38eb1c380462300a",
+      "content_sha256": "e4e97a38ab3c94dd89243a5243748bdab645bc00764cdf31cdee2cfda635d4e9",
       "detected_currency": "AED",
       "detected_locale": "en-ae",
       "detected_market": "AE",
@@ -8610,7 +8686,7 @@
     },
     {
       "canonical_url": "https://stripe.com/ae/pricing",
-      "content_sha256": "7fd1915794a3881f93e27b5f9b2ce0f5bf2f0ca37cc53edde8473672e74e4a27",
+      "content_sha256": "57c462469abb26c268a3d96ef27f1f1ef9c72825297ab12c0f0c48ecb61bc59d",
       "detected_currency": "AED",
       "detected_locale": "en-ae",
       "detected_market": "AE",
@@ -8662,7 +8738,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 26,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -8713,7 +8789,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 38,
+      "source_order": 39,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -8787,6 +8863,52 @@
       "classification_status": "custom_pricing",
       "confidence": 0.0,
       "context": {},
+      "entry_id": "28e954b8042527fd",
+      "fee_category": "Custom pricing",
+      "footnotes": [],
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/ae/contact/sales"
+        }
+      ],
+      "payment_method": null,
+      "payment_method_family": null,
+      "product": "Custom pricing",
+      "product_category": "pricing",
+      "qualifiers": [],
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_evidence": "",
+      "source_order": 24,
+      "source_text": "Custom pricing",
+      "source_url": "https://stripe.com/ae/pricing",
+      "tokens": [
+        {
+          "amount": null,
+          "basis_points": null,
+          "currency": null,
+          "exactness": "custom",
+          "is_minor_currency": false,
+          "kind": "qualifier",
+          "note": null,
+          "operator": null,
+          "percentage": null,
+          "raw": "Custom pricing",
+          "token_id": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "channel": null,
+      "classification_evidence": [
+        "no clear calculable fee or unsupported shape"
+      ],
+      "classification_status": "custom_pricing",
+      "confidence": 0.0,
+      "context": {},
       "entry_id": "cb9452d7e2b4f086",
       "fee_category": "Custom pricing",
       "footnotes": [],
@@ -8810,7 +8932,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 54,
+      "source_order": 55,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [
@@ -8861,7 +8983,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 57,
+      "source_order": 58,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/ae/pricing",
       "tokens": [

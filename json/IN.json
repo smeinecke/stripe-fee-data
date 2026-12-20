@@ -5460,7 +5460,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "dc771a37511f6d28056dc96d9a25fa5ff43150594d004e1ebd259f1e005d1fdc",
+      "content_sha256": "754be1007b56cac41886a9feb1e7f448d9962026a816a62dcc426b682440f954",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -5476,7 +5476,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/payments/pricing",
-      "content_sha256": "54f8166fa61a66f21983ad0502d27f82685b25003badc5f9ed64a45f534e6fae",
+      "content_sha256": "1cc86966efaf20b1842e0322587bbbb3a3896755837f31dd84deeff04163e63f",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -5492,7 +5492,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "8bdb2874adb81d6b01c0a2de5817e20bee700e5f894851b275f8e4725df22309",
+      "content_sha256": "12fc5d5414e950965fa8133ac9e118747ac9d1f93dc6a7ebe56da2939101b8ff",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
