@@ -5460,7 +5460,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "754be1007b56cac41886a9feb1e7f448d9962026a816a62dcc426b682440f954",
+      "content_sha256": "edc53041c255a5391d68eb43cefd3c63ba2362545fea3c1f208b76971e014d71",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -5476,7 +5476,7 @@
     },
     {
       "canonical_url": "https://stripe.com/in/payments/pricing",
-      "content_sha256": "1cc86966efaf20b1842e0322587bbbb3a3896755837f31dd84deeff04163e63f",
+      "content_sha256": "56a0db03972ee9246031075cc62795a946d3d0b5e9ae23d0d593b65f3b7cb8cf",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
@@ -5492,13 +5492,13 @@
     },
     {
       "canonical_url": "https://stripe.com/in/pricing",
-      "content_sha256": "12fc5d5414e950965fa8133ac9e118747ac9d1f93dc6a7ebe56da2939101b8ff",
+      "content_sha256": "9d88b083b37521a1713c62c57d44a27b7c2b5f43082dd2bbcd3ab869c80f2d1f",
       "detected_currency": "INR",
       "detected_locale": "en-in",
       "detected_market": "IN",
       "effective_url": "https://stripe.com/in/pricing",
       "etag": null,
-      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Standard pricing Get started quickly with simple and transparent pay-as-you-go pricing or subscription plans. Get started No setup fees No hidden fees Per-product pricing Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion and increases acceptance rates. 2% for cards issued in India 3% for cards issued outside India See pricing details Billing Monetise faster with any pricing model. Power subscriptions, launch usage-based pricing 1 and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance and monetise payments. Stripe handles pricing for your users No fees See pricing details Radar Block transaction fraud, account fraud and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Included For accounts with all payment methods on standard pricing More ways to get started Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimise payments globally Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion and increases acceptance rates",
+      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Get started for custom pricing Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion and increases acceptance rates. 2% for cards issued in India 3% for cards issued outside India See pricing details Billing Monetise faster with any pricing model. Power subscriptions, launch usage-based pricing 1 and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance and monetise payments. Stripe handles pricing for your users No fees See pricing details Radar Block transaction fraud, account fraud and customer abuse with AI, powered by hundreds of billions of data points across the Stripe network. Included For accounts with all payment methods on standard pricing More ways to get started Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimise payments globally Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion and increases acceptance rates. 2% for cards issued in India 3% for cards issued outside India Pricing details Authorization Boost Increase acceptance rates by 3.8% on average and reduce costs by up to 3.3% with AI-powered optimisations trained on billions of transactions. Included with Payments Pricing details Safeguard y",
       "last_modified": null,
       "page_id": null,
       "page_title": "Stripe Pricing & Fees | Simple, Transparent Pricing",

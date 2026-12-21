@@ -283,7 +283,6 @@
         "a63a13552fa1255d",
         "ad61f86e32993247",
         "b4ccf0f4595363a9",
-        "c69febda21b6263e",
         "c77dcc0b7801255c",
         "ce3313e1b74adfc4",
         "ddb1acb2cf28170e",
@@ -740,7 +739,8 @@
       "display_name": "Konbini",
       "family": "other",
       "fee_rule_refs": [
-        "779f0799034585d1"
+        "70ea3b6fa3013d3b",
+        "a61dd1fe516c061c"
       ],
       "localized_names": [],
       "method_id": "konbini",
