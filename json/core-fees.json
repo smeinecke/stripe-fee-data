@@ -10108,7 +10108,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 132,
         "conflicting_rule_identities": 12,
-        "custom_pricing": 8,
+        "custom_pricing": 9,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -10120,7 +10120,7 @@
         "numeric_source_entries": 194,
         "reference_only": 0,
         "referenced_numeric_entries": 194,
-        "source_entries": 215,
+        "source_entries": 216,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -19352,7 +19352,7 @@
         }
       ],
       "stripe_market_code": "de",
-      "unclassified_count": 17
+      "unclassified_count": 18
     },
     {
       "account_country": "GB",
@@ -35715,7 +35715,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 154,
         "conflicting_rule_identities": 18,
-        "custom_pricing": 9,
+        "custom_pricing": 10,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -35727,7 +35727,7 @@
         "numeric_source_entries": 236,
         "reference_only": 0,
         "referenced_numeric_entries": 236,
-        "source_entries": 256,
+        "source_entries": 257,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -46449,7 +46449,7 @@
         }
       ],
       "stripe_market_code": "us",
-      "unclassified_count": 17
+      "unclassified_count": 18
     }
   ],
   "schema_version": 1
