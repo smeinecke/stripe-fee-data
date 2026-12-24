@@ -5,7 +5,7 @@
     "blocking_fee_conflicts": 0,
     "calculable_rules": 135,
     "conflicting_rule_identities": 15,
-    "custom_pricing": 6,
+    "custom_pricing": 7,
     "dropped_numeric_entries": 0,
     "free": 0,
     "ignored_non_fee": 2,
@@ -17,7 +17,7 @@
     "numeric_source_entries": 206,
     "reference_only": 0,
     "referenced_numeric_entries": 206,
-    "source_entries": 227,
+    "source_entries": 228,
     "unclassified_fee_candidates": 0,
     "unsupported_fee_shapes": 0
   },
@@ -19019,6 +19019,50 @@
       "classification_status": "unclassified",
       "confidence": 0.0,
       "context": {},
+      "entry_id": "28e954b8042527fd",
+      "fee_category": "Custom pricing",
+      "footnotes": [],
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/gb/contact/sales"
+        }
+      ],
+      "payment_method": null,
+      "payment_method_family": null,
+      "product": "Custom pricing",
+      "product_category": "pricing",
+      "qualifiers": [],
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_evidence": "",
+      "source_order": 0,
+      "source_text": "Custom pricing",
+      "source_url": "https://stripe.com/gb/pricing",
+      "tokens": [
+        {
+          "amount": null,
+          "basis_points": null,
+          "currency": null,
+          "exactness": "custom",
+          "is_minor_currency": false,
+          "kind": "qualifier",
+          "note": null,
+          "operator": null,
+          "percentage": null,
+          "raw": "Custom pricing",
+          "token_id": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "channel": null,
+      "classification_evidence": [],
+      "classification_status": "unclassified",
+      "confidence": 0.0,
+      "context": {},
       "entry_id": "ba184c17921140ec",
       "fee_category": "1.5% + £0.20 for standard UK cards",
       "footnotes": [],
@@ -19046,7 +19090,7 @@
         "1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 0,
+      "source_order": 1,
       "source_text": "1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19113,7 +19157,7 @@
         "2.5% + £0.20 for EU cards"
       ],
       "source_evidence": "",
-      "source_order": 1,
+      "source_order": 2,
       "source_text": "2.5% + £0.20 for EU cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19180,7 +19224,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 2,
+      "source_order": 3,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19233,7 +19277,7 @@
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
       "source_evidence": "",
-      "source_order": 3,
+      "source_order": 4,
       "source_text": "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19282,7 +19326,7 @@
         "You handle pricing for your users £2.00 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 4,
+      "source_order": 5,
       "source_text": "You handle pricing for your users £2.00 per monthly active account",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19331,7 +19375,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 5,
+      "source_order": 6,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19380,7 +19424,7 @@
         "+ £0.10 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 6,
+      "source_order": 7,
       "source_text": "+ £0.10 per payout sent",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19429,7 +19473,7 @@
         "3.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 7,
+      "source_order": 8,
       "source_text": "3.5% per successful transaction",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19482,7 +19526,7 @@
         "1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 8,
+      "source_order": 9,
       "source_text": "1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19549,7 +19593,7 @@
         "2.5% + £0.20 for EU cards"
       ],
       "source_evidence": "",
-      "source_order": 9,
+      "source_order": 10,
       "source_text": "2.5% + £0.20 for EU cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19612,7 +19656,7 @@
         "Bank debits 1% for Bacs Direct Debit"
       ],
       "source_evidence": "",
-      "source_order": 10,
+      "source_order": 11,
       "source_text": "Bank debits 1% for Bacs Direct Debit",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19661,7 +19705,7 @@
         "Bank debits Minimum fee of £0.20"
       ],
       "source_evidence": "",
-      "source_order": 11,
+      "source_order": 12,
       "source_text": "Bank debits Minimum fee of £0.20",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19710,7 +19754,7 @@
         "Bank debits £4.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 12,
+      "source_order": 13,
       "source_text": "Bank debits £4.00 cap",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19759,7 +19803,7 @@
         "Buy now, pay later 5.99% + £0.30 for Klarna"
       ],
       "source_evidence": "",
-      "source_order": 13,
+      "source_order": 14,
       "source_text": "Buy now, pay later 5.99% + £0.30 for Klarna",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19830,7 +19874,7 @@
         "1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 14,
+      "source_order": 15,
       "source_text": "1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19901,7 +19945,7 @@
         "2.8% + £0.20 for premium UK cards"
       ],
       "source_evidence": "",
-      "source_order": 15,
+      "source_order": 16,
       "source_text": "2.8% + £0.20 for premium UK cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -19964,7 +20008,7 @@
         "3.5% per successful Managed Payments transaction"
       ],
       "source_evidence": "",
-      "source_order": 16,
+      "source_order": 17,
       "source_text": "3.5% per successful Managed Payments transaction",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20013,7 +20057,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 17,
+      "source_order": 18,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20062,7 +20106,7 @@
         "Payments 1.4% + £0.10 per successful charge for UK and EEA cards"
       ],
       "source_evidence": "",
-      "source_order": 18,
+      "source_order": 19,
       "source_text": "Payments 1.4% + £0.10 per successful charge for UK and EEA cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20125,7 +20169,7 @@
         "2.9% + £0.10 per successful charge for all other cards"
       ],
       "source_evidence": "",
-      "source_order": 19,
+      "source_order": 20,
       "source_text": "2.9% + £0.10 per successful charge for all other cards",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20188,7 +20232,7 @@
         "Devices Starting at £49.00 for BBPOS WisePad 3"
       ],
       "source_evidence": "",
-      "source_order": 20,
+      "source_order": 21,
       "source_text": "Devices Starting at £49.00 for BBPOS WisePad 3",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20237,7 +20281,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 21,
+      "source_order": 22,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20286,7 +20330,7 @@
         "£1.25 per successful instant verification"
       ],
       "source_evidence": "",
-      "source_order": 22,
+      "source_order": 23,
       "source_text": "£1.25 per successful instant verification",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20335,7 +20379,7 @@
         "3% of order value"
       ],
       "source_evidence": "",
-      "source_order": 23,
+      "source_order": 24,
       "source_text": "3% of order value",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20384,7 +20428,7 @@
         "Pay as you go Starting at £0.04 per screened transaction"
       ],
       "source_evidence": "",
-      "source_order": 24,
+      "source_order": 25,
       "source_text": "Pay as you go Starting at £0.04 per screened transaction",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20433,7 +20477,7 @@
         "Pay monthly Starting at £8.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 25,
+      "source_order": 26,
       "source_text": "Pay monthly Starting at £8.00 per month",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20482,7 +20526,7 @@
         "£1.25 per verification"
       ],
       "source_evidence": "",
-      "source_order": 26,
+      "source_order": 27,
       "source_text": "£1.25 per verification",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20531,7 +20575,7 @@
         "£0.40 per lookup"
       ],
       "source_evidence": "",
-      "source_order": 27,
+      "source_order": 28,
       "source_text": "£0.40 per lookup",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20580,7 +20624,7 @@
         "Included with Stripe Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
       "source_evidence": "",
-      "source_order": 28,
+      "source_order": 29,
       "source_text": "Included with Stripe Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction.",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20629,7 +20673,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 30,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20678,7 +20722,7 @@
         "Pay monthly Starting at £450.00 per month, 1-year contract"
       ],
       "source_evidence": "",
-      "source_order": 30,
+      "source_order": 31,
       "source_text": "Pay monthly Starting at £450.00 per month, 1-year contract",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20727,7 +20771,7 @@
         "US$0.04 per 1K ingest events"
       ],
       "source_evidence": "",
-      "source_order": 31,
+      "source_order": 32,
       "source_text": "US$0.04 per 1K ingest events",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": []
@@ -20761,7 +20805,7 @@
         "0.8% of billing volume"
       ],
       "source_evidence": "",
-      "source_order": 32,
+      "source_order": 33,
       "source_text": "0.8% of billing volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20810,7 +20854,7 @@
         "0.4% per paid invoice"
       ],
       "source_evidence": "",
-      "source_order": 33,
+      "source_order": 34,
       "source_text": "0.4% per paid invoice",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20859,7 +20903,7 @@
         "Tax Basic 0.5% per transaction for no code integration"
       ],
       "source_evidence": "",
-      "source_order": 34,
+      "source_order": 35,
       "source_text": "Tax Basic 0.5% per transaction for no code integration",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20908,7 +20952,7 @@
         "Tax Complete Starting at £70.00 per month, 1-year contract"
       ],
       "source_evidence": "",
-      "source_order": 35,
+      "source_order": 36,
       "source_text": "Tax Complete Starting at £70.00 per month, 1-year contract",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -20957,7 +21001,7 @@
         "Starting at £20.00 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 36,
+      "source_order": 37,
       "source_text": "Starting at £20.00 per month 30-day free trial",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21006,7 +21050,7 @@
         "Postgres database sync £0.002 per row synced 5,000 rows synced free per month"
       ],
       "source_evidence": "",
-      "source_order": 37,
+      "source_order": 38,
       "source_text": "Postgres database sync £0.002 per row synced 5,000 rows synced free per month",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21055,7 +21099,7 @@
         "Data warehouse or cloud storage sync Starting at £48.00 per month, includes up to 1,000 charges 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 38,
+      "source_order": 39,
       "source_text": "Data warehouse or cloud storage sync Starting at £48.00 per month, includes up to 1,000 charges 30-day free trial",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21104,7 +21148,7 @@
         "Starting at £11.00 per month 30-day free trial"
       ],
       "source_evidence": "",
-      "source_order": 39,
+      "source_order": 40,
       "source_text": "Starting at £11.00 per month 30-day free trial",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21153,7 +21197,7 @@
         "No fees Instant access to settled Stripe payments balance"
       ],
       "source_evidence": "",
-      "source_order": 40,
+      "source_order": 41,
       "source_text": "No fees Instant access to settled Stripe payments balance",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21202,7 +21246,7 @@
         "Starting at £0.50 per payout"
       ],
       "source_evidence": "",
-      "source_order": 41,
+      "source_order": 42,
       "source_text": "Starting at £0.50 per payout",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21251,7 +21295,7 @@
         "Included with Treasury No cross-border or FX fees"
       ],
       "source_evidence": "",
-      "source_order": 42,
+      "source_order": 43,
       "source_text": "Included with Treasury No cross-border or FX fees",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21296,7 +21340,7 @@
         "US$500.00 one-time setup cost"
       ],
       "source_evidence": "",
-      "source_order": 43,
+      "source_order": 44,
       "source_text": "US$500.00 one-time setup cost",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": []
@@ -21330,7 +21374,7 @@
         "You handle pricing for your users £2.00 per monthly active account"
       ],
       "source_evidence": "",
-      "source_order": 44,
+      "source_order": 45,
       "source_text": "You handle pricing for your users £2.00 per monthly active account",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21379,7 +21423,7 @@
         "0.25% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 45,
+      "source_order": 46,
       "source_text": "0.25% of payout volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21428,7 +21472,7 @@
         "+ £0.10 per payout sent"
       ],
       "source_evidence": "",
-      "source_order": 46,
+      "source_order": 47,
       "source_text": "+ £0.10 per payout sent",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21477,7 +21521,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 47,
+      "source_order": 48,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21526,7 +21570,7 @@
         "Starting from £3.50 per standard, physical card"
       ],
       "source_evidence": "",
-      "source_order": 48,
+      "source_order": 49,
       "source_text": "Starting from £3.50 per standard, physical card",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21575,7 +21619,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 49,
+      "source_order": 50,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21624,7 +21668,7 @@
         "1% of payout volume"
       ],
       "source_evidence": "",
-      "source_order": 50,
+      "source_order": 51,
       "source_text": "1% of payout volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21673,7 +21717,7 @@
         "Minimum fee of £0.40"
       ],
       "source_evidence": "",
-      "source_order": 51,
+      "source_order": 52,
       "source_text": "Minimum fee of £0.40",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21722,7 +21766,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 52,
+      "source_order": 53,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21771,7 +21815,7 @@
         "Included with Privy 50K signatures per month US$1 million transaction volume per month 500 monthly active users"
       ],
       "source_evidence": "",
-      "source_order": 53,
+      "source_order": 54,
       "source_text": "Included with Privy 50K signatures per month US$1 million transaction volume per month 500 monthly active users",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21820,7 +21864,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 54,
+      "source_order": 55,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21869,7 +21913,7 @@
         "£0.013 per additional step"
       ],
       "source_evidence": "",
-      "source_order": 55,
+      "source_order": 56,
       "source_text": "£0.013 per additional step",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -21922,7 +21966,7 @@
         "1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 56,
+      "source_order": 57,
       "source_text": "1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -21989,7 +22033,7 @@
         "2.5% + £0.20 for European Economic Area cards"
       ],
       "source_evidence": "",
-      "source_order": 57,
+      "source_order": 58,
       "source_text": "2.5% + £0.20 for European Economic Area cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22047,7 +22091,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 58,
+      "source_order": 59,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22092,7 +22136,7 @@
         "3.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 59,
+      "source_order": 60,
       "source_text": "3.5% per successful transaction",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22153,7 +22197,7 @@
         "1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 60,
+      "source_order": 61,
       "source_text": "1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22228,7 +22272,7 @@
         "2.8% + £0.20 for premium UK cards"
       ],
       "source_evidence": "",
-      "source_order": 61,
+      "source_order": 62,
       "source_text": "2.8% + £0.20 for premium UK cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22303,7 +22347,7 @@
         "2.5% + £0.20 for European Economic Area cards"
       ],
       "source_evidence": "",
-      "source_order": 62,
+      "source_order": 63,
       "source_text": "2.5% + £0.20 for European Economic Area cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22378,7 +22422,7 @@
         "+ 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 63,
+      "source_order": 64,
       "source_text": "+ 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22439,7 +22483,7 @@
         "3.15% + £0.20 for international cards"
       ],
       "source_evidence": "",
-      "source_order": 64,
+      "source_order": 65,
       "source_text": "3.15% + £0.20 for international cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22514,7 +22558,7 @@
         "+ 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 65,
+      "source_order": 66,
       "source_text": "+ 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22567,7 +22611,7 @@
         "1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 66,
+      "source_order": 67,
       "source_text": "1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22634,7 +22678,7 @@
         "2.8% + £0.20 for premium UK cards"
       ],
       "source_evidence": "",
-      "source_order": 67,
+      "source_order": 68,
       "source_text": "2.8% + £0.20 for premium UK cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22693,7 +22737,7 @@
         "Starting at 4.99% + £0.35 per successful transaction for Klarna"
       ],
       "source_evidence": "",
-      "source_order": 68,
+      "source_order": 69,
       "source_text": "Starting at 4.99% + £0.35 per successful transaction for Klarna",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22752,7 +22796,7 @@
         "1% Bacs Direct Debit"
       ],
       "source_evidence": "",
-      "source_order": 69,
+      "source_order": 70,
       "source_text": "1% Bacs Direct Debit",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22797,7 +22841,7 @@
         "Minimum fee of £0.20"
       ],
       "source_evidence": "",
-      "source_order": 70,
+      "source_order": 71,
       "source_text": "Minimum fee of £0.20",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22842,7 +22886,7 @@
         "£4.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 71,
+      "source_order": 72,
       "source_text": "£4.00 cap",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22907,7 +22951,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 72,
+      "source_order": 73,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -22972,7 +23016,7 @@
         "Custom domain add-on US$10.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 73,
+      "source_order": 74,
       "source_text": "Custom domain add-on US$10.00 per month",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23037,7 +23081,7 @@
         "Post-payment invoice add-on 0.4% of transaction total"
       ],
       "source_evidence": "",
-      "source_order": 74,
+      "source_order": 75,
       "source_text": "Post-payment invoice add-on 0.4% of transaction total",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23102,7 +23146,7 @@
         "Post-payment invoice add-on US$2.00 cap per invoice"
       ],
       "source_evidence": "",
-      "source_order": 75,
+      "source_order": 76,
       "source_text": "Post-payment invoice add-on US$2.00 cap per invoice",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": []
@@ -23132,7 +23176,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 76,
+      "source_order": 77,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23177,7 +23221,7 @@
         "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%"
       ],
       "source_evidence": "",
-      "source_order": 77,
+      "source_order": 78,
       "source_text": "Your customers are presented with an exchange rate that includes a currency conversion price starting at 2%",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23226,7 +23270,7 @@
         "FX quote 2% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 78,
+      "source_order": 79,
       "source_text": "FX quote 2% per successful transaction",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23275,7 +23319,7 @@
         "FX quote Rate locking starting at + 0.07%"
       ],
       "source_evidence": "",
-      "source_order": 79,
+      "source_order": 80,
       "source_text": "FX quote Rate locking starting at + 0.07%",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23324,7 +23368,7 @@
         "Starting at 0.5% of the converted amount"
       ],
       "source_evidence": "",
-      "source_order": 80,
+      "source_order": 81,
       "source_text": "Starting at 0.5% of the converted amount",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23373,7 +23417,7 @@
         "1.4% + £0.10 per successful charge for UK and EEA cards"
       ],
       "source_evidence": "",
-      "source_order": 81,
+      "source_order": 82,
       "source_text": "1.4% + £0.10 per successful charge for UK and EEA cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23436,7 +23480,7 @@
         "2.9% + £0.10 per successful charge for all other cards"
       ],
       "source_evidence": "",
-      "source_order": 82,
+      "source_order": 83,
       "source_text": "2.9% + £0.10 per successful charge for all other cards",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23499,7 +23543,7 @@
         "+ £0.10 per authorisation for Tap to Pay"
       ],
       "source_evidence": "",
-      "source_order": 83,
+      "source_order": 84,
       "source_text": "+ £0.10 per authorisation for Tap to Pay",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23548,7 +23592,7 @@
         "+ £0.04 per authorisation for optional point-to-point-encryption"
       ],
       "source_evidence": "",
-      "source_order": 84,
+      "source_order": 85,
       "source_text": "+ £0.04 per authorisation for optional point-to-point-encryption",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23588,7 +23632,7 @@
         "£49.00 BBPOS WisePad 3 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 85,
+      "source_order": 86,
       "source_text": "£49.00 BBPOS WisePad 3 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23628,7 +23672,7 @@
         "£229.00 Stripe Reader S710 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 86,
+      "source_order": 87,
       "source_text": "£229.00 Stripe Reader S710 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23668,7 +23712,7 @@
         "£229.00 Stripe Reader S700 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 87,
+      "source_order": 88,
       "source_text": "£229.00 Stripe Reader S700 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23708,7 +23752,7 @@
         "£249.00 Stripe Reader T600 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 88,
+      "source_order": 89,
       "source_text": "£249.00 Stripe Reader T600 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23748,7 +23792,7 @@
         "£7.00 per reader per month"
       ],
       "source_evidence": "",
-      "source_order": 89,
+      "source_order": 90,
       "source_text": "£7.00 per reader per month",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23793,7 +23837,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 90,
+      "source_order": 91,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23838,7 +23882,7 @@
         "Included with Payments"
       ],
       "source_evidence": "",
-      "source_order": 91,
+      "source_order": 92,
       "source_text": "Included with Payments",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23883,7 +23927,7 @@
         "Dispute received fee £20.00 for each dispute you receive"
       ],
       "source_evidence": "",
-      "source_order": 92,
+      "source_order": 93,
       "source_text": "Dispute received fee £20.00 for each dispute you receive",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23928,7 +23972,7 @@
         "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes."
       ],
       "source_evidence": "",
-      "source_order": 93,
+      "source_order": 94,
       "source_text": "Dispute countered fee £20.00 for each dispute you respond to manually You get this amount back for won disputes.",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -23973,7 +24017,7 @@
         "Smart Disputes fee 30% of the disputed amount You only pay if you win the dispute."
       ],
       "source_evidence": "",
-      "source_order": 94,
+      "source_order": 95,
       "source_text": "Smart Disputes fee 30% of the disputed amount You only pay if you win the dispute.",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24030,7 +24074,7 @@
         "Included Dispute deflection lookups"
       ],
       "source_evidence": "",
-      "source_order": 95,
+      "source_order": 96,
       "source_text": "Included Dispute deflection lookups",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24087,7 +24131,7 @@
         "£20.00 per Visa resolution"
       ],
       "source_evidence": "",
-      "source_order": 96,
+      "source_order": 97,
       "source_text": "£20.00 per Visa resolution",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24144,7 +24188,7 @@
         "£20.00 per Visa Compelling Evidence 3.0 block"
       ],
       "source_evidence": "",
-      "source_order": 97,
+      "source_order": 98,
       "source_text": "£20.00 per Visa Compelling Evidence 3.0 block",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24201,7 +24245,7 @@
         "£40.00 per Mastercard resolution"
       ],
       "source_evidence": "",
-      "source_order": 98,
+      "source_order": 99,
       "source_text": "£40.00 per Mastercard resolution",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24250,7 +24294,7 @@
         "1% of Instant Payouts volume"
       ],
       "source_evidence": "",
-      "source_order": 99,
+      "source_order": 100,
       "source_text": "1% of Instant Payouts volume",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24299,7 +24343,7 @@
         "Minimum fee of £0.40"
       ],
       "source_evidence": "",
-      "source_order": 100,
+      "source_order": 101,
       "source_text": "Minimum fee of £0.40",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24344,7 +24388,7 @@
         "£0.10 per Shared Payment Token issued"
       ],
       "source_evidence": "",
-      "source_order": 101,
+      "source_order": 102,
       "source_text": "£0.10 per Shared Payment Token issued",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24389,7 +24433,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 102,
+      "source_order": 103,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -24446,7 +24490,7 @@
         "Domestic card payments 1.5% + £0.20 for standard UK cards"
       ],
       "source_evidence": "",
-      "source_order": 103,
+      "source_order": 104,
       "source_text": "Domestic card payments 1.5% + £0.20 for standard UK cards",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24517,7 +24561,7 @@
         "Domestic card payments 2.8% + £0.20 for premium UK cards"
       ],
       "source_evidence": "",
-      "source_order": 104,
+      "source_order": 105,
       "source_text": "Domestic card payments 2.8% + £0.20 for premium UK cards",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24580,7 +24624,7 @@
         "International card payments 2.5% + £0.20 for European Economic Area cards"
       ],
       "source_evidence": "",
-      "source_order": 105,
+      "source_order": 106,
       "source_text": "International card payments 2.5% + £0.20 for European Economic Area cards",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24643,7 +24687,7 @@
         "International card payments + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 106,
+      "source_order": 107,
       "source_text": "International card payments + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24692,7 +24736,7 @@
         "International card payments 3.15% + £0.20 for international cards"
       ],
       "source_evidence": "",
-      "source_order": 107,
+      "source_order": 108,
       "source_text": "International card payments 3.15% + £0.20 for international cards",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24755,7 +24799,7 @@
         "International card payments + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 108,
+      "source_order": 109,
       "source_text": "International card payments + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24800,7 +24844,7 @@
         "Alipay 2.9% + £0.20 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 109,
+      "source_order": 110,
       "source_text": "Alipay 2.9% + £0.20 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24859,7 +24903,7 @@
         "Alipay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 110,
+      "source_order": 111,
       "source_text": "Alipay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24904,7 +24948,7 @@
         "PayPal 0.2% + £0.10 + PayPal fees per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 111,
+      "source_order": 112,
       "source_text": "PayPal 0.2% + £0.10 + PayPal fees per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -24963,7 +25007,7 @@
         "PayPal + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 112,
+      "source_order": 113,
       "source_text": "PayPal + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25008,7 +25052,7 @@
         "Revolut Pay 1.5% + £0.20 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 113,
+      "source_order": 114,
       "source_text": "Revolut Pay 1.5% + £0.20 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25067,7 +25111,7 @@
         "Revolut Pay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 114,
+      "source_order": 115,
       "source_text": "Revolut Pay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25112,7 +25156,7 @@
         "Satispay 1.8% + £0.20 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 115,
+      "source_order": 116,
       "source_text": "Satispay 1.8% + £0.20 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25171,7 +25215,7 @@
         "Satispay + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 116,
+      "source_order": 117,
       "source_text": "Satispay + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25216,7 +25260,7 @@
         "Satispay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 117,
+      "source_order": 118,
       "source_text": "Satispay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25261,7 +25305,7 @@
         "Vipps 2.9% + £0.30 per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 118,
+      "source_order": 119,
       "source_text": "Vipps 2.9% + £0.30 per successful transaction",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25320,7 +25364,7 @@
         "Vipps + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 119,
+      "source_order": 120,
       "source_text": "Vipps + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25365,7 +25409,7 @@
         "WeChat Pay 2.9% + £0.20 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 120,
+      "source_order": 121,
       "source_text": "WeChat Pay 2.9% + £0.20 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25424,7 +25468,7 @@
         "WeChat Pay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 121,
+      "source_order": 122,
       "source_text": "WeChat Pay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25473,7 +25517,7 @@
         "ACH Direct Debit 0.8%"
       ],
       "source_evidence": "",
-      "source_order": 122,
+      "source_order": 123,
       "source_text": "ACH Direct Debit 0.8%",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25522,7 +25566,7 @@
         "ACH Direct Debit £5.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 123,
+      "source_order": 124,
       "source_text": "ACH Direct Debit £5.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25571,7 +25615,7 @@
         "ACH Direct Debit + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 124,
+      "source_order": 125,
       "source_text": "ACH Direct Debit + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25620,7 +25664,7 @@
         "ACH Direct Debit + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 125,
+      "source_order": 126,
       "source_text": "ACH Direct Debit + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25669,7 +25713,7 @@
         "ACH Direct Debit £1.25 per instant bank account validation"
       ],
       "source_evidence": "",
-      "source_order": 126,
+      "source_order": 127,
       "source_text": "ACH Direct Debit £1.25 per instant bank account validation",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25718,7 +25762,7 @@
         "ACH Direct Debit £15.00 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 127,
+      "source_order": 128,
       "source_text": "ACH Direct Debit £15.00 for disputed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25767,7 +25811,7 @@
         "ACH Direct Debit £4.00 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 128,
+      "source_order": 129,
       "source_text": "ACH Direct Debit £4.00 for failed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25812,7 +25856,7 @@
         "Bacs Direct Debit 1%"
       ],
       "source_evidence": "",
-      "source_order": 129,
+      "source_order": 130,
       "source_text": "Bacs Direct Debit 1%",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25857,7 +25901,7 @@
         "Bacs Direct Debit Minimum fee of £0.20"
       ],
       "source_evidence": "",
-      "source_order": 130,
+      "source_order": 131,
       "source_text": "Bacs Direct Debit Minimum fee of £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25902,7 +25946,7 @@
         "Bacs Direct Debit £4.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 131,
+      "source_order": 132,
       "source_text": "Bacs Direct Debit £4.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25947,7 +25991,7 @@
         "Bacs Direct Debit + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 132,
+      "source_order": 133,
       "source_text": "Bacs Direct Debit + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -25992,7 +26036,7 @@
         "Bacs Direct Debit £5.00 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 133,
+      "source_order": 134,
       "source_text": "Bacs Direct Debit £5.00 for disputed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26037,7 +26081,7 @@
         "Bancontact 1.4% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 134,
+      "source_order": 135,
       "source_text": "Bancontact 1.4% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26096,7 +26140,7 @@
         "Bancontact + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 135,
+      "source_order": 136,
       "source_text": "Bancontact + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26141,7 +26185,7 @@
         "Bancontact + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 136,
+      "source_order": 137,
       "source_text": "Bancontact + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26186,7 +26230,7 @@
         "Bizum 1.5% + £0.20 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 137,
+      "source_order": 138,
       "source_text": "Bizum 1.5% + £0.20 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26245,7 +26289,7 @@
         "Bizum + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 138,
+      "source_order": 139,
       "source_text": "Bizum + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26290,7 +26334,7 @@
         "Bizum + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 139,
+      "source_order": 140,
       "source_text": "Bizum + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26335,7 +26379,7 @@
         "BLIK 1.6% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 140,
+      "source_order": 141,
       "source_text": "BLIK 1.6% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26394,7 +26438,7 @@
         "BLIK + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 141,
+      "source_order": 142,
       "source_text": "BLIK + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26439,7 +26483,7 @@
         "BLIK + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 142,
+      "source_order": 143,
       "source_text": "BLIK + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26484,7 +26528,7 @@
         "EPS 1.6% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 143,
+      "source_order": 144,
       "source_text": "EPS 1.6% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26543,7 +26587,7 @@
         "EPS + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 144,
+      "source_order": 145,
       "source_text": "EPS + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26588,7 +26632,7 @@
         "EPS + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 145,
+      "source_order": 146,
       "source_text": "EPS + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26633,7 +26677,7 @@
         "GBP Bank Transfers 0.5%"
       ],
       "source_evidence": "",
-      "source_order": 146,
+      "source_order": 147,
       "source_text": "GBP Bank Transfers 0.5%",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26678,7 +26722,7 @@
         "GBP Bank Transfers £5.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 147,
+      "source_order": 148,
       "source_text": "GBP Bank Transfers £5.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26723,7 +26767,7 @@
         "GBP Bank Transfers £0.50 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 148,
+      "source_order": 149,
       "source_text": "GBP Bank Transfers £0.50 per successful refund",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26768,7 +26812,7 @@
         "iDEAL | Wero £0.25"
       ],
       "source_evidence": "",
-      "source_order": 149,
+      "source_order": 150,
       "source_text": "iDEAL | Wero £0.25",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26813,7 +26857,7 @@
         "iDEAL | Wero + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 150,
+      "source_order": 151,
       "source_text": "iDEAL | Wero + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26858,7 +26902,7 @@
         "iDEAL | Wero + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 151,
+      "source_order": 152,
       "source_text": "iDEAL | Wero + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26907,7 +26951,7 @@
         "Pre-authorised debits in Canada 1% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 152,
+      "source_order": 153,
       "source_text": "Pre-authorised debits in Canada 1% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -26970,7 +27014,7 @@
         "Pre-authorised debits in Canada £4.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 153,
+      "source_order": 154,
       "source_text": "Pre-authorised debits in Canada £4.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27019,7 +27063,7 @@
         "Pre-authorised debits in Canada + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 154,
+      "source_order": 155,
       "source_text": "Pre-authorised debits in Canada + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27068,7 +27112,7 @@
         "Pre-authorised debits in Canada + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 155,
+      "source_order": 156,
       "source_text": "Pre-authorised debits in Canada + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27117,7 +27161,7 @@
         "Pre-authorised debits in Canada £11.00 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 156,
+      "source_order": 157,
       "source_text": "Pre-authorised debits in Canada £11.00 for disputed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27166,7 +27210,7 @@
         "Pre-authorised debits in Canada £3.00 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 157,
+      "source_order": 158,
       "source_text": "Pre-authorised debits in Canada £3.00 for failed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27215,7 +27259,7 @@
         "Pre-authorised debits in Canada £1.25 per instant bank account verification"
       ],
       "source_evidence": "",
-      "source_order": 158,
+      "source_order": 159,
       "source_text": "Pre-authorised debits in Canada £1.25 per instant bank account verification",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27264,7 +27308,7 @@
         "Pre-authorised debits in Canada £0.40 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 159,
+      "source_order": 160,
       "source_text": "Pre-authorised debits in Canada £0.40 per successful refund",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27309,7 +27353,7 @@
         "Przelewy24 2.2% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 160,
+      "source_order": 161,
       "source_text": "Przelewy24 2.2% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27368,7 +27412,7 @@
         "Przelewy24 + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 161,
+      "source_order": 162,
       "source_text": "Przelewy24 + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27413,7 +27457,7 @@
         "Przelewy24 + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 162,
+      "source_order": 163,
       "source_text": "Przelewy24 + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27458,7 +27502,7 @@
         "SEPA Direct Debit £0.30"
       ],
       "source_evidence": "",
-      "source_order": 163,
+      "source_order": 164,
       "source_text": "SEPA Direct Debit £0.30",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27503,7 +27547,7 @@
         "SEPA Direct Debit + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 164,
+      "source_order": 165,
       "source_text": "SEPA Direct Debit + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27548,7 +27592,7 @@
         "SEPA Direct Debit + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 165,
+      "source_order": 166,
       "source_text": "SEPA Direct Debit + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27593,7 +27637,7 @@
         "SEPA Direct Debit £13.00 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 166,
+      "source_order": 167,
       "source_text": "SEPA Direct Debit £13.00 for disputed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27638,7 +27682,7 @@
         "SEPA Direct Debit £3.00 for failed payments"
       ],
       "source_evidence": "",
-      "source_order": 167,
+      "source_order": 168,
       "source_text": "SEPA Direct Debit £3.00 for failed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27683,7 +27727,7 @@
         "TWINT 2.6% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 168,
+      "source_order": 169,
       "source_text": "TWINT 2.6% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27742,7 +27786,7 @@
         "TWINT + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 169,
+      "source_order": 170,
       "source_text": "TWINT + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27787,7 +27831,7 @@
         "TWINT + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 170,
+      "source_order": 171,
       "source_text": "TWINT + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27832,7 +27876,7 @@
         "USD Bank Transfer 0.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 171,
+      "source_order": 172,
       "source_text": "USD Bank Transfer 0.5% per successful transaction",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27877,7 +27921,7 @@
         "USD Bank Transfer £5.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 172,
+      "source_order": 173,
       "source_text": "USD Bank Transfer £5.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27922,7 +27966,7 @@
         "USD Bank Transfer + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 173,
+      "source_order": 174,
       "source_text": "USD Bank Transfer + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -27967,7 +28011,7 @@
         "USD Bank Transfer + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 174,
+      "source_order": 175,
       "source_text": "USD Bank Transfer + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28012,7 +28056,7 @@
         "USD Bank Transfer £15.00 per wire payment"
       ],
       "source_evidence": "",
-      "source_order": 175,
+      "source_order": 176,
       "source_text": "USD Bank Transfer £15.00 per wire payment",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28057,7 +28101,7 @@
         "USD Bank Transfer £0.50 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 176,
+      "source_order": 177,
       "source_text": "USD Bank Transfer £0.50 per successful refund",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28102,7 +28146,7 @@
         "Pay by Bank 0.5% + £0.20 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 177,
+      "source_order": 178,
       "source_text": "Pay by Bank 0.5% + £0.20 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28161,7 +28205,7 @@
         "Pay by Bank £5.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 178,
+      "source_order": 179,
       "source_text": "Pay by Bank £5.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28206,7 +28250,7 @@
         "Pay by Bank + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 179,
+      "source_order": 180,
       "source_text": "Pay by Bank + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28251,7 +28295,7 @@
         "Pay by Bank + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 180,
+      "source_order": 181,
       "source_text": "Pay by Bank + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28296,7 +28340,7 @@
         "EUR Bank Transfer 0.5% per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 181,
+      "source_order": 182,
       "source_text": "EUR Bank Transfer 0.5% per successful transaction",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28341,7 +28385,7 @@
         "EUR Bank Transfer £5.00 cap"
       ],
       "source_evidence": "",
-      "source_order": 182,
+      "source_order": 183,
       "source_text": "EUR Bank Transfer £5.00 cap",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28386,7 +28430,7 @@
         "EUR Bank Transfer + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 183,
+      "source_order": 184,
       "source_text": "EUR Bank Transfer + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28431,7 +28475,7 @@
         "EUR Bank Transfer + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 184,
+      "source_order": 185,
       "source_text": "EUR Bank Transfer + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28476,7 +28520,7 @@
         "EUR Bank Transfer £0.50 per successful refund"
       ],
       "source_evidence": "",
-      "source_order": 185,
+      "source_order": 186,
       "source_text": "EUR Bank Transfer £0.50 per successful refund",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28521,7 +28565,7 @@
         "EUR Bank Transfer £15.00 per international wire payment"
       ],
       "source_evidence": "",
-      "source_order": 186,
+      "source_order": 187,
       "source_text": "EUR Bank Transfer £15.00 per international wire payment",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28566,7 +28610,7 @@
         "MB WAY 1.5% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 187,
+      "source_order": 188,
       "source_text": "MB WAY 1.5% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28625,7 +28669,7 @@
         "MB WAY + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 188,
+      "source_order": 189,
       "source_text": "MB WAY + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28670,7 +28714,7 @@
         "MB WAY + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 189,
+      "source_order": 190,
       "source_text": "MB WAY + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28715,7 +28759,7 @@
         "Pix 2% per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 190,
+      "source_order": 191,
       "source_text": "Pix 2% per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28760,7 +28804,7 @@
         "Pix + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 191,
+      "source_order": 192,
       "source_text": "Pix + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28805,7 +28849,7 @@
         "Pix + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 192,
+      "source_order": 193,
       "source_text": "Pix + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28850,7 +28894,7 @@
         "UPI 2% per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 193,
+      "source_order": 194,
       "source_text": "UPI 2% per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28895,7 +28939,7 @@
         "UPI + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 194,
+      "source_order": 195,
       "source_text": "UPI + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28940,7 +28984,7 @@
         "UPI + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 195,
+      "source_order": 196,
       "source_text": "UPI + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -28985,7 +29029,7 @@
         "Wero 1% + £0.20 per successful transaction"
       ],
       "source_evidence": "",
-      "source_order": 196,
+      "source_order": 197,
       "source_text": "Wero 1% + £0.20 per successful transaction",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29044,7 +29088,7 @@
         "Wero + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 197,
+      "source_order": 198,
       "source_text": "Wero + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29089,7 +29133,7 @@
         "Wero + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 198,
+      "source_order": 199,
       "source_text": "Wero + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29134,7 +29178,7 @@
         "Wero £15.00 for disputed payments"
       ],
       "source_evidence": "",
-      "source_order": 199,
+      "source_order": 200,
       "source_text": "Wero £15.00 for disputed payments",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29183,7 +29227,7 @@
         "Clearpay 6% + £0.30 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 200,
+      "source_order": 201,
       "source_text": "Clearpay 6% + £0.30 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29246,7 +29290,7 @@
         "Clearpay + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 201,
+      "source_order": 202,
       "source_text": "Clearpay + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29295,7 +29339,7 @@
         "Clearpay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 202,
+      "source_order": 203,
       "source_text": "Clearpay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29348,7 +29392,7 @@
         "Klarna United States, Canada 5.99% + £0.30"
       ],
       "source_evidence": "",
-      "source_order": 203,
+      "source_order": 204,
       "source_text": "Klarna United States, Canada 5.99% + £0.30",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29415,7 +29459,7 @@
         "Klarna United States, Canada + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 204,
+      "source_order": 205,
       "source_text": "Klarna United States, Canada + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29468,7 +29512,7 @@
         "Klarna United States, Canada + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 205,
+      "source_order": 206,
       "source_text": "Klarna United States, Canada + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29521,7 +29565,7 @@
         "Klarna Austria, Belgium, Germany, Netherlands, Switzerland 2.99% + £0.35"
       ],
       "source_evidence": "",
-      "source_order": 206,
+      "source_order": 207,
       "source_text": "Klarna Austria, Belgium, Germany, Netherlands, Switzerland 2.99% + £0.35",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29588,7 +29632,7 @@
         "Klarna Austria, Belgium, Germany, Netherlands, Switzerland + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 207,
+      "source_order": 208,
       "source_text": "Klarna Austria, Belgium, Germany, Netherlands, Switzerland + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29641,7 +29685,7 @@
         "Klarna Denmark, Finland, Norway, Sweden 2.99% + £0.35"
       ],
       "source_evidence": "",
-      "source_order": 208,
+      "source_order": 209,
       "source_text": "Klarna Denmark, Finland, Norway, Sweden 2.99% + £0.35",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29708,7 +29752,7 @@
         "Klarna Denmark, Finland, Norway, Sweden + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 209,
+      "source_order": 210,
       "source_text": "Klarna Denmark, Finland, Norway, Sweden + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29761,7 +29805,7 @@
         "Klarna Czech Republic, France, Greece, Ireland, Italy, Poland, Portugal, Romania, Spain, United Kingdom 4.99% + £0.35"
       ],
       "source_evidence": "",
-      "source_order": 210,
+      "source_order": 211,
       "source_text": "Klarna Czech Republic, France, Greece, Ireland, Italy, Poland, Portugal, Romania, Spain, United Kingdom 4.99% + £0.35",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29828,7 +29872,7 @@
         "Klarna Czech Republic, France, Greece, Ireland, Italy, Poland, Portugal, Romania, Spain, United Kingdom + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 211,
+      "source_order": 212,
       "source_text": "Klarna Czech Republic, France, Greece, Ireland, Italy, Poland, Portugal, Romania, Spain, United Kingdom + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29881,7 +29925,7 @@
         "Klarna Australia, New Zealand 4.99% + £0.35"
       ],
       "source_evidence": "",
-      "source_order": 212,
+      "source_order": 213,
       "source_text": "Klarna Australia, New Zealand 4.99% + £0.35",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -29948,7 +29992,7 @@
         "Klarna Australia, New Zealand + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 213,
+      "source_order": 214,
       "source_text": "Klarna Australia, New Zealand + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30001,7 +30045,7 @@
         "Klarna Australia, New Zealand + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 214,
+      "source_order": 215,
       "source_text": "Klarna Australia, New Zealand + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30054,7 +30098,7 @@
         "Klarna £20.00 for lost disputes"
       ],
       "source_evidence": "",
-      "source_order": 215,
+      "source_order": 216,
       "source_text": "Klarna £20.00 for lost disputes",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30099,7 +30143,7 @@
         "Billie 3.5% + £0.25 per successful charge"
       ],
       "source_evidence": "",
-      "source_order": 216,
+      "source_order": 217,
       "source_text": "Billie 3.5% + £0.25 per successful charge",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30158,7 +30202,7 @@
         "Billie + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 217,
+      "source_order": 218,
       "source_text": "Billie + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30203,7 +30247,7 @@
         "Scalapay 4.99% + £0.35"
       ],
       "source_evidence": "",
-      "source_order": 218,
+      "source_order": 219,
       "source_text": "Scalapay 4.99% + £0.35",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30262,7 +30306,7 @@
         "Scalapay + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 219,
+      "source_order": 220,
       "source_text": "Scalapay + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30307,7 +30351,7 @@
         "Scalapay + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 220,
+      "source_order": 221,
       "source_text": "Scalapay + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30352,7 +30396,7 @@
         "Multibanco 2.95% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 221,
+      "source_order": 222,
       "source_text": "Multibanco 2.95% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30411,7 +30455,7 @@
         "Multibanco + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 222,
+      "source_order": 223,
       "source_text": "Multibanco + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30456,7 +30500,7 @@
         "Multibanco + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 223,
+      "source_order": 224,
       "source_text": "Multibanco + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30501,7 +30545,7 @@
         "South Korean payment methods 3.1% + £0.20"
       ],
       "source_evidence": "",
-      "source_order": 224,
+      "source_order": 225,
       "source_text": "South Korean payment methods 3.1% + £0.20",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30560,7 +30604,7 @@
         "South Korean payment methods + 1.5% for international transactions"
       ],
       "source_evidence": "",
-      "source_order": 225,
+      "source_order": 226,
       "source_text": "South Korean payment methods + 1.5% for international transactions",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30605,7 +30649,7 @@
         "South Korean payment methods + 2% if currency conversion is required"
       ],
       "source_evidence": "",
-      "source_order": 226,
+      "source_order": 227,
       "source_text": "South Korean payment methods + 2% if currency conversion is required",
       "source_url": "https://stripe.com/gb/pricing/local-payment-methods",
       "tokens": [
@@ -30650,6 +30694,38 @@
   "sections": [
     {
       "body": "",
+      "heading": "Standard pricing",
+      "level": 2,
+      "links": [
+        {
+          "text": "Get started",
+          "uri": "https://dashboard.stripe.com/register"
+        }
+      ],
+      "section_id": "82420f8ecdfdce27",
+      "section_path": [
+        "Standard pricing"
+      ],
+      "source_order": 0
+    },
+    {
+      "body": "",
+      "heading": "Custom pricing",
+      "level": 2,
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/gb/contact/sales"
+        }
+      ],
+      "section_id": "aa593a4d28612131",
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_order": 1
+    },
+    {
+      "body": "",
       "heading": "Payments",
       "level": 2,
       "links": [
@@ -30670,7 +30746,7 @@
       "section_path": [
         "Payments"
       ],
-      "source_order": 0
+      "source_order": 2
     },
     {
       "body": "",
@@ -30695,7 +30771,7 @@
         "Payments",
         "1.5% + £0.20 for standard UK cards"
       ],
-      "source_order": 1
+      "source_order": 3
     },
     {
       "body": "",
@@ -30720,7 +30796,7 @@
         "Payments",
         "2.5% + £0.20 for EU cards"
       ],
-      "source_order": 2
+      "source_order": 4
     },
     {
       "body": "",
@@ -30744,7 +30820,7 @@
       "section_path": [
         "Billing"
       ],
-      "source_order": 3
+      "source_order": 5
     },
     {
       "body": "",
@@ -30769,7 +30845,7 @@
         "Billing",
         "Subscriptions 0.7% of subscription volume"
       ],
-      "source_order": 4
+      "source_order": 6
     },
     {
       "body": "",
@@ -30794,7 +30870,7 @@
         "Billing",
         "Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome"
       ],
-      "source_order": 5
+      "source_order": 7
     },
     {
       "body": "",
@@ -30814,7 +30890,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 6
+      "source_order": 8
     },
     {
       "body": "",
@@ -30835,7 +30911,7 @@
         "Connect",
         "You handle pricing for your users £2.00 per monthly active account"
       ],
-      "source_order": 7
+      "source_order": 9
     },
     {
       "body": "",
@@ -30856,7 +30932,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 8
+      "source_order": 10
     },
     {
       "body": "",
@@ -30877,7 +30953,7 @@
         "Connect",
         "+ £0.10 per payout sent"
       ],
-      "source_order": 9
+      "source_order": 11
     },
     {
       "body": "",
@@ -30897,7 +30973,7 @@
       "section_path": [
         "Treasury"
       ],
-      "source_order": 10
+      "source_order": 12
     },
     {
       "body": "",
@@ -30918,7 +30994,7 @@
         "Treasury",
         "No fees with zero minimum balance required"
       ],
-      "source_order": 11
+      "source_order": 13
     },
     {
       "body": "",
@@ -30938,7 +31014,7 @@
       "section_path": [
         "Managed Payments"
       ],
-      "source_order": 12
+      "source_order": 14
     },
     {
       "body": "",
@@ -30959,7 +31035,7 @@
         "Managed Payments",
         "3.5% per successful transaction"
       ],
-      "source_order": 13
+      "source_order": 15
     },
     {
       "body": "",
@@ -30983,7 +31059,7 @@
       "section_path": [
         "Cards and wallets"
       ],
-      "source_order": 14
+      "source_order": 16
     },
     {
       "body": "",
@@ -31008,7 +31084,7 @@
         "Cards and wallets",
         "1.5% + £0.20 for standard UK cards"
       ],
-      "source_order": 15
+      "source_order": 17
     },
     {
       "body": "",
@@ -31033,7 +31109,7 @@
         "Cards and wallets",
         "2.5% + £0.20 for EU cards"
       ],
-      "source_order": 16
+      "source_order": 18
     },
     {
       "body": "",
@@ -31053,7 +31129,7 @@
       "section_path": [
         "Payment methods"
       ],
-      "source_order": 17
+      "source_order": 19
     },
     {
       "body": "",
@@ -31074,7 +31150,7 @@
         "Payment methods",
         "Bank debits 1% for Bacs Direct Debit"
       ],
-      "source_order": 18
+      "source_order": 20
     },
     {
       "body": "",
@@ -31095,7 +31171,7 @@
         "Payment methods",
         "Bank debits Minimum fee of £0.20"
       ],
-      "source_order": 19
+      "source_order": 21
     },
     {
       "body": "",
@@ -31116,7 +31192,7 @@
         "Payment methods",
         "Bank debits £4.00 cap"
       ],
-      "source_order": 20
+      "source_order": 22
     },
     {
       "body": "",
@@ -31137,7 +31213,7 @@
         "Payment methods",
         "Buy now, pay later 5.99% + £0.30 for Klarna"
       ],
-      "source_order": 21
+      "source_order": 23
     },
     {
       "body": "",
@@ -31165,7 +31241,7 @@
       "section_path": [
         "Onelink"
       ],
-      "source_order": 22
+      "source_order": 24
     },
     {
       "body": "",
@@ -31194,7 +31270,7 @@
         "Onelink",
         "1.5% + £0.20 for standard UK cards"
       ],
-      "source_order": 23
+      "source_order": 25
     },
     {
       "body": "",
@@ -31223,7 +31299,7 @@
         "Onelink",
         "2.8% + £0.20 for premium UK cards"
       ],
-      "source_order": 24
+      "source_order": 26
     },
     {
       "body": "",
@@ -31243,7 +31319,7 @@
       "section_path": [
         "Managed Payments"
       ],
-      "source_order": 25
+      "source_order": 27
     },
     {
       "body": "",
@@ -31264,7 +31340,7 @@
         "Managed Payments",
         "3.5% per successful Managed Payments transaction"
       ],
-      "source_order": 26
+      "source_order": 28
     },
     {
       "body": "",
@@ -31284,7 +31360,7 @@
       "section_path": [
         "Checkout"
       ],
-      "source_order": 27
+      "source_order": 29
     },
     {
       "body": "",
@@ -31305,7 +31381,7 @@
         "Checkout",
         "Included with Payments"
       ],
-      "source_order": 28
+      "source_order": 30
     },
     {
       "body": "",
@@ -31325,7 +31401,7 @@
       "section_path": [
         "Terminal"
       ],
-      "source_order": 29
+      "source_order": 31
     },
     {
       "body": "",
@@ -31346,7 +31422,7 @@
         "Terminal",
         "Payments 1.4% + £0.10 per successful charge for UK and EEA cards"
       ],
-      "source_order": 30
+      "source_order": 32
     },
     {
       "body": "",
@@ -31367,7 +31443,7 @@
         "Terminal",
         "2.9% + £0.10 per successful charge for all other cards"
       ],
-      "source_order": 31
+      "source_order": 33
     },
     {
       "body": "",
@@ -31388,7 +31464,7 @@
         "Terminal",
         "Devices Starting at £49.00 for BBPOS WisePad 3"
       ],
-      "source_order": 32
+      "source_order": 34
     },
     {
       "body": "",
@@ -31408,7 +31484,7 @@
       "section_path": [
         "Authorization Boost"
       ],
-      "source_order": 33
+      "source_order": 35
     },
     {
       "body": "",
@@ -31429,7 +31505,7 @@
         "Authorization Boost",
         "Included with Payments"
       ],
-      "source_order": 34
+      "source_order": 36
     },
     {
       "body": "",
@@ -31449,7 +31525,7 @@
       "section_path": [
         "Financial Connections"
       ],
-      "source_order": 35
+      "source_order": 37
     },
     {
       "body": "",
@@ -31470,7 +31546,7 @@
         "Financial Connections",
         "£1.25 per successful instant verification"
       ],
-      "source_order": 36
+      "source_order": 38
     },
     {
       "body": "",
@@ -31490,7 +31566,7 @@
       "section_path": [
         "Climate"
       ],
-      "source_order": 37
+      "source_order": 39
     },
     {
       "body": "",
@@ -31511,7 +31587,7 @@
         "Climate",
         "3% of order value"
       ],
-      "source_order": 38
+      "source_order": 40
     },
     {
       "body": "",
@@ -31531,7 +31607,7 @@
       "section_path": [
         "Radar"
       ],
-      "source_order": 39
+      "source_order": 41
     },
     {
       "body": "",
@@ -31552,7 +31628,7 @@
         "Radar",
         "Pay as you go Starting at £0.04 per screened transaction"
       ],
-      "source_order": 40
+      "source_order": 42
     },
     {
       "body": "",
@@ -31573,7 +31649,7 @@
         "Radar",
         "Pay monthly Starting at £8.00 per month"
       ],
-      "source_order": 41
+      "source_order": 43
     },
     {
       "body": "",
@@ -31593,7 +31669,7 @@
       "section_path": [
         "Identity"
       ],
-      "source_order": 42
+      "source_order": 44
     },
     {
       "body": "",
@@ -31614,7 +31690,7 @@
         "Identity",
         "£1.25 per verification"
       ],
-      "source_order": 43
+      "source_order": 45
     },
     {
       "body": "",
@@ -31635,7 +31711,7 @@
         "Identity",
         "£0.40 per lookup"
       ],
-      "source_order": 44
+      "source_order": 46
     },
     {
       "body": "",
@@ -31655,7 +31731,7 @@
       "section_path": [
         "Managed Risk"
       ],
-      "source_order": 45
+      "source_order": 47
     },
     {
       "body": "",
@@ -31676,7 +31752,7 @@
         "Managed Risk",
         "Included with Stripe Connect Additional pricing applies for platforms handling pricing for your merchants to earn revenue on each transaction."
       ],
-      "source_order": 46
+      "source_order": 48
     },
     {
       "body": "",
@@ -31696,7 +31772,7 @@
       "section_path": [
         "Subscriptions"
       ],
-      "source_order": 47
+      "source_order": 49
     },
     {
       "body": "",
@@ -31717,7 +31793,7 @@
         "Subscriptions",
         "Pay as you go 0.7% of subscription volume"
       ],
-      "source_order": 48
+      "source_order": 50
     },
     {
       "body": "",
@@ -31738,7 +31814,7 @@
         "Subscriptions",
         "Pay monthly Starting at £450.00 per month, 1-year contract"
       ],
-      "source_order": 49
+      "source_order": 51
     },
     {
       "body": "",
@@ -31758,7 +31834,7 @@
       "section_path": [
         "Metronome"
       ],
-      "source_order": 50
+      "source_order": 52
     },
     {
       "body": "",
@@ -31779,7 +31855,7 @@
         "Metronome",
         "US$0.04 per 1K ingest events"
       ],
-      "source_order": 51
+      "source_order": 53
     },
     {
       "body": "",
@@ -31800,7 +31876,7 @@
         "Metronome",
         "0.8% of billing volume"
       ],
-      "source_order": 52
+      "source_order": 54
     },
     {
       "body": "",
@@ -31820,7 +31896,7 @@
       "section_path": [
         "Invoicing"
       ],
-      "source_order": 53
+      "source_order": 55
     },
     {
       "body": "",
@@ -31841,7 +31917,7 @@
         "Invoicing",
         "0.4% per paid invoice"
       ],
-      "source_order": 54
+      "source_order": 56
     },
     {
       "body": "",
@@ -31861,7 +31937,7 @@
       "section_path": [
         "Tax"
       ],
-      "source_order": 55
+      "source_order": 57
     },
     {
       "body": "",
@@ -31882,7 +31958,7 @@
         "Tax",
         "Tax Basic 0.5% per transaction for no code integration"
       ],
-      "source_order": 56
+      "source_order": 58
     },
     {
       "body": "",
@@ -31903,7 +31979,7 @@
         "Tax",
         "Tax Complete Starting at £70.00 per month, 1-year contract"
       ],
-      "source_order": 57
+      "source_order": 59
     },
     {
       "body": "",
@@ -31923,7 +31999,7 @@
       "section_path": [
         "Revenue Recognition"
       ],
-      "source_order": 58
+      "source_order": 60
     },
     {
       "body": "",
@@ -31944,7 +32020,7 @@
         "Revenue Recognition",
         "Starting at £20.00 per month 30-day free trial"
       ],
-      "source_order": 59
+      "source_order": 61
     },
     {
       "body": "",
@@ -31964,7 +32040,7 @@
       "section_path": [
         "Data Pipeline"
       ],
-      "source_order": 60
+      "source_order": 62
     },
     {
       "body": "",
@@ -31985,7 +32061,7 @@
         "Data Pipeline",
         "Postgres database sync £0.002 per row synced 5,000 rows synced free per month"
       ],
-      "source_order": 61
+      "source_order": 63
     },
     {
       "body": "",
@@ -32006,7 +32082,7 @@
         "Data Pipeline",
         "Data warehouse or cloud storage sync Starting at £48.00 per month, includes up to 1,000 charges 30-day free trial"
       ],
-      "source_order": 62
+      "source_order": 64
     },
     {
       "body": "",
@@ -32026,7 +32102,7 @@
       "section_path": [
         "Stripe Sigma"
       ],
-      "source_order": 63
+      "source_order": 65
     },
     {
       "body": "",
@@ -32047,7 +32123,7 @@
         "Stripe Sigma",
         "Starting at £11.00 per month 30-day free trial"
       ],
-      "source_order": 64
+      "source_order": 66
     },
     {
       "body": "",
@@ -32067,7 +32143,7 @@
       "section_path": [
         "Treasury"
       ],
-      "source_order": 65
+      "source_order": 67
     },
     {
       "body": "",
@@ -32088,7 +32164,7 @@
         "Treasury",
         "No fees Instant access to settled Stripe payments balance"
       ],
-      "source_order": 66
+      "source_order": 68
     },
     {
       "body": "",
@@ -32108,7 +32184,7 @@
       "section_path": [
         "Global Payouts"
       ],
-      "source_order": 67
+      "source_order": 69
     },
     {
       "body": "",
@@ -32129,7 +32205,7 @@
         "Global Payouts",
         "Starting at £0.50 per payout"
       ],
-      "source_order": 68
+      "source_order": 70
     },
     {
       "body": "",
@@ -32149,7 +32225,7 @@
       "section_path": [
         "Cards"
       ],
-      "source_order": 69
+      "source_order": 71
     },
     {
       "body": "",
@@ -32170,7 +32246,7 @@
         "Cards",
         "Included with Treasury No cross-border or FX fees"
       ],
-      "source_order": 70
+      "source_order": 72
     },
     {
       "body": "",
@@ -32190,7 +32266,7 @@
       "section_path": [
         "Capital"
       ],
-      "source_order": 71
+      "source_order": 73
     },
     {
       "body": "",
@@ -32211,7 +32287,7 @@
         "Capital",
         "Apply for eligibility No impact on your personal credit score"
       ],
-      "source_order": 72
+      "source_order": 74
     },
     {
       "body": "",
@@ -32227,7 +32303,7 @@
       "section_path": [
         "Atlas"
       ],
-      "source_order": 73
+      "source_order": 75
     },
     {
       "body": "",
@@ -32244,7 +32320,7 @@
         "Atlas",
         "US$500.00 one-time setup cost"
       ],
-      "source_order": 74
+      "source_order": 76
     },
     {
       "body": "",
@@ -32264,7 +32340,7 @@
       "section_path": [
         "Connect"
       ],
-      "source_order": 75
+      "source_order": 77
     },
     {
       "body": "",
@@ -32285,7 +32361,7 @@
         "Connect",
         "You handle pricing for your users £2.00 per monthly active account"
       ],
-      "source_order": 76
+      "source_order": 78
     },
     {
       "body": "",
@@ -32306,7 +32382,7 @@
         "Connect",
         "0.25% of payout volume"
       ],
-      "source_order": 77
+      "source_order": 79
     },
     {
       "body": "",
@@ -32327,7 +32403,7 @@
         "Connect",
         "+ £0.10 per payout sent"
       ],
-      "source_order": 78
+      "source_order": 80
     },
     {
       "body": "",
@@ -32347,7 +32423,7 @@
       "section_path": [
         "Treasury for platforms"
       ],
-      "source_order": 79
+      "source_order": 81
     },
     {
       "body": "",
@@ -32368,7 +32444,7 @@
         "Treasury for platforms",
         "Custom pricing"
       ],
-      "source_order": 80
+      "source_order": 82
     },
     {
       "body": "",
@@ -32388,7 +32464,7 @@
       "section_path": [
         "Issuing"
       ],
-      "source_order": 81
+      "source_order": 83
     },
     {
       "body": "",
@@ -32409,7 +32485,7 @@
         "Issuing",
         "Starting from £3.50 per standard, physical card"
       ],
-      "source_order": 82
+      "source_order": 84
     },
     {
       "body": "",
@@ -32429,7 +32505,7 @@
       "section_path": [
         "Capital for platforms"
       ],
-      "source_order": 83
+      "source_order": 85
     },
     {
       "body": "",
@@ -32450,7 +32526,7 @@
         "Capital for platforms",
         "Custom pricing"
       ],
-      "source_order": 84
+      "source_order": 86
     },
     {
       "body": "",
@@ -32470,7 +32546,7 @@
       "section_path": [
         "Instant Payouts for platforms"
       ],
-      "source_order": 85
+      "source_order": 87
     },
     {
       "body": "",
@@ -32491,7 +32567,7 @@
         "Instant Payouts for platforms",
         "1% of payout volume"
       ],
-      "source_order": 86
+      "source_order": 88
     },
     {
       "body": "",
@@ -32512,7 +32588,7 @@
         "Instant Payouts for platforms",
         "Minimum fee of £0.40"
       ],
-      "source_order": 87
+      "source_order": 89
     },
     {
       "body": "",
@@ -32532,7 +32608,7 @@
       "section_path": [
         "Stablecoin cards"
       ],
-      "source_order": 88
+      "source_order": 90
     },
     {
       "body": "",
@@ -32553,7 +32629,7 @@
         "Stablecoin cards",
         "Custom pricing"
       ],
-      "source_order": 89
+      "source_order": 91
     },
     {
       "body": "",
@@ -32573,7 +32649,7 @@
       "section_path": [
         "Embedded wallets by Privy"
       ],
-      "source_order": 90
+      "source_order": 92
     },
     {
       "body": "",
@@ -32594,7 +32670,7 @@
         "Embedded wallets by Privy",
         "Included with Privy 50K signatures per month US$1 million transaction volume per month 500 monthly active users"
       ],
-      "source_order": 91
+      "source_order": 93
     },
     {
       "body": "",
@@ -32614,7 +32690,7 @@
       "section_path": [
         "Workflows"
       ],
-      "source_order": 92
+      "source_order": 94
     },
     {
       "body": "",
@@ -32635,7 +32711,7 @@
         "Workflows",
         "Included up to 10,000 steps per month"
       ],
-      "source_order": 93
+      "source_order": 95
     },
     {
       "body": "",
@@ -32656,7 +32732,7 @@
         "Workflows",
         "£0.013 per additional step"
       ],
-      "source_order": 94
+      "source_order": 96
     },
     {
       "body": "",
@@ -36490,13 +36566,13 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/gb/pricing",
-      "content_sha256": "29f542ff50a7eaa34aaa725ad398200024ae063fe1aa845a73fe5a86eb2e4029",
+      "content_sha256": "102ca883655638c84f012371e5cd2ee6eec5297dc0ae326ec45b87aba5a5258c",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
       "effective_url": "https://stripe.com/gb/pricing",
       "etag": null,
-      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Get started for custom pricing Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion and increases acceptance rates. 1.5% + £0.20 for standard UK cards 2.5% + £0.20 for EU cards See pricing details Billing Monetise faster with any pricing model. Power subscriptions, launch usage-based pricing 1 and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance and monetise payments. Stripe handles pricing for your users No fees You handle pricing for your users £2.00 per monthly active account 0.25% of payout volume + £0.10 per payout sent See pricing details Treasury Store, earn, spend and send money from a global, multicurrency business account. No fees with zero minimum balance required See pricing details Managed Payments Focus on growth while Stripe's merchant of record solution handles indirect tax compliance, fraud, disputes and transaction-level support. 3.5% per successful transaction See pricing details More ways to get started Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimise payments globally Take payments anywhere – online, in person and through agents. Access 125+ payment methods and 135+ currencies with a single integration. Cards and wallets Accept online payments with a platform that helps boost conversion, simplifies international expansion and increases acceptance rates. 1.5% + £0.20 for standard UK card",
+      "evidence_text": "Stripe Pricing & Fees | Simple, Transparent Pricing Pricing that fits your business. Pay as you go, select a subscription plan, or design a custom package. Standard pricing Get started quickly with simple and transparent pay-as-you-go pricing or subscription plans. Get started No setup fees No hidden fees Per-product pricing Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Start building with these products See all products Payments Accept payments with a platform that helps boost conversion, simplifies global expansion and increases acceptance rates. 1.5% + £0.20 for standard UK cards 2.5% + £0.20 for EU cards See pricing details Billing Monetise faster with any pricing model. Power subscriptions, launch usage-based pricing 1 and send invoices. Subscriptions 0.7% of subscription volume Invoicing 0.4% per one-time paid invoice For usage-based billing, see Metronome See pricing details Connect Embed payments and financial services into your platform. Save time on onboarding, streamline compliance and monetise payments. Stripe handles pricing for your users No fees You handle pricing for your users £2.00 per monthly active account 0.25% of payout volume + £0.10 per payout sent See pricing details Treasury Store, earn, spend and send money from a global, multicurrency business account. No fees with zero minimum balance required See pricing details Managed Payments Focus on growth while Stripe's merchant of record solution handles indirect tax compliance, fraud, disputes and transaction-level support. 3.5% per successful transaction See pricing details More ways to get started Custom pricing Design a custom package – for businesses with large volume or unique business models. IC+ pricing Volume discounts Multi-product discounts Country-specific rates Explore pricing for all products No results found Accept and optimise payments globally Take payments anywhere – onlin",
       "last_modified": null,
       "page_id": null,
       "page_title": "Stripe Pricing & Fees | Simple, Transparent Pricing",
@@ -36506,7 +36582,7 @@
     },
     {
       "canonical_url": "https://stripe.com/gb/payments/pricing",
-      "content_sha256": "d8db42276502c09de076424a572290982e8cbdf51723454bbbd4018040caaae5",
+      "content_sha256": "eefbbf58a309a2441b276efb29c76f3dcec08804ebe49e650ffb4b786b39d074",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -36522,7 +36598,7 @@
     },
     {
       "canonical_url": "https://stripe.com/gb/pricing/local-payment-methods",
-      "content_sha256": "bc8da9255af5133d995af64824ab58b1be6a7f04152c807e7de42b59999df1ad",
+      "content_sha256": "5b4a2aca349fb65732b5bd32ce398d83263ae9a5f60d379207590c4f5312c15f",
       "detected_currency": "GBP",
       "detected_locale": "en-gb",
       "detected_market": "GB",
@@ -36574,7 +36650,7 @@
         "Subscriptions 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 2,
+      "source_order": 3,
       "source_text": "Subscriptions 0.7% of subscription volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -36625,7 +36701,7 @@
         "Pay as you go 0.7% of subscription volume"
       ],
       "source_evidence": "",
-      "source_order": 29,
+      "source_order": 30,
       "source_text": "Pay as you go 0.7% of subscription volume",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -36671,7 +36747,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 58,
+      "source_order": 59,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -36738,7 +36814,7 @@
         "Custom domain add-on US$10.00 per month"
       ],
       "source_evidence": "",
-      "source_order": 73,
+      "source_order": 74,
       "source_text": "Custom domain add-on US$10.00 per month",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -36780,7 +36856,7 @@
         "£49.00 BBPOS WisePad 3 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 85,
+      "source_order": 86,
       "source_text": "£49.00 BBPOS WisePad 3 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -36822,7 +36898,7 @@
         "£229.00 Stripe Reader S710 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 86,
+      "source_order": 87,
       "source_text": "£229.00 Stripe Reader S710 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -36864,7 +36940,7 @@
         "£229.00 Stripe Reader S700 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 87,
+      "source_order": 88,
       "source_text": "£229.00 Stripe Reader S700 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -36906,7 +36982,7 @@
         "£249.00 Stripe Reader T600 Excl. VAT"
       ],
       "source_evidence": "",
-      "source_order": 88,
+      "source_order": 89,
       "source_text": "£249.00 Stripe Reader T600 Excl. VAT",
       "source_url": "https://stripe.com/gb/payments/pricing",
       "tokens": [
@@ -36953,9 +37029,55 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 102,
+      "source_order": 103,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/payments/pricing",
+      "tokens": [
+        {
+          "amount": null,
+          "basis_points": null,
+          "currency": null,
+          "exactness": "custom",
+          "is_minor_currency": false,
+          "kind": "qualifier",
+          "note": null,
+          "operator": null,
+          "percentage": null,
+          "raw": "Custom pricing",
+          "token_id": null,
+          "value": null
+        }
+      ]
+    },
+    {
+      "channel": null,
+      "classification_evidence": [
+        "no clear calculable fee or unsupported shape"
+      ],
+      "classification_status": "custom_pricing",
+      "confidence": 0.0,
+      "context": {},
+      "entry_id": "28e954b8042527fd",
+      "fee_category": "Custom pricing",
+      "footnotes": [],
+      "links": [
+        {
+          "text": "Contact sales",
+          "uri": "https://stripe.com/gb/contact/sales"
+        }
+      ],
+      "payment_method": null,
+      "payment_method_family": null,
+      "product": "Custom pricing",
+      "product_category": "pricing",
+      "qualifiers": [],
+      "section_path": [
+        "Custom pricing"
+      ],
+      "source_evidence": "",
+      "source_order": 0,
+      "source_text": "Custom pricing",
+      "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
         {
           "amount": null,
@@ -37004,7 +37126,7 @@
         "Devices Starting at £49.00 for BBPOS WisePad 3"
       ],
       "source_evidence": "",
-      "source_order": 20,
+      "source_order": 21,
       "source_text": "Devices Starting at £49.00 for BBPOS WisePad 3",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -37055,7 +37177,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 47,
+      "source_order": 48,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -37106,7 +37228,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 49,
+      "source_order": 50,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -37157,7 +37279,7 @@
         "Custom pricing"
       ],
       "source_evidence": "",
-      "source_order": 52,
+      "source_order": 53,
       "source_text": "Custom pricing",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
@@ -37208,7 +37330,7 @@
         "Included up to 10,000 steps per month"
       ],
       "source_evidence": "",
-      "source_order": 54,
+      "source_order": 55,
       "source_text": "Included up to 10,000 steps per month",
       "source_url": "https://stripe.com/gb/pricing",
       "tokens": [
