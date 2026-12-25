@@ -9,7 +9,7 @@
         "blocking_fee_conflicts": 0,
         "calculable_rules": 22,
         "conflicting_rule_identities": 2,
-        "custom_pricing": 2,
+        "custom_pricing": 3,
         "dropped_numeric_entries": 0,
         "free": 0,
         "ignored_non_fee": 2,
@@ -21,7 +21,7 @@
         "numeric_source_entries": 48,
         "reference_only": 0,
         "referenced_numeric_entries": 48,
-        "source_entries": 59,
+        "source_entries": 60,
         "unclassified_fee_candidates": 0,
         "unsupported_fee_shapes": 0
       },
@@ -1393,7 +1393,7 @@
         }
       ],
       "stripe_market_code": "ae",
-      "unclassified_count": 5
+      "unclassified_count": 6
     },
     {
       "account_country": "AU",
