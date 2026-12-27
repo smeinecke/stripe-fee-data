@@ -4,7 +4,7 @@
     {
       "account_country": "AE",
       "calculator_coverage_status": "complete",
-      "content_sha256": "d661e622f16e59ba28ec64c8737247c98868a17a096faf2355d69af024b0927b",
+      "content_sha256": "95cc3104415f7e2f524bb3c32c5bfa9de418d6ff24fbcb78f9db905b18a633c6",
       "data_path": "json/AE.json",
       "derivation_status": "complete",
       "locale": "en-ae",
@@ -20,7 +20,7 @@
     {
       "account_country": "AU",
       "calculator_coverage_status": "complete",
-      "content_sha256": "38cc2d780bf8f5dfc4af16598309f1d04484037995d2607da4e1c610cb72eafe",
+      "content_sha256": "a8dbd74f3caa2ebda1e4651073c3ab7760c77cfb8252841e6a061982d1c6d6f2",
       "data_path": "json/AU.json",
       "derivation_status": "complete",
       "locale": "en-au",
@@ -36,7 +36,7 @@
     {
       "account_country": "BR",
       "calculator_coverage_status": "complete",
-      "content_sha256": "0232280898253266a5db4ccc76f2fffb4b1d172d619de8e9696566d799a9a9ba",
+      "content_sha256": "ddc15f30d8e8769257a44d05215d690ab167e7d0436af6d4e9a3d06d92285108",
       "data_path": "json/BR.json",
       "derivation_status": "complete",
       "locale": "en-br",
@@ -52,7 +52,7 @@
     {
       "account_country": "DE",
       "calculator_coverage_status": "complete",
-      "content_sha256": "a0a086b0e6575ab5dc8f01cef74ebb57c864666aa018f0dabec668cfbd137eeb",
+      "content_sha256": "0d6e8086dc86e49debf9a5da15611081b2f9ecc36b19b189150bdc0e1cc9db13",
       "data_path": "json/DE.json",
       "derivation_status": "complete",
       "locale": "en-de",
@@ -68,7 +68,7 @@
     {
       "account_country": "GB",
       "calculator_coverage_status": "complete",
-      "content_sha256": "58a444b46051e0e8bc351b85b97465fac03583cef7e3fa6a521be0228de1f37e",
+      "content_sha256": "e72f3c3e6acd966078d91a000719684dd340b63b97393d70b871f0288058e7ee",
       "data_path": "json/GB.json",
       "derivation_status": "complete",
       "locale": "en-gb",
@@ -84,7 +84,7 @@
     {
       "account_country": "IN",
       "calculator_coverage_status": "complete",
-      "content_sha256": "6b295b2e12f0cd000f86dc4511fee5e24d757698e8e80a1712905bc3435a5753",
+      "content_sha256": "87e9584af319f647eee3536cb08b0b2f360421920a191218fe7da21660475f97",
       "data_path": "json/IN.json",
       "derivation_status": "complete",
       "locale": "en-in",
@@ -100,7 +100,7 @@
     {
       "account_country": "JP",
       "calculator_coverage_status": "complete",
-      "content_sha256": "a5c0c889151e693db26f00b6b46e120e25908302a3a1a9935d1288e28e4c6e06",
+      "content_sha256": "e2ac250fbee8e5bcfa925f0dddef1c21fb45f16ba576ca7edc86ad683109e78f",
       "data_path": "json/JP.json",
       "derivation_status": "complete",
       "locale": "en-jp",
@@ -116,7 +116,7 @@
     {
       "account_country": "US",
       "calculator_coverage_status": "complete",
-      "content_sha256": "2646e65b9aa20c59134e26f9c593810aa01b5247bad30d9ac41346cd8afb1a1a",
+      "content_sha256": "c5930ab50b6971c1b34af563d7f44941ddc0444296b445d6b025502531ed7e3e",
       "data_path": "json/US.json",
       "derivation_status": "complete",
       "locale": "en-us",
