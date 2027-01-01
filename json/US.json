@@ -40850,7 +40850,7 @@
   "sources": [
     {
       "canonical_url": "https://stripe.com/pricing",
-      "content_sha256": "3dad96d4c6ae377188329b2376d17e3ad991b9cf6ae0a0417dc611eaa407a898",
+      "content_sha256": "db3b771f27706639f1c310aee6c0081d412ab664540f19cbf2817dd1243f2e4b",
       "detected_currency": "USD",
       "detected_locale": "en-us",
       "detected_market": "US",
@@ -40866,7 +40866,7 @@
     },
     {
       "canonical_url": "https://stripe.com/payments/pricing",
-      "content_sha256": "45d93a2d30a05aeabc08681565bd93334ac2ac0d69b4a0176f3dd9f031a29324",
+      "content_sha256": "4e3ff3224e8cdea7c1501b9509a1447690a112c8e7eb76d40e82f5924fe32a15",
       "detected_currency": "USD",
       "detected_locale": "en-us",
       "detected_market": "US",
@@ -40882,7 +40882,7 @@
     },
     {
       "canonical_url": "https://stripe.com/pricing/local-payment-methods",
-      "content_sha256": "c2b0ceb5307fdfd20e0bf6c6e707203c7f5485c9bd8c9cf9af8a2d2d1e4f00a9",
+      "content_sha256": "cae77752e51cb69389d1fe6201928b5972bd3103a55c8daf8f990cac9d7b8081",
       "detected_currency": "USD",
       "detected_locale": "en-us",
       "detected_market": "US",
